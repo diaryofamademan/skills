@@ -427,6 +427,44 @@
     "epistemics",
     "quality-gate"
    ]
+  },
+  {
+   "name": "eighty-twenty",
+   "description": "Find where a result actually comes from: rank its drivers from data, recurse into the top slice until the surviving item is specific enough to act on this week, then write the cut list and reallocate what it frees.",
+   "source": "./",
+   "strict": false,
+   "skills": [
+    "./eighty-twenty"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "keywords": [
+    "eighty-twenty",
+    "pareto",
+    "concentration",
+    "focus",
+    "cut-list",
+    "strategy"
+   ]
+  },
+  {
+   "name": "the-10x-rule",
+   "description": "Set a target the current model cannot reach: give it a four-part anatomy (outcome, measure, deadline, guardrails), decompose it into drivers whose multipliers multiply to the target, and audit every action against the four degrees of action.",
+   "source": "./",
+   "strict": false,
+   "skills": [
+    "./the-10x-rule"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "keywords": [
+    "10x",
+    "goal-setting",
+    "growth",
+    "targets",
+    "massive-action",
+    "driver-tree"
+   ]
   }
  ]
 }
