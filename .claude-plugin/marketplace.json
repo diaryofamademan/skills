@@ -465,6 +465,26 @@
     "massive-action",
     "driver-tree"
    ]
+  },
+  {
+   "name": "10x-agents",
+   "description": "Find the few roles that carry an agent-run operation: draw them from the strategy, audit each role's agent with the RACER test (rebuild, autonomous, clarity, results), and resource the critical roles with the strongest model, a real budget, and proper tooling.",
+   "source": "./",
+   "strict": false,
+   "skills": [
+    "./10x-agents"
+   ],
+   "version": "0.1.0",
+   "license": "MIT",
+   "keywords": [
+    "10x-agents",
+    "agents",
+    "roles",
+    "racer",
+    "resourcing",
+    "models",
+    "strategy"
+   ]
   }
  ]
 }
