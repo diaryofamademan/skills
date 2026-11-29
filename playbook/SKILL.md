@@ -1,7 +1,7 @@
 ---
 name: playbook
 description: "Use when a substantive task should be worked through the whole Made Man Playbooks collection without the owner naming skills one by one — on the trigger phrase 'run the playbook,' or on any task handed over with no skills named: classify the task, select the playbook skills whose triggers it matches, run each selected skill's procedure for real and in order (understand, decide, position, plan, say), and merge the results into one deliverable that closes by naming which skills ran and what each one changed."
-version: 0.1.1
+version: 0.1.2
 author: Open skills contributors
 license: MIT
 metadata:
@@ -89,27 +89,31 @@ The router selects from the Made Man Playbooks. The summary below is the selecti
 
 | # | Skill | Owns, in one line | Runs at |
 | --- | --- | --- | --- |
+| 0 | check-your-premises | The premises every claim in the run rests on — verified at their sources before anything is built on them | Gate (before Understand) |
 | 1 | first-principles-thinking | Stripping a decision, design, or cost to truths that carry evidence, and rebuilding from the floor | Understand |
-| 2 | fix-the-bottleneck | A running system's one constraint, and the order to relieve it in | Understand |
-| 3 | psychological-profiling | An evidence-graded profile of a person, from their own public words and record | Understand |
-| 4 | game-theory-for-decisions | Outcomes that depend on other actors' choices | Decide |
-| 5 | fundraising | Raising capital, or selling a business, as a competitive process | Decide |
-| 6 | due-diligence | What is verifiably true about a person or company, checked against the public record | Decide |
-| 7 | positioning | What a company or product will be thought of as | Position |
-| 8 | zero-to-one | Whether a venture is a creation or a copy: its secret, its definite plan, and whether it ends in a monopoly | Position |
-| 9 | business-model-canvas | How a business makes money, stated and tested on one sheet | Position |
-| 10 | vision-and-manifesto | A vision, mission, or manifesto that changes real decisions | Position |
-| 11 | one-page-marketing-plan | The whole marketing system on one page | Plan |
-| 12 | cold-outreach | First messages to people with no prior relationship | Plan |
-| 13 | funnel-operator | A video channel run as a system, episode after episode | Plan |
-| 14 | comms | Public moments, and how a thing is said | Say |
-| 15 | write-in-your-voice | Drafting in a named person's real voice, built from their speech | Say |
-| 16 | stop-the-scroll | Whether content earns attention: the hook and the call to action | Say |
-| 17 | storytelling | Narrative structure, the hook, and what every scene is for | Say |
-| 18 | mascot-system | Recurring-character illustration: character bibles, panel grammar, drift checks | Say |
-| 19 | interview-yourself | Content drawn from a person's own lived experience, by interview | Say |
-| 20 | podcast-yourself | A talking-head video prepped from counted results and documented receipts: the riff sheet and the edit brief | Say |
-| 21 | playbook | This router: selection, order, merge, and the closing line | — |
+| 2 | eighty-twenty | Where a result concentrates: the vital few drivers, recursed to the item actable this week, and the cut list that frees its resource | Understand |
+| 3 | fix-the-bottleneck | A running system's one constraint, and the order to relieve it in | Understand |
+| 4 | psychological-profiling | An evidence-graded profile of a person, from their own public words and record | Understand |
+| 5 | game-theory-for-decisions | Outcomes that depend on other actors' choices | Decide |
+| 6 | fundraising | Raising capital, or selling a business, as a competitive process | Decide |
+| 7 | due-diligence | What is verifiably true about a person or company, checked against the public record | Decide |
+| 8 | 10x-agents | The few roles that carry an agent-run operation, what runs in them, and whether they are resourced at the level they multiply at | Decide |
+| 9 | positioning | What a company or product will be thought of as | Position |
+| 10 | zero-to-one | Whether a venture is a creation or a copy: its secret, its definite plan, and whether it ends in a monopoly | Position |
+| 11 | business-model-canvas | How a business makes money, stated and tested on one sheet | Position |
+| 12 | vision-and-manifesto | A vision, mission, or manifesto that changes real decisions | Position |
+| 13 | the-10x-rule | The growth target: set at the size the current model cannot reach, decomposed into drivers, with the action behind it audited | Plan |
+| 14 | one-page-marketing-plan | The whole marketing system on one page | Plan |
+| 15 | cold-outreach | First messages to people with no prior relationship | Plan |
+| 16 | funnel-operator | A video channel run as a system, episode after episode | Plan |
+| 17 | comms | Public moments, and how a thing is said | Say |
+| 18 | write-in-your-voice | Drafting in a named person's real voice, built from their speech | Say |
+| 19 | stop-the-scroll | Whether content earns attention: the hook and the call to action | Say |
+| 20 | storytelling | Narrative structure, the hook, and what every scene is for | Say |
+| 21 | mascot-system | Recurring-character illustration: character bibles, panel grammar, drift checks | Say |
+| 22 | interview-yourself | Content drawn from a person's own lived experience, by interview | Say |
+| 23 | podcast-yourself | A talking-head video prepped from counted results and documented receipts: the riff sheet and the edit brief | Say |
+| 24 | playbook | This router: selection, order, merge, and the closing line | — |
 
 Two standing support skills sit outside the routed roster and are called by the writing pass in step 7 of every run: **work-humanizer** (rewrite mode) and **writing-styles** (the plain rules). They are not selected per task. They are how every merged deliverable gets finished.
 
@@ -133,13 +137,15 @@ Select every skill whose triggers the task matches. Then record, in the working 
 
 Run the selected skills in the collection's fixed order:
 
-1. **Understand** — first-principles-thinking, fix-the-bottleneck, psychological-profiling. What is true, what it costs at the floor, where the running system actually loses its output, and who the person across the table is, from their own record.
+0. **Gate** — check-your-premises. Before anything is understood, decided, or said: the premises the task's claims rest on — including the frame premises in its data, labels, and sources — are listed and the load-bearing ones verified at their sources. A run that will state a cause or call a fix done carries this gate inside the owning skill's own steps as well; the router runs it first so the frame is checked before the analysis builds on it.
 
-2. **Decide** — game-theory-for-decisions, fundraising, due-diligence. What to do, given that other actors move too, given the money process where money is being raised or a business sold, and given what the public record verifies about the parties.
+1. **Understand** — first-principles-thinking, eighty-twenty, fix-the-bottleneck, psychological-profiling. What is true, what it costs at the floor, where the result concentrates and what stops feeding it, where the running system actually loses its output, and who the person across the table is, from their own record.
+
+2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, 10x-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
 
 3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, and what it stands for — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
 
-4. **Plan** — one-page-marketing-plan, cold-outreach, funnel-operator. The system that carries the position to market: the plan, the first messages, the channel.
+4. **Plan** — the-10x-rule, one-page-marketing-plan, cold-outreach, funnel-operator. The target first — set at the size the current model cannot reach, with its driver math — then the system that carries the position to market: the plan, the first messages, the channel. The target runs first inside the phase because the plan is built to carry the target's numbers, not the other way round.
 
 5. **Say** — comms, write-in-your-voice, stop-the-scroll, storytelling, mascot-system, interview-yourself, podcast-yourself. The words and the pictures: the moment named and said plainly, in the owner's voice where the voice is the owner's, with a hook that earns the attention, a story shape that holds it, a recurring character drawn the same in every frame, and — for launches — the owner's own answers as the only source. A talking-head video gets its riff sheet here: the counted shapes and the sorted claims, built into beats the performer can riff from and the edit can weave.
 

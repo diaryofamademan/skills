@@ -6,6 +6,18 @@ The roster is a living list. A newly published playbook skill is added to this r
 
 Two standing support skills sit outside this roster and are never selected per task: **work-humanizer** and **writing-styles**. The writing pass in step 7 of the router's procedure calls them on every merged deliverable.
 
+## Gate
+
+### check-your-premises
+
+- **Owns:** the premises every claim rests on — stated premises and frame premises alike (what a label means, what a number measures, what a source covers, what a state word names) — each load-bearing one verified at its source: the code path, the clause, the record itself, never a summary of it.
+
+- **Triggers:** any run about to state a cause or a diagnosis; any number acted on that came from a label, a summary, or a dashboard; any fix about to be called done; a failure class counted twice or at or above the run's threshold; two sources that disagree.
+
+- **Consumes:** the claim in one sentence with what rides on it; its premise list with the frame premises named separately; access to the primary sources the premises rest on.
+
+- **Hands off:** the claim restated at its proven strength, the premise table with verdicts and sources read, the mechanism named for a cause or the before-and-after re-read for a fix, and any open premises with their blockers. It gates first-principles-thinking at the assumption step and fix-the-bottleneck at the measure step, and any other skill or routine about to state a cause or call a fix done.
+
 ## Understand
 
 ### first-principles-thinking
@@ -17,6 +29,16 @@ Two standing support skills sit outside this roster and are never selected per t
 - **Consumes:** the decision named in one sentence, with its unit and success number; the assumption list, each with its source; prices, measurements, and binding documents as evidence.
 
 - **Hands off:** a rebuilt option compared against the status quo, with floor math, an idiot index where money is involved, a reasoning trace that cites its truths, and a fix list with owners. Hands flow problems to fix-the-bottleneck and actor-dependent unknowns to game-theory-for-decisions.
+
+### eighty-twenty
+
+- **Owns:** where a result concentrates: one result named with its measure, its drivers ranked from data — a ranking without measurement labeled a guess — the top slice taken and recursed two to three levels, from the 20% to the 4% to under 1%, until the surviving item is specific enough to act on this week. The other half of the deliverable: the cut list, with a disposition for everything outside the slice and the resource each cut frees, and the zero-based reallocation of that resource onto the surviving item.
+
+- **Triggers:** a result that matters with too many claimed drivers and attention spread evenly across all of them; a focus decision — a team, a budget, or a week about to be allocated; a recurring problem that will not die — complaints, failures, support load, rework; before a bottleneck run, when nobody yet knows which item the flow turns on.
+
+- **Consumes:** one result and its measure over a named period; the data the drivers can be ranked from, or the admission that a level is a guess; the guardrails — what must not be cut — named before the ranking starts.
+
+- **Hands off:** the eighty-twenty record — the ranking by level, the surviving item with its chilies-test action, the cut list with dispositions and freed resources, the reallocation with amounts named, and the re-run triggers. Hands a surviving item that is a flow constraint to fix-the-bottleneck. Calls check-your-premises at the ranking step, and first-principles-thinking when a level's drivers are disputed.
 
 ### fix-the-bottleneck
 
@@ -70,6 +92,16 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the verified fact sheet — which feeds psychological-profiling when the subject is a person — and the evidence base for a commit or do-not-commit decision.
 
+### 10x-agents
+
+- **Owns:** the few roles that carry an agent-run operation's value: the critical roles drawn from the strategy before any agent is looked at — fitting the strategy around the agents already built quietly shrinks it — each critical role's agent audited with the RACER test (rebuild, autonomous, clarity, results), a verdict recorded per role, and the resourcing rule: a critical role gets the strongest model, a real budget, and proper tooling, because a critical role running on the cheapest setup is the expensive option. Where a critical role is held by a person, the same audit applies in its original human form.
+
+- **Triggers:** before a growth push, when a strategy is about to ask more of the operation than the operation has ever produced; at a build or budget moment — new agents being added, models being chosen, a budget reviewed or cut; when the strategy keeps shrinking, plan after plan, with no single decision explaining it; when one role is quietly the constraint everything else waits on.
+
+- **Consumes:** the strategy and the few outcomes it depends on; the fleet's actual record in the critical roles — runs logged, decisions taken, escalations made or not made, results delivered — as the audit's evidence.
+
+- **Hands off:** the 10x-agents record — the drawn roles, the critical set, the RACER grades and verdict per role, the resourcing read, the selection standard for open roles, and the re-run triggers. Hands a failed or empty critical role that is the binding constraint to fix-the-bottleneck. Calls the-10x-rule at the drawing step when the roles serve a 10x target, and reference-checks inside the human form.
+
 ## Position
 
 ### positioning
@@ -113,6 +145,16 @@ Two standing support skills sit outside this roster and are never selected per t
 - **Hands off:** the statements at three lengths, with the decision-gate result. Drafts that fail the gate are reported as drafts, not shipped as vision.
 
 ## Plan
+
+### the-10x-rule
+
+- **Owns:** the growth target: set at ten times the wanted outcome — or at the multiple the current model cannot reach — and given the four-part anatomy of a real target: a clear outcome, a way to measure it, a deadline, and guardrails, the things that will not be sacrificed to get there. Then the how-question, answered with disbelief suspended; the model test — whether the current business model can reach the target, and what breaks first if demand triples; the decomposition into drivers whose multipliers multiply to the target, with the indefensible multiplier named as the finding; the audit of every planned action against Cardone's four degrees of action, where normal action carrying a 10x target is the mistargeting failure; and the never-shrink rule — when a run falls behind, the target stands and the action level rises.
+
+- **Triggers:** a target being set — a year, a quarter, a launch, a raise; a target everyone already believes, because the current plan can hit it and it therefore asks nothing to change; a goal a team cannot act on because it is one large number; a run that is falling behind, where the instinct is to shrink the target to something defensible.
+
+- **Consumes:** the wanted outcome as it stands today and the baseline the multiple is taken from; the concentration read from eighty-twenty over the drivers that carry the result; the current business model in its three parts — what is sold and at what price, who it is sold to, how it is delivered.
+
+- **Hands off:** the 10x record — the target with its multiple and guardrails, the route from the how-question, the model-test read, the decomposition with its indefensible multiplier, the action audit, and the re-run date. Calls eighty-twenty before it decomposes, zero-to-one and business-model-canvas at the model test, check-your-premises on any multiplier resting on an unmeasured premise, and fix-the-bottleneck at the monthly re-run.
 
 ### one-page-marketing-plan
 

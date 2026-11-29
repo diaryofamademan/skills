@@ -1,5 +1,17 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 0.1.2 — 2026-11-29
+
+- The roster gains a Gate phase: check-your-premises is wired in as row 0, running before Understand on every run — the premises a task's claims rest on, stated and frame premises alike, are listed and the load-bearing ones verified at their sources before anything is built on them. This wiring was added to the local package earlier on 2026-11-29 without a version bump; it is recorded here, in the bump that carries it.
+
+- The roster gains eighty-twenty (Understand, before fix-the-bottleneck): where a result concentrates — drivers ranked from data, the top slice recursed from the 20% to the 4% to under 1% until the surviving item is actable this week — plus the cut list and the zero-based reallocation of what the cuts free. It hands a surviving item that is a flow constraint to fix-the-bottleneck.
+
+- The roster gains 10x-agents (Decide, after due-diligence): the few roles that carry an agent-run operation — drawn from the strategy before any agent is looked at, each critical role's agent audited with the RACER test, and the resourcing rule that a critical role gets the strongest model, a real budget, and proper tooling — with the audit's human form where a person holds a critical role.
+
+- The roster gains the-10x-rule (Plan, first in the phase): the 10x target — the four-part anatomy of outcome, measure, deadline, and guardrails; the how-question; the model test; decomposition into drivers whose multipliers multiply to the target; the four-degrees action audit; and the never-shrink rule. It runs before one-page-marketing-plan inside the phase, because the target is set before the plan that carries it is built.
+
+- Roster table renumbered to 25 rows (0–24); full entries for the three new skills added to references/roster.md in the same positions.
+
 ## 0.1.1 — 2026-11-26
 
 - The roster gains zero-to-one (Position phase, after positioning): the creation-or-copying verdict on Thiel's frame, with the secret, the definite plan, the monopoly read, and the beachhead sequence. The Position phase order now runs positioning, zero-to-one, business-model-canvas, vision-and-manifesto — the creation verdict precedes the model record. Roster table renumbered; zero-to-one's full entry added to references/roster.md.
