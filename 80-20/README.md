@@ -1,4 +1,4 @@
-# <img src="assets/icons/search-01.svg" width="20" height="20" alt="" /> eighty-twenty (open skill)
+# <img src="assets/icons/search-01.svg" width="20" height="20" alt="" /> 80/20 (open skill)
 
 **How to find where a result concentrates — and what to stop so the concentration gets the resource.** Start with one result and its measure. Rank its drivers from data; a ranking without measurement is labeled a guess. Take the top slice, then apply the split to the split — 20% to 4% to under 1% — until the surviving item is specific enough to act on this week. Then write the cut list: a disposition for everything outside the slice, the resource each cut frees, and the reallocation that moves it all onto the surviving item.
 

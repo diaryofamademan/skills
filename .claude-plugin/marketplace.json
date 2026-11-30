@@ -429,9 +429,9 @@
    ]
   },
   {
-   "name": "eighty-twenty",
+   "name": "80-20",
    "description": "Find where a result actually comes from: rank its drivers from data, recurse into the top slice until the surviving item is specific enough to act on this week, then write the cut list and reallocate what it frees.",
-   "source": "./",
+   "source": "./80-20",
    "strict": false,
    "skills": [
     "./eighty-twenty"
@@ -439,7 +439,7 @@
    "version": "0.1.0",
    "license": "MIT",
    "keywords": [
-    "eighty-twenty",
+    "80-20",
     "pareto",
     "concentration",
     "focus",

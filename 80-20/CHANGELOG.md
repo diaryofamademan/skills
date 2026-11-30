@@ -2,7 +2,7 @@
 
 ## 0.1.0 — 2026-11-29
 
-First build, in publish shape from the first draft.
+First build, in publish shape from the first draft. Renamed from eighty-twenty to 80-20 the same day, before any launch — the concept is written with numbers.
 
 - The eight-step procedure: one result named with its measure and period, guardrails recorded before any ranking; the drivers ranked by measured share, with any unmeasured level labeled a guess; the top slice taken — or no concentration found, recorded as a valid result; the recursion two to three levels down, from the 20% to the 4% to under 1%; the chilies test as the stop rule; the cut list giving every item outside the final slice a disposition (stop, hand off, simplify, automate, refuse to add) and the resource it frees; the zero-based reallocation close, amounts named; and the handoffs and re-run triggers.
 

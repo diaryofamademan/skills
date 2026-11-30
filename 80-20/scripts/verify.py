@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the eighty-twenty package is in publish shape.
+"""Verify the 80-20 package is in publish shape.
 
 Checks: frontmatter (name, version), CHANGELOG head matches the version,
 README follows the standard layout in order, the references index lists
@@ -24,8 +24,8 @@ readme = read("README.md")
 changelog = read("CHANGELOG.md")
 
 m = re.search(r"^name:\s*(\S+)\s*$", skill, re.M)
-if not m or m.group(1) != "eighty-twenty":
-    fails.append("frontmatter name is not eighty-twenty")
+if not m or m.group(1) != "80-20":
+    fails.append("frontmatter name is not 80-20")
 v = re.search(r"^version:\s*(\S+)\s*$", skill, re.M)
 version = v.group(1) if v else None
 if not version:
@@ -70,4 +70,4 @@ if fails:
     for f in fails:
         print(" -", f)
     sys.exit(1)
-print(f"VERIFY PASS — eighty-twenty {version}, publish shape complete")
+print(f"VERIFY PASS — 80-20 {version}, publish shape complete")
