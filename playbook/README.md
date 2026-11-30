@@ -84,4 +84,4 @@ MIT — see [`SKILL.md`](./SKILL.md) front matter. Third-party sources remain un
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-Current skill version: **0.1.2** — see `version` in [`SKILL.md`](./SKILL.md) front matter. History: [`CHANGELOG.md`](./CHANGELOG.md).
+Current skill version: **0.1.3** — see `version` in [`SKILL.md`](./SKILL.md) front matter. History: [`CHANGELOG.md`](./CHANGELOG.md).

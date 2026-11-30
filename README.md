@@ -89,7 +89,7 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 
 | Skill | What it does | Status |
 | --- | --- | --- |
-| [playbook](./playbook/) | The **router** for this collection. Hand it a task with **no skills named**: it classifies the task, selects the playbook skills whose triggers it matches, runs each one **for real and in order** — understand, decide, position, plan, say — and merges the results into **one deliverable** that closes by naming which skills ran and what each one changed. | **v0.1.2** |
+| [playbook](./playbook/) | The **router** for this collection. Hand it a task with **no skills named**: it classifies the task, selects the playbook skills whose triggers it matches, runs each one **for real and in order** — understand, decide, position, plan, say — and merges the results into **one deliverable** that closes by naming which skills ran and what each one changed. | **v0.1.3** |
 
 ## How to use
 

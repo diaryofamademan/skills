@@ -30,7 +30,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** a rebuilt option compared against the status quo, with floor math, an idiot index where money is involved, a reasoning trace that cites its truths, and a fix list with owners. Hands flow problems to fix-the-bottleneck and actor-dependent unknowns to game-theory-for-decisions.
 
-### eighty-twenty
+### 80-20
 
 - **Owns:** where a result concentrates: one result named with its measure, its drivers ranked from data — a ranking without measurement labeled a guess — the top slice taken and recursed two to three levels, from the 20% to the 4% to under 1%, until the surviving item is specific enough to act on this week. The other half of the deliverable: the cut list, with a disposition for everything outside the slice and the resource each cut frees, and the zero-based reallocation of that resource onto the surviving item.
 
@@ -38,7 +38,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** one result and its measure over a named period; the data the drivers can be ranked from, or the admission that a level is a guess; the guardrails — what must not be cut — named before the ranking starts.
 
-- **Hands off:** the eighty-twenty record — the ranking by level, the surviving item with its chilies-test action, the cut list with dispositions and freed resources, the reallocation with amounts named, and the re-run triggers. Hands a surviving item that is a flow constraint to fix-the-bottleneck. Calls check-your-premises at the ranking step, and first-principles-thinking when a level's drivers are disputed.
+- **Hands off:** the 80-20 record — the ranking by level, the surviving item with its chilies-test action, the cut list with dispositions and freed resources, the reallocation with amounts named, and the re-run triggers. Hands a surviving item that is a flow constraint to fix-the-bottleneck. Calls check-your-premises at the ranking step, and first-principles-thinking when a level's drivers are disputed.
 
 ### fix-the-bottleneck
 
@@ -152,9 +152,9 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Triggers:** a target being set — a year, a quarter, a launch, a raise; a target everyone already believes, because the current plan can hit it and it therefore asks nothing to change; a goal a team cannot act on because it is one large number; a run that is falling behind, where the instinct is to shrink the target to something defensible.
 
-- **Consumes:** the wanted outcome as it stands today and the baseline the multiple is taken from; the concentration read from eighty-twenty over the drivers that carry the result; the current business model in its three parts — what is sold and at what price, who it is sold to, how it is delivered.
+- **Consumes:** the wanted outcome as it stands today and the baseline the multiple is taken from; the concentration read from 80-20 over the drivers that carry the result; the current business model in its three parts — what is sold and at what price, who it is sold to, how it is delivered.
 
-- **Hands off:** the 10x record — the target with its multiple and guardrails, the route from the how-question, the model-test read, the decomposition with its indefensible multiplier, the action audit, and the re-run date. Calls eighty-twenty before it decomposes, zero-to-one and business-model-canvas at the model test, check-your-premises on any multiplier resting on an unmeasured premise, and fix-the-bottleneck at the monthly re-run.
+- **Hands off:** the 10x record — the target with its multiple and guardrails, the route from the how-question, the model-test read, the decomposition with its indefensible multiplier, the action audit, and the re-run date. Calls 80-20 before it decomposes, zero-to-one and business-model-canvas at the model test, check-your-premises on any multiplier resting on an unmeasured premise, and fix-the-bottleneck at the monthly re-run.
 
 ### one-page-marketing-plan
 

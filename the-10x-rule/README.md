@@ -16,7 +16,7 @@ It answers three questions:
 2. What does the decomposition require of each driver — and which multiplier cannot be defended?
 3. Is the planned action at the degree the target requires — and what happens, by rule, when the run falls behind?
 
-The skill runs standalone at a target-setting moment, a planning cycle, or a run that is falling behind. Its record chains outward: eighty-twenty runs before it, to find the drivers that carry the result; a failed model test hands off to zero-to-one and the business-model-canvas; the monthly re-run calls fix-the-bottleneck for its constraint question; and any planning skill that takes targets — the marketing plan first among them — borrows the finished record whole, guardrails and indefensible multiplier visible, or not at all.
+The skill runs standalone at a target-setting moment, a planning cycle, or a run that is falling behind. Its record chains outward: 80-20 runs before it, to find the drivers that carry the result; a failed model test hands off to zero-to-one and the business-model-canvas; the monthly re-run calls fix-the-bottleneck for its constraint question; and any planning skill that takes targets — the marketing plan first among them — borrows the finished record whole, guardrails and indefensible multiplier visible, or not at all.
 
 ## <img src="assets/icons/message-01.svg" width="20" height="20" alt="" /> Who it is for
 

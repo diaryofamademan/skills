@@ -1,6 +1,6 @@
 # References
 
-The depth material for the playbook skill, version **0.1.2**. `SKILL.md` carries the procedure; these files carry the full roster it selects from and one complete run it points to.
+The depth material for the playbook skill, version **0.1.3**. `SKILL.md` carries the procedure; these files carry the full roster it selects from and one complete run it points to.
 
 | File | What it holds |
 | --- | --- |
