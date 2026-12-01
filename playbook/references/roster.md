@@ -144,6 +144,16 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the statements at three lengths, with the decision-gate result. Drafts that fail the gate are reported as drafts, not shipped as vision.
 
+### mascot-system
+
+- **Owns:** recurring-character illustration — character bibles, panel grammar, chained generation, and the drift check that keeps one character recognisably the same across every image. It produces images only: headlines, captions, and the signature block are text layers behind flags (`headline`, `caption`, `signature`), all off by default and set by the caller.
+
+- **Triggers:** any piece that must show a recurring character consistently — carousels, decks, character-led video, a mascot carried across a launch.
+
+- **Consumes:** the piece's panel list or storytelling's scene cards, the series' character bible with its reference anchors, and the caller's text-layer flags for the job.
+
+- **Hands off:** the finished images in order, a drift-check result per panel, and any bible updates the run made. Channel-operator calls it at its assets stage when a channel's style bible names a character system.
+
 ## Plan
 
 ### the-10x-rule
@@ -186,7 +196,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** an episode package — script with sources, storyboard, final cut uploaded unlisted, three title options, thumbnail, description — plus the channel state updates. Its publish gate binds every run it joins: nothing publishes without the channel owner's approval of the exact final video, title, and thumbnail. Calls storytelling at the script and storyboard stages, comms at script and packaging, first-principles-thinking and game-theory-for-decisions at setup.
 
-## Say
+## Write
 
 ### comms
 
@@ -228,16 +238,6 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the story structure — arc, hook, chapter turns, scene functions — delivered as scene cards a producer can build from, which funnel-operator builds episodes on and comms builds moments on. It owns the shape of the telling, never the facts being told: claims still trace to their sources under the consuming skill's rules.
 
-### mascot-system
-
-- **Owns:** recurring-character illustration — character bibles, panel grammar, chained generation, and the drift check that keeps one character recognisably the same across every image. It produces images only: headlines, captions, and the signature block are text layers behind flags (`headline`, `caption`, `signature`), all off by default and set by the caller.
-
-- **Triggers:** any piece that must show a recurring character consistently — carousels, decks, character-led video, a mascot carried across a launch.
-
-- **Consumes:** the piece's panel list or storytelling's scene cards, the series' character bible with its reference anchors, and the caller's text-layer flags for the job.
-
-- **Hands off:** the finished images in order, a drift-check result per panel, and any bible updates the run made. Channel-operator calls it at its assets stage when a channel's style bible names a character system.
-
 ### interview-yourself
 
 - **Owns:** content drawn from a person's own lived experience by interview: an interviewer that asks questions a stranger already cares about, with the receipt drawn from the subject's own week and the numbers researched and attached before asking, so the subject answers out loud in about thirty seconds and the answers become the content.
@@ -247,6 +247,8 @@ Two standing support skills sit outside this roster and are never selected per t
 - **Consumes:** the subject's week and work as the receipt source, the skill or topic being launched, and researched numbers attached to each prompt before it is asked.
 
 - **Hands off:** the interview prompts, teed up with their context, and — once the subject answers — the raw material that comms and write-in-your-voice shape into posts and pages. Inside a router run it is a stage that waits on a human: the run prepares the prompts and marks the content steps behind them as pending the answers.
+
+## Video
 
 ### podcast-yourself
 

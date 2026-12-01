@@ -106,13 +106,13 @@ The router selects from the Made Man Playbooks. The summary below is the selecti
 | 14 | one-page-marketing-plan | The whole marketing system on one page | Plan |
 | 15 | cold-outreach | First messages to people with no prior relationship | Plan |
 | 16 | funnel-operator | A video channel run as a system, episode after episode | Plan |
-| 17 | comms | Public moments, and how a thing is said | Say |
-| 18 | write-in-your-voice | Drafting in a named person's real voice, built from their speech | Say |
-| 19 | stop-the-scroll | Whether content earns attention: the hook and the call to action | Say |
-| 20 | storytelling | Narrative structure, the hook, and what every scene is for | Say |
-| 21 | mascot-system | Recurring-character illustration: character bibles, panel grammar, drift checks | Say |
-| 22 | interview-yourself | Content drawn from a person's own lived experience, by interview | Say |
-| 23 | podcast-yourself | A talking-head video prepped from counted results and documented receipts: the riff sheet and the edit brief | Say |
+| 17 | comms | Public moments, and how a thing is said | Write |
+| 18 | write-in-your-voice | Drafting in a named person's real voice, built from their speech | Write |
+| 19 | stop-the-scroll | Whether content earns attention: the hook and the call to action | Write |
+| 20 | storytelling | Narrative structure, the hook, and what every scene is for | Write |
+| 21 | mascot-system | Recurring-character illustration: character bibles, panel grammar, drift checks | Position |
+| 22 | interview-yourself | Content drawn from a person's own lived experience, by interview | Write |
+| 23 | podcast-yourself | A talking-head video prepped from counted results and documented receipts: the riff sheet and the edit brief | Video |
 | 24 | playbook | This router: selection, order, merge, and the closing line | — |
 
 Two standing support skills sit outside the routed roster and are called by the writing pass in step 7 of every run: **work-humanizer** (rewrite mode) and **writing-styles** (the plain rules). They are not selected per task. They are how every merged deliverable gets finished.
@@ -143,11 +143,13 @@ Run the selected skills in the collection's fixed order:
 
 2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, 10x-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
 
-3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, and what it stands for — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
+3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto, mascot-system. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, what it stands for, and the recurring character it is recognised by — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
 
 4. **Plan** — the-10x-rule, one-page-marketing-plan, cold-outreach, funnel-operator. The target first — set at the size the current model cannot reach, with its driver math — then the system that carries the position to market: the plan, the first messages, the channel. The target runs first inside the phase because the plan is built to carry the target's numbers, not the other way round.
 
-5. **Say** — comms, write-in-your-voice, stop-the-scroll, storytelling, mascot-system, interview-yourself, podcast-yourself. The words and the pictures: the moment named and said plainly, in the owner's voice where the voice is the owner's, with a hook that earns the attention, a story shape that holds it, a recurring character drawn the same in every frame, and — for launches — the owner's own answers as the only source. A talking-head video gets its riff sheet here: the counted shapes and the sorted claims, built into beats the performer can riff from and the edit can weave.
+5. **Write** — comms, write-in-your-voice, stop-the-scroll, storytelling, interview-yourself. The words: the moment named and said plainly, in the owner’s voice where the voice is the owner’s, with a hook that earns the attention, a story shape that holds it, and — for launches — the owner’s own answers as the only source.
+
+6. **Video** — podcast-yourself. The talking-head video: its riff sheet is built here — the counted shapes and the sorted claims, built into beats the performer can riff from and the edit can weave.
 
 The order is load-bearing because the collection is built as a chain of consumption: the marketing plan consumes the positioning record, the channel config consumes the position, comms says a position it does not set. A skill later in the order that finds its input missing does not improvise it — it sends the run back to the earlier skill that owns it.
 

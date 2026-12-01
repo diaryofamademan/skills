@@ -62,6 +62,7 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 | [positioning](./positioning/) | Decide what a product will be thought of as, before a launch, a repositioning, or a new segment. Work five components in order: what buyers would do instead, what the product uniquely has, what that is worth **with proof**, who cares most, and the **category last**. Then pass it through a strategy gate that demands **named trade-offs** and separates table stakes from real differences. Get back a positioning record: the owned concept, the category, the named alternatives, the best-fit customers, and the trade-offs. | **v0.2.1** |
 | [business-model-canvas](./business-model-canvas/) | State how a business makes money on **one sheet**, and test it. A fit test picks the **Lean Canvas** while the model is still being searched for, or the nine-block **Business Model Canvas** once it is found. Fill the sheet from evidence. Then rank the **riskiest assumptions**, each with its next test. | **v0.1.3** |
 | [vision-and-manifesto](./vision-and-manifesto/) | Write a **vision, mission, or manifesto** that does work. One core set of beliefs at three lengths: the vision as a **picturable future** with a number on it, the mission as the work now, and a manifesto only when a public job exists for one. It ships only when the statements **change real decisions** about hiring, firing, and money. | **v0.1.3** |
+| [mascot-system](./mascot-system/) | Keep a **recurring character the same** across every image — a strip, a carousel, a deck, a character-led video. A **character bible** holds the cast. Each image is generated against the approved images before it, and a **drift check** fails anything that wanders before it ships. The skill produces **images only**: headlines, captions, and a signature block are optional text layers, each behind its own flag, all off by default. | **v0.1.0** |
 
 ### Plan
 
@@ -73,7 +74,7 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 | [inbound-sponsorship](./inbound-sponsorship/) | Run the **inbound** sponsorship desk for a media property: triage inquiries against a bar, sort them into **pricing lanes**, negotiate on evidence, structure **hybrid deals with a floor**, and run each placement through its lifecycle to renewal. Includes a **reputation check** and a custody test for sponsors whose business holds their customers' money. | **v0.1.3** |
 | [funnel-operator](./funnel-operator/) | Run a **video channel as a system**, not as one-off uploads. Set the channel up once as a **single config file**. Then run the whole funnel: research feeds the topic engine, every episode moves through the **same nine stages** — topic engine, script, storyboard, assets, voice and music, assembly, packaging, publish gate, numbers read — distribution carries each episode to the channel's other platforms, and a **scoreboard** reads the funnel end to end. A second channel costs a new config, not a new method. | **v0.6.0** |
 
-### Say
+### Write
 
 | Skill | What it does | Status |
 | --- | --- | --- |
@@ -81,9 +82,13 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 | [write-in-your-voice](./write-in-your-voice/) | Write in a person's real voice, built from how they actually speak. First build a bank of their own words, from their speech. Draft from their own sentences. Then check the draft's shape, not just its words. | **v1.2.6** |
 | [stop-the-scroll](./stop-the-scroll/) | Build content whose hook and call to action each stand out among a hundred pieces, and stand alone with nothing around them. The frame is AIDA, with the ends hardened, over a middle anyone can follow, about impact. | **v0.4.1** |
 | [interview-yourself](./interview-yourself/) | An AI interviewer that asks questions a stranger already cares about, with the receipt from your own week and the numbers attached, so your answers out loud become posts. | **v0.1.4** |
-| [podcast-yourself](./podcast-yourself/) | Prep a **talking-head video** before the camera rolls. Mine the performer's own posts for the shapes that already worked. Sort every claim by who can say it. Then build a **riff sheet** — one question per beat, the receipt to hit, the line to land — plus the **edit brief** the footage is cut under. | **v0.2.0** |
 | [storytelling](./storytelling/) | Design a story that **holds to the end**: the arc, the structure, the hook, the scenes, the ending. Every lesson in its evidence base carries a **label** — measured, practitioner, framing, platform-declared, or observed — so a choice never borrows more authority than it has. It hands off **scene cards** a producer can build from, and closes the loop by reading the published piece's **retention data** against the lessons it used. | **v0.1.0** |
-| [mascot-system](./mascot-system/) | Keep a **recurring character the same** across every image — a strip, a carousel, a deck, a character-led video. A **character bible** holds the cast. Each image is generated against the approved images before it, and a **drift check** fails anything that wanders before it ships. The skill produces **images only**: headlines, captions, and a signature block are optional text layers, each behind its own flag, all off by default. | **v0.1.0** |
+
+### Video
+
+| Skill | What it does | Status |
+| --- | --- | --- |
+| [podcast-yourself](./podcast-yourself/) | Prep a **talking-head video** before the camera rolls. Mine the performer's own posts for the shapes that already worked. Sort every claim by who can say it. Then build a **riff sheet** — one question per beat, the receipt to hit, the line to land — plus the **edit brief** the footage is cut under. | **v0.2.0** |
 
 ### The router
 
