@@ -1,7 +1,7 @@
 ---
 name: mascot-system
 description: "Use when a piece must show a recurring character and the character has to stay the same across every image: a cartoon strip, a carousel, a deck, a character-led video. The skill produces images only — clean panels generated from a character bible, chained so each approved image anchors the next, and passed through a drift check before anything ships. Headlines, captions, and a signature block are optional text layers, each behind its own flag, all off by default. Returns the finished images, a drift-check result per image, and any updates to the character bible."
-version: 0.2.0
+version: 0.3.0
 author: "Open skills contributors"
 license: MIT
 metadata:
@@ -60,6 +60,8 @@ Use it when a character has to survive more than one image:
 6. **The art itself stays text-free.** Generation prompts forbid letters, numbers, logos, and signage in the image. Any text a model draws into the art fails the panel outright. Real text is set as type at assembly, in the text layers, where it stays crisp and correctable.
 
 7. **Positions never move.** The panel box, the padding, and — when their flags are on — the headline, caption, and signature positions are series constants recorded in the bible. A piece that moves them has broken the series, even if every character is perfect.
+
+9. **The check binds every image of the character, wherever it ships.** There is no quick-image exception. A single scene made for another deliverable — one slide in someone else’s deck, one page, one post — goes through the same chained generation and the same drift check as a full piece. An image of a bible character made outside the chain is unapproved by definition, and it ships nowhere. Most drift enters through exactly this door: a one-off image made fast, by hand, outside the skill, because it was “only one picture.”
 
 8. **Write the output plain.** Every human-facing note this skill returns — drift results, bible updates, delivery notes — is written the way a person says it out loud: short sentences, one idea each, plain words, numbers spoken the way people say them. Exact figures live in specs and tables.
 
