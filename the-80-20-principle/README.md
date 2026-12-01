@@ -1,4 +1,4 @@
-# <img src="assets/icons/search-01.svg" width="20" height="20" alt="" /> 80/20 (open skill)
+# <img src="assets/icons/search-01.svg" width="20" height="20" alt="" /> The 80/20 Principle (open skill)
 
 **How to find where a result concentrates — and what to stop so the concentration gets the resource.** Start with one result and its measure. Rank its drivers from data; a ranking without measurement is labeled a guess. Take the top slice, then apply the split to the split — 20% to 4% to under 1% — until the surviving item is specific enough to act on this week. Then write the cut list: a disposition for everything outside the slice, the resource each cut frees, and the reallocation that moves it all onto the surviving item.
 
@@ -75,5 +75,7 @@ Improvements are welcome. The bar is the same as the method: a proposed change n
 MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
+
+0.2.0 — renamed to The 80/20 Principle, with Richard Koch folded in as a source. See `CHANGELOG.md`.
 
 0.1.0 — first build: the measured ranking with the guess label, the recursion to under 1%, the chilies test, the cut list with its five dispositions, and the zero-based reallocation close as the output contract's center of weight. See `CHANGELOG.md`.

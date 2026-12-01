@@ -1,14 +1,14 @@
 ---
-name: 80-20
+name: the-the-80-20-principle-principle
 description: "Use when a result matters and too many things claim to drive it: the run names one result and its measure, ranks its drivers from data — a ranking without measurement is labeled a guess — takes the top slice, and recurses into it two to three levels, from the 20% to the 4% to under 1%, until the surviving item is specific enough to act on this week. It then writes the other half of the deliverable: the cut list, with a disposition for everything outside the slice and the resource each cut frees, and closes by reallocating that resource onto the surviving item, zero-based, amounts named."
-version: 0.1.0
+version: 0.2.0
 author: Open skills contributors
 license: MIT
 metadata:
-  tags: [80-20, pareto, concentration, focus, cut-list, reallocation, strategy]
+  tags: [the-80-20-principle, pareto, concentration, focus, cut-list, reallocation, strategy]
 ---
 
-# <img src="assets/icons/search-01.svg" width="20" height="20" alt="" /> 80/20
+# <img src="assets/icons/search-01.svg" width="20" height="20" alt="" /> The 80/20 Principle
 
 > **How to read this**
 >
@@ -33,7 +33,7 @@ flowchart LR
 
 ## Sources
 
-Full credit table: [`references/the-evidence.md`](references/the-evidence.md). The pattern is Vilfredo Pareto's observation (1896–97) that distributions of land and income concentrate, named a principle by Joseph Juran (*Quality Control Handbook*, 1951) as "the vital few and the trivial many." The recursive use — apply the split to the split, several levels down — is consulting practice, carried here by Eric Partaker's published account of his McKinsey training and his own businesses. The reallocation close rests on consulting research on budget movement, reported secondhand and graded as such. The pattern is a prompt to measure, not a law of nature, and the skill grades it as one.
+Full credit table: [`references/the-evidence.md`](references/the-evidence.md). The pattern is Vilfredo Pareto's observation (1896–97) that distributions of land and income concentrate, named a principle by Joseph Juran (*Quality Control Handbook*, 1951) as "the vital few and the trivial many." The recursive use — apply the split to the split, several levels down — is consulting practice, carried here by Eric Partaker's published account of his McKinsey training and his own businesses. The reallocation close rests on consulting research on budget movement, reported secondhand and graded as such. The pattern is a prompt to measure, not a law of nature, and the skill grades it as one. Richard Koch’s *The 80/20 Principle* (1997) gave the pattern its popular form and its working distinction: 80/20 Analysis, the backward-looking measurement of a record, against 80/20 Thinking, the forward-looking hypothesis that says where to measure next. This skill’s measured rankings are the Analysis half; its labeled guesses are the Thinking half, marked as guesses until they are measured.
 
 ## When to use
 
@@ -133,7 +133,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **Step 7 hands off to fix-the-bottleneck** — when the surviving item is a flow constraint, the concentration work ends and the sequencing work begins, in that skill, with this record as its input.
 
-## Output contract — the 80-20 record
+## Output contract — the 80/20 record
 
 Every run returns one record. The result and its ranking lead, because a reader should know what was measured — and what was only guessed — before they read a single cut.
 

@@ -91,7 +91,7 @@ The router selects from the Made Man Playbooks. The summary below is the selecti
 | --- | --- | --- | --- |
 | 0 | check-your-premises | The premises every claim in the run rests on — verified at their sources before anything is built on them | Gate (before Understand) |
 | 1 | first-principles-thinking | Stripping a decision, design, or cost to truths that carry evidence, and rebuilding from the floor | Understand |
-| 2 | 80-20 | Where a result concentrates: the vital few drivers, recursed to the item actable this week, and the cut list that frees its resource | Understand |
+| 2 | the-80-20-principle | Where a result concentrates: the vital few drivers, recursed to the item actable this week, and the cut list that frees its resource | Understand |
 | 3 | fix-the-bottleneck | A running system's one constraint, and the order to relieve it in | Understand |
 | 4 | psychological-profiling | An evidence-graded profile of a person, from their own public words and record | Understand |
 | 5 | game-theory-for-decisions | Outcomes that depend on other actors' choices | Decide |
@@ -139,7 +139,7 @@ Run the selected skills in the collection's fixed order:
 
 0. **Gate** — check-your-premises. Before anything is understood, decided, or said: the premises the task's claims rest on — including the frame premises in its data, labels, and sources — are listed and the load-bearing ones verified at their sources. A run that will state a cause or call a fix done carries this gate inside the owning skill's own steps as well; the router runs it first so the frame is checked before the analysis builds on it.
 
-1. **Understand** — first-principles-thinking, 80-20, fix-the-bottleneck, psychological-profiling. What is true, what it costs at the floor, where the result concentrates and what stops feeding it, where the running system actually loses its output, and who the person across the table is, from their own record.
+1. **Understand** — first-principles-thinking, the-80-20-principle, fix-the-bottleneck, psychological-profiling. What is true, what it costs at the floor, where the result concentrates and what stops feeding it, where the running system actually loses its output, and who the person across the table is, from their own record.
 
 2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, 10x-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
 

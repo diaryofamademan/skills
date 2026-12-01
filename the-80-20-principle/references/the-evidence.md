@@ -14,6 +14,12 @@ What this skill rests on, source by source, with grades. The rule of the house: 
 
 **Grade.** Practitioner method with decades of measured use behind it in its home field. Defect counts are among the easiest rankings in business to measure honestly, which is part of why the method proved itself there first. The skill borrows Juran's discipline along with his name: rank the causes by count, from the record, and let the ranking — not the slogan — say where the vital few are.
 
+## The popular form: Koch
+
+**Source.** Richard Koch, *The 80/20 Principle* (1997). Koch carried Pareto's pattern out of economics into business and ordinary life, and drew the distinction this skill runs on: 80/20 Analysis — the backward-looking measurement of a record — versus 80/20 Thinking — the forward-looking hypothesis that tells you where to measure next. His working lessons: most inputs produce little; find the vital few customers, products, and hours, and multiply those.
+
+**Grade.** Practitioner synthesis, not new research: the pattern and the name predate the book (Pareto, Juran). What is Koch's is the framing and the reach — and the standing warning that the principle is a lens for finding concentration, not a law that guarantees it. The skill takes the distinction and the warning, and keeps its own discipline on top: a Thinking-stage claim stays labeled a guess until an Analysis-stage measurement replaces it.
+
 ## The recursive use: consulting practice
 
 **Source.** Eric Partaker's published account of his training at McKinsey and his later work as a founder and CEO coach ("Everything I Learned at McKinsey in 23 Minutes," 2026, and his six-shifts video of the same period). The practice as he reports it: do not apply the split once. Apply it to the result of the split, and again — from the 20% to the 4% to under 1% — until the item reached is specific enough to act on. His restaurant case is the worked example in this package.

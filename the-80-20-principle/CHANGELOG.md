@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 — 2026-11-30
+
+Renamed to The 80/20 Principle, and the name is now earned: Richard Koch's *The 80/20 Principle* (1997) is folded in as a source — a new evidence section grades it, and the Sources carry his Analysis/Thinking distinction, with the skill's labeled guesses named as the Thinking half. The procedure does not change.
+
+
 ## 0.1.0 — 2026-11-29
 
 First build, in publish shape from the first draft. Renamed from eighty-twenty to 80-20 the same day, before any launch — the concept is written with numbers.

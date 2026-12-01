@@ -18,7 +18,7 @@ metadata:
 >
 > - **Index:** [`references/README.md`](references/README.md) · **Public overview:** [`README.md`](README.md)
 
-**Not a substitute for the underlying work.** This skill sets targets and audits the action behind them. It does not find where a result concentrates (the 80-20 skill's ground), sequence work through a flow's constraint (the fix-the-bottleneck skill's ground), or test whether a venture creates something new (the zero-to-one skill's ground). See **Limits and boundaries**.
+**Not a substitute for the underlying work.** This skill sets targets and audits the action behind them. It does not find where a result concentrates (the the-80-20-principle skill's ground), sequence work through a flow's constraint (the fix-the-bottleneck skill's ground), or test whether a venture creates something new (the zero-to-one skill's ground). See **Limits and boundaries**.
 
 ```mermaid
 flowchart LR
@@ -51,7 +51,7 @@ Full credit table: [`references/the-evidence.md`](references/the-evidence.md). T
 
 - **As a forecast.** The decomposition is a thinking tool: it shows what would have to be true, driver by driver. It does not predict that those things will happen, and a record that presents its multipliers as a projection fails the output contract.
 
-- **As motivation by volume alone.** Massive action aimed at nothing burns resources at full speed on the wrong drivers. This skill chains after 80-20 for exactly that reason; a user who wants effort without concentration wants a speech, not this run.
+- **As motivation by volume alone.** Massive action aimed at nothing burns resources at full speed on the wrong drivers. This skill chains after the-80-20-principle for exactly that reason; a user who wants effort without concentration wants a speech, not this run.
 
 - **On a person.** The action audit grades the planned actions inside a plan. Grading an individual's character or worth is not this skill's ground, and the record never does it.
 
@@ -93,7 +93,7 @@ Every load-bearing claim is labeled here; the full table, with grades and limits
 
 ### Step 0 — Concentration first
 
-Before any target is decomposed, find out which drivers actually carry the result. **Sibling call — 80-20:** run the concentration read on the outcome the target concerns — rank its drivers from measured data, take the top slice, and recurse until the drivers are specific enough to act on. The decomposition in Step 5 is built on the drivers that survive this read, not on the full list of everything that touches the number. A driver ranked without measurement is labeled a guess in the record, per the premises rule below.
+Before any target is decomposed, find out which drivers actually carry the result. **Sibling call — the-80-20-principle:** run the concentration read on the outcome the target concerns — rank its drivers from measured data, take the top slice, and recurse until the drivers are specific enough to act on. The decomposition in Step 5 is built on the drivers that survive this read, not on the full list of everything that touches the number. A driver ranked without measurement is labeled a guess in the record, per the premises rule below.
 
 ### Step 1 — Set the target
 
@@ -127,7 +127,7 @@ Close with the standing rule and the calendar. **The rule:** when the run falls 
 
 This skill does not run alone; the playbook is one playbook, and a skill calls the siblings its work needs, by name, at the step that needs them. The calls are steps, not suggestions:
 
-- **Step 0 calls 80-20** — the target is decomposed only over the drivers that measurably carry the result, so the multipliers are assigned where the concentration is. Massive action without this call is volume aimed by habit.
+- **Step 0 calls the-80-20-principle** — the target is decomposed only over the drivers that measurably carry the result, so the multipliers are assigned where the concentration is. Massive action without this call is volume aimed by habit.
 
 - **Step 4 calls zero-to-one** — when the model test fails because the target needs something created rather than scaled, the creation verdict is taken there first, and this run does not assume a creation the test has not passed.
 
@@ -187,7 +187,7 @@ Review date:          <when this record is next re-examined, trigger or not>
 
 - **The ten is a calibration override, not a measurement.** Nothing in the sources derives ten from data. The number exists because underestimation is the observed habit — targets set at what seems reasonable, effort set at what seems sufficient, both discounted again for comfort — and a large round multiplier breaks the habit in one move. A run that presents the ten as a finding of fact has misstated its own foundation. Where the right multiple is three, the run uses three and says why: the test is whether the current model can reach it, not the digit.
 
-- **Massive action without concentration burns resources at full speed on the wrong drivers.** Volume is this doctrine's engine and its main hazard. Ten times the action on a driver that carries two percent of the result is waste performed with conviction. That is why this skill chains after 80-20 and calls fix-the-bottleneck for sequencing: concentration decides where, the constraint decides what first, and only then does the degree of action decide how hard. A run that skips the concentration call has not followed the procedure, whatever its target says.
+- **Massive action without concentration burns resources at full speed on the wrong drivers.** Volume is this doctrine's engine and its main hazard. Ten times the action on a driver that carries two percent of the result is waste performed with conviction. That is why this skill chains after the-80-20-principle and calls fix-the-bottleneck for sequencing: concentration decides where, the constraint decides what first, and only then does the degree of action decide how hard. A run that skips the concentration call has not followed the procedure, whatever its target says.
 
 - **Guardrails are load-bearing.** The doctrine's pressure runs one way — bigger target, more action, never shrink — and pressure like that finds the weakest constraint and eats it: the cash floor, the quality bar, the people. The anatomy step exists to name those constraints before the pressure builds, and the record treats a guardrail breach as a failed run, full stop. A user whose guardrails are decorative should be told the run will find that out in the worst month, not the best.
 
@@ -197,7 +197,7 @@ Review date:          <when this record is next re-examined, trigger or not>
 
 - **Dominate is a posture, not a license.** Cardone's framing — dominate a sector rather than compete in it — is used here for one narrow point: that effort sized to the field's average produces the field's average result. It is not advice about conduct toward competitors, customers, or markets, and a run never recommends deceiving, excluding, or harming anyone in a target's name.
 
-- **Not 80-20.** That skill measures where a result concentrates and what to stop feeding. This skill sets the target's size and audits the action behind it. The two chain — concentration first, then the target over the concentrated drivers — and neither substitutes for the other.
+- **Not the-80-20-principle.** That skill measures where a result concentrates and what to stop feeding. This skill sets the target's size and audits the action behind it. The two chain — concentration first, then the target over the concentrated drivers — and neither substitutes for the other.
 
 - **Not fix-the-bottleneck.** That skill finds the one constraint whose change moves a flow most, and sequences the work. This skill calls it at the monthly re-run; it does not do the constraint's job inside a target-setting run.
 

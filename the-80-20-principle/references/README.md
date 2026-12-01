@@ -1,6 +1,6 @@
 # References
 
-The depth material for the 80-20 skill, version **0.1.0**. `SKILL.md` carries the procedure; these files carry the evidence and its limits, the ranking and the recursion worked slowly, the cut list and the reallocation close, and a public worked example it points to.
+The depth material for the the-80-20-principle skill, version **0.2.0**. `SKILL.md` carries the procedure; these files carry the evidence and its limits, the ranking and the recursion worked slowly, the cut list and the reallocation close, and a public worked example it points to.
 
 | File | What it holds |
 | --- | --- |
