@@ -174,7 +174,7 @@ This skill names its siblings and calls them at set points. It never absorbs the
 
 - **Storytelling** — before step 3, when the piece carries a story: storytelling owns the narrative — arc, hook, scene function — and hands this skill scene cards. This skill turns cards into panels. A panel that makes no point is a storytelling problem sent back upstream, not a drawing problem.
 - **Channel-operator** — the reverse call: a channel's operator skill calls this skill at its assets stage whenever the channel's style bible names a character system. The channel's style bible declares which text layers, if any, this skill applies, by setting the flags. Captions for video are normally the operator's assembly job, not this skill's — the flag stays off unless the style bible says otherwise.
-- **Comms** — when a flagged text layer carries public copy: comms owns how a public moment is said. This skill sets the type; it does not choose the words.
+- **Comms** — when a flagged text layer carries public copy: say-it-yourself owns how a public moment is said. This skill sets the type; it does not choose the words.
 - **Stop-the-scroll** — when a headline layer is on and the piece must earn attention in a feed: the hook discipline is stop-the-scroll's. This skill keeps the headline to one line in its fixed place; whether the line earns the stop is the sibling's call.
 
 ## <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> Output contract

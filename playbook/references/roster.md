@@ -112,7 +112,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** buyer evidence — win and loss accounts, what customers would do instead, the language happy customers use. Where the evidence is thin, the run says so at the step it thins.
 
-- **Hands off:** the positioning record — owned concept, market category, competitive frame, best-fit customers, trade-offs, plus the supporting record — written to be consumed directly as the message square of one-page-marketing-plan and as the position fields of a funnel-operator config. Calls first-principles-thinking at the evidence step and comms at the statement step.
+- **Hands off:** the positioning record — owned concept, market category, competitive frame, best-fit customers, trade-offs, plus the supporting record — written to be consumed directly as the message square of one-page-marketing-plan and as the position fields of a funnel-operator config. Calls first-principles-thinking at the evidence step and say-it-yourself at the statement step.
 
 ### zero-to-one
 
@@ -194,11 +194,11 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** a positioning record, consumed whole into the channel config; the marketing plan's media and capture squares, which the config's funnel endpoint must match; the channel folder's backlog, style bible, and ledgers.
 
-- **Hands off:** an episode package — script with sources, storyboard, final cut uploaded unlisted, three title options, thumbnail, description — plus the channel state updates. Its publish gate binds every run it joins: nothing publishes without the channel owner's approval of the exact final video, title, and thumbnail. Calls storytelling at the script and storyboard stages, comms at script and packaging, first-principles-thinking and game-theory-for-decisions at setup.
+- **Hands off:** an episode package — script with sources, storyboard, final cut uploaded unlisted, three title options, thumbnail, description — plus the channel state updates. Its publish gate binds every run it joins: nothing publishes without the channel owner's approval of the exact final video, title, and thumbnail. Calls storytelling at the script and storyboard stages, say-it-yourself at script and packaging, first-principles-thinking and game-theory-for-decisions at setup.
 
 ## Write
 
-### comms
+### say-it-yourself
 
 - **Owns:** public moments and how a thing is said — announcements, launches, crises, responses, and the everyday content that decides whether anyone is listening when the moments come. The story is the founder's job: this skill names the moment, sorts the claims by who can say them, builds the narrative, and runs the plain-writing gate.
 
@@ -216,7 +216,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the person's speech — recordings, transcripts, dictations. Published posts alone are a known failure mode this skill exists to correct.
 
-- **Hands off:** the voice profile and drafts that pass its shape gate. Inside a router run, it governs any passage that must sound like the named person, under comms' direction for the moment.
+- **Hands off:** the voice profile and drafts that pass its shape gate. Inside a router run, it governs any passage that must sound like the named person, under say-it-yourself's direction for the moment.
 
 ### stop-the-scroll
 
@@ -226,7 +226,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the content and the position it carries. It hardens the ends of a piece whose middle and message already exist.
 
-- **Hands off:** the hook and the call to action, rebuilt to stand alone, and the middle checked for impact. It does not set the message — that is the position's and comms' work upstream of it.
+- **Hands off:** the hook and the call to action, rebuilt to stand alone, and the middle checked for impact. It does not set the message — that is the position's and say-it-yourself's work upstream of it.
 
 ### storytelling
 
@@ -236,7 +236,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the material to be shaped, the format's constraints (length, chapter rhythm, voice), and the position the story must carry.
 
-- **Hands off:** the story structure — arc, hook, chapter turns, scene functions — delivered as scene cards a producer can build from, which funnel-operator builds episodes on and comms builds moments on. It owns the shape of the telling, never the facts being told: claims still trace to their sources under the consuming skill's rules.
+- **Hands off:** the story structure — arc, hook, chapter turns, scene functions — delivered as scene cards a producer can build from, which funnel-operator builds episodes on and say-it-yourself builds moments on. It owns the shape of the telling, never the facts being told: claims still trace to their sources under the consuming skill's rules.
 
 ### interview-yourself
 
@@ -246,7 +246,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the subject's week and work as the receipt source, the skill or topic being launched, and researched numbers attached to each prompt before it is asked.
 
-- **Hands off:** the interview prompts, teed up with their context, and — once the subject answers — the raw material that comms and write-in-your-voice shape into posts and pages. Inside a router run it is a stage that waits on a human: the run prepares the prompts and marks the content steps behind them as pending the answers.
+- **Hands off:** the interview prompts, teed up with their context, and — once the subject answers — the raw material that say-it-yourself and write-in-your-voice shape into posts and pages. Inside a router run it is a stage that waits on a human: the run prepares the prompts and marks the content steps behind them as pending the answers.
 
 ## Video
 
@@ -258,7 +258,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the video's job in one sentence with its one action, the performer's recent content counts from a named source over a stated window, and the documented receipts behind the claims.
 
-- **Hands off:** the riff sheet (beats in filming order, four lines each), the edit brief in its fixed five-step order, and the evidence note with the counts, the claim sort, and the cut list. Calls stop-the-scroll at its mining step, comms at its claim sort, storytelling at its beat order, and fundraising at its invitation beat. Boundary: interview-yourself draws material out by interview when none exists yet; funnel-operator runs a channel as a system, where this skill preps one video.
+- **Hands off:** the riff sheet (beats in filming order, four lines each), the edit brief in its fixed five-step order, and the evidence note with the counts, the claim sort, and the cut list. Calls stop-the-scroll at its mining step, say-it-yourself at its claim sort, storytelling at its beat order, and fundraising at its invitation beat. Boundary: interview-yourself draws material out by interview when none exists yet; funnel-operator runs a channel as a system, where this skill preps one video.
 
 ## The router itself
 

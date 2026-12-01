@@ -16,7 +16,7 @@ It answers three questions:
 2. Who cares most, narrowly enough to win first — and what will the company refuse, in customers and in offers, to hold the position?
 3. In which buying situations must buyers think of this brand, and how will anyone know whether they do?
 
-The skill runs standalone for a launch, a repositioning, or a new segment, and its output record is the input its sibling skills expect: the one-page-marketing-plan skill takes the record's chain-out block as its message square, comms says the position in public moments, and fundraising borrows it whole for a raise.
+The skill runs standalone for a launch, a repositioning, or a new segment, and its output record is the input its sibling skills expect: the one-page-marketing-plan skill takes the record's chain-out block as its message square, say-it-yourself says the position in public moments, and fundraising borrows it whole for a raise.
 
 ## <img src="assets/icons/message-01.svg" width="20" height="20" alt="" /> Who it is for
 

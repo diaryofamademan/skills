@@ -60,7 +60,7 @@ Schwartz is labeled the way Ries and Trout are labeled above: a practitioner fra
 
 ## When not to use
 
-- **Not to write copy.** This skill decides what position is owned. Headlines, launch posts, and campaign lines are comms' work, downstream of the record this skill returns.
+- **Not to write copy.** This skill decides what position is owned. Headlines, launch posts, and campaign lines are say-it-yourself's work, downstream of the record this skill returns.
 
 - **Not to set a pitch.** A raise borrows the finished position. If a deck needs a different concept than the market position, that is a warning about one of them, and it is resolved here or in the market evidence — never by quietly editing the position for the room.
 
@@ -177,7 +177,7 @@ The run ends by assembling the positioning record (the output contract below) an
 
 > For (best-fit segment) who (the compelling reason to buy), (product) is a (market category) that (the key proved benefit). Unlike (the named alternative), (product) (the key difference).
 
-If any slot cannot be filled from the steps above — no named alternative, no proved benefit, a segment too wide to name — the position is not finished, and the empty slot names the step to redo. The statement is a check, not the deliverable: the record is the deliverable. One last test on the statement, from the comms discipline: **say it out loud.** If it cannot be said in one breath, in words a buyer uses, it fails — positions are carried by people repeating them, and nobody repeats a sentence they cannot say.
+If any slot cannot be filled from the steps above — no named alternative, no proved benefit, a segment too wide to name — the position is not finished, and the empty slot names the step to redo. The statement is a check, not the deliverable: the record is the deliverable. One last test on the statement, from the say-it-yourself discipline: **say it out loud.** If it cannot be said in one breath, in words a buyer uses, it fails — positions are carried by people repeating them, and nobody repeats a sentence they cannot say.
 
 ## The tensions, resolved
 
@@ -207,7 +207,7 @@ The sources behind this skill disagree in four places. The resolutions are part 
 
 7. **Framing is not evidence.** The mind-first axiom frames the work. No author's "law" is a rule in this procedure unless the buying evidence carries it.
 
-8. **One position, for the market.** The record holds a single position. Other skills borrow it whole: comms says it, fundraising pitches with it, the plan plans around it. Adapting the position per audience — a bigger category for investors, a softer claim for a partner — is out of bounds; emphasis may vary, the position may not.
+8. **One position, for the market.** The record holds a single position. Other skills borrow it whole: say-it-yourself says it, fundraising pitches with it, the plan plans around it. Adapting the position per audience — a bigger category for investors, a softer claim for a partner — is out of bounds; emphasis may vary, the position may not.
 
 9. **Positions are set on evidence, and re-run on evidence.** A position changes when buyer evidence changes — new alternatives, a proved or disproved claim, a segment that stops fitting — through a new run of this skill, not by drift.
 
@@ -217,7 +217,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **At the evidence step, call first-principles-thinking** — the category is decomposed to what buyers actually pay for and what the product provably does, before any frame is chosen.
 
-- **At the statement step, call comms** — the position is written to be repeated by other people: short enough to survive retelling, plain enough to survive a tired reader.
+- **At the statement step, call say-it-yourself** — the position is written to be repeated by other people: short enough to survive retelling, plain enough to survive a tired reader.
 
 - **On completion, hand off to one-page-marketing-plan** — the adopted position is that skill's input; the plan is where the position becomes channels and cadence.
 
@@ -264,7 +264,7 @@ Buyer quotes, proof figures, and the statement stay exact — they are evidence.
 
 ## Limits and boundaries
 
-- **Boundary — comms.** Comms owns public moments and how a thing is said: the launch post, the campaign, the words at the moment of contact. Positioning decides what position is owned, upstream of all of that. If a piece of copy needs a different position to work, the finding goes back to a positioning run; copy does not quietly reposition the company.
+- **Boundary — say-it-yourself.** Comms owns public moments and how a thing is said: the launch post, the campaign, the words at the moment of contact. Positioning decides what position is owned, upstream of all of that. If a piece of copy needs a different position to work, the finding goes back to a positioning run; copy does not quietly reposition the company.
 
 - **Boundary — fundraising.** Fundraising owns one concept inside a raise. It borrows the finished position from the record and adapts emphasis for the room; it does not set, widen, or soften the position. Investor pressure for a bigger category or a different concept is market evidence to be tested by a new run of this skill — never a deck edit that becomes the position by repetition.
 

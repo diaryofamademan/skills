@@ -1,4 +1,4 @@
-# <img src="assets/icons/megaphone-01.svg" width="20" height="20" alt="" /> comms (open skill)
+# <img src="assets/icons/megaphone-01.svg" width="20" height="20" alt="" /> Say It Yourself (open skill)
 
 **Who tells your company's story when the moment comes?** This skill turns "go direct" into steps an agent or an operator can run, check, and act on. It works for the announcement you choose to make, and for the crisis you did not choose. And it works for the everyday posts that decide whether anyone is listening when either one lands.
 
@@ -103,4 +103,4 @@ Current skill version: see `version` in [`SKILL.md`](./SKILL.md) front matter. H
 
 The story is the product. Say it yourself, say it plainly, and say all of it.
 
-Comms is free, and it stays free. Get it from its page on my site, and leave an email there to get every update the day it drops: [ianbalina.com/skills/comms](https://ianbalina.com/skills/comms/)
+Say It Yourself is free, and it stays free. Get it from its page on my site, and leave an email there to get every update the day it drops: [ianbalina.com/skills/say-it-yourself](https://ianbalina.com/skills/comms/)

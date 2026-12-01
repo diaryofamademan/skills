@@ -18,7 +18,7 @@ metadata:
 >
 > - **Index:** [`references/README.md`](references/README.md) · **Public overview:** [`README.md`](README.md)
 
-**Not a substitute for strategy.** This skill writes the beliefs a company runs on. It does not decide what the company sells or how it is positioned (the positioning skill's ground), and it does not write the public moments that carry the beliefs (the comms skill's ground). See **Limits and boundaries**.
+**Not a substitute for strategy.** This skill writes the beliefs a company runs on. It does not decide what the company sells or how it is positioned (the positioning skill's ground), and it does not write the public moments that carry the beliefs (the say-it-yourself skill's ground). See **Limits and boundaries**.
 
 ```mermaid
 flowchart LR
@@ -48,7 +48,7 @@ Full credit table: [`references/the-evidence.md`](references/the-evidence.md). T
 
 - **As a substitute for strategy.** If the open question is what the company is, for whom, and instead of what, that is positioning. A vision written over an undecided strategy decorates the gap.
 
-- **For a single public moment.** A launch post, a keynote, a careers page: those are comms surfaces. They borrow the finished core this skill produces; they are not a reason to reopen it.
+- **For a single public moment.** A launch post, a keynote, a careers page: those are say-it-yourself surfaces. They borrow the finished core this skill produces; they are not a reason to reopen it.
 
 - **To manufacture beliefs the company does not hold.** The excavation step reads beliefs out of decisions already paid for. A leadership team that wants language it has not yet paid for is asking for fiction, and this skill will surface that at the gate rather than write it.
 
@@ -116,7 +116,7 @@ Compress the scene into the vision statement, on the NASA pattern: **one aspirat
 
 ### Step 3 — Draft the mission
 
-The mission is the same core in the present tense: the work the company does now, for whom, and what changes because it does it. One or two sentences. Tests: it names the work specifically enough that a different company's mission could not be swapped in unnoticed; it is true today, not at the milestone horizon; and it fits the vision as its first milestone's engine — the mission is how the scene gets built, stated as today's job. **Sibling call — comms:** with both statements drafted, test them as communication before the gate — who must be able to repeat each one, and what the hearer must be able to do differently because they heard it.
+The mission is the same core in the present tense: the work the company does now, for whom, and what changes because it does it. One or two sentences. Tests: it names the work specifically enough that a different company's mission could not be swapped in unnoticed; it is true today, not at the milestone horizon; and it fits the vision as its first milestone's engine — the mission is how the scene gets built, stated as today's job. **Sibling call — say-it-yourself:** with both statements drafted, test them as communication before the gate — who must be able to repeat each one, and what the hearer must be able to do differently because they heard it.
 
 ### Step 4 — The decision gate
 
@@ -140,7 +140,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **Step 0 calls first-principles-thinking** — the excavation decomposes the company to the decisions it has paid for, so beliefs are read off bedrock, not brainstormed off self-description.
 
-- **Step 3 calls comms** — the drafted statements are tested as communication: who must repeat them, and what the hearer must be able to do differently, before the gate judges them as decisions.
+- **Step 3 calls say-it-yourself** — the drafted statements are tested as communication: who must repeat them, and what the hearer must be able to do differently, before the gate judges them as decisions.
 
 - **Step 5 calls stop-the-scroll, when the manifesto module fires** — a manifesto with a named public job is public writing; its opening and invitation are built under that skill's rules.
 
@@ -197,7 +197,7 @@ Review date:          <when the image test, mapping test, and decision log are n
 
 - **Not positioning.** Positioning decides what a product will be thought of as, against named alternatives, for best-fit customers. This skill decides what the company believes and where it is going. The two chain in one direction: a finished vision can inform a positioning run's excavation, and a positioning record never substitutes for a vision — a company can be perfectly positioned and pointed nowhere.
 
-- **Not comms.** Comms governs whether and how the company speaks in a moment. This skill produces the core those moments borrow. The manifesto is the one public artifact the skill itself writes, and only under its gate; every other public surface borrows the core through comms, at comms' standards.
+- **Not say-it-yourself.** Comms governs whether and how the company speaks in a moment. This skill produces the core those moments borrow. The manifesto is the one public artifact the skill itself writes, and only under its gate; every other public surface borrows the core through say-it-yourself, at say-it-yourself's standards.
 
 - **Not a fundraising variant.** The vision in a pitch deck is this record's vision, at the same specificity. A grander version written for a raise is a claims violation under Guardrail 4. Fundraising borrows the finished core the way it borrows a finished position: whole, or not at all.
 

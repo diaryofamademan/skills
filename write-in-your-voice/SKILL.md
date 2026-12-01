@@ -42,7 +42,7 @@ Full detail in `references/source-bank-process.md`; the worked example (a produc
 
 This skill does not run alone; the playbook is one playbook, and a skill calls the siblings its work needs, by name, at the step that needs them. The calls are steps, not suggestions:
 
-- **At drafting, call comms** — purpose and audience are set before voice is applied; a piece in the right voice aimed at the wrong reader is still wrong.
+- **At drafting, call say-it-yourself** — purpose and audience are set before voice is applied; a piece in the right voice aimed at the wrong reader is still wrong.
 
 - **When the piece is a public post, call stop-the-scroll** — the opening must earn the second line, in the subject's own voice, under that skill's tests.
 

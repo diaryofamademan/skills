@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 — 2026-11-30
+
+Renamed from comms to Say It Yourself, at the owner’s direction. "Comms" named a department; the skill is a doctrine — the founder says it himself, direct to his audience, before anyone says it for him. The procedure is unchanged.
+
 ## 1.1.5 — 2026-11-21
 
 Sibling calls wired, under the playbook rule: a skill calls the sibling skills its work needs, by name, at the step that needs them. The four-skill pass shaped this skill at build time, but the procedure itself named no calls — a run could complete without ever taking them. Now they are steps: stop-the-scroll for public messages, write-in-your-voice when a named person must sound like themselves.

@@ -64,9 +64,9 @@ flowchart LR
 
 ## <img src="assets/icons/book-open-01.svg" width="20" height="20" alt="" /> Sources and credits
 
-- The router's design follows the playbook collection's own discipline: skills call sibling skills by name at named steps — positioning calls comms, the marketing plan consumes the positioning record, funnel-operator calls storytelling — and this skill generalizes that pattern from a fixed set of calls to a selection made per task.
+- The router's design follows the playbook collection's own discipline: skills call sibling skills by name at named steps — positioning calls say-it-yourself, the marketing plan consumes the positioning record, funnel-operator calls storytelling — and this skill generalizes that pattern from a fixed set of calls to a selection made per task.
 
-- The fixed order — understand, decide, position, plan, say — is read off the collection's consumption chain: the plan consumes the position, the channel consumes the plan's squares, and comms says a position it does not set. The order is the chain, run forward.
+- The fixed order — understand, decide, position, plan, say — is read off the collection's consumption chain: the plan consumes the position, the channel consumes the plan's squares, and say-it-yourself says a position it does not set. The order is the chain, run forward.
 
 - The worked example is generalized from a real run of the collection on a founder's decision, November 2026. Shapes and reasoning are preserved; names, figures, and identifying details are rounded or removed.
 

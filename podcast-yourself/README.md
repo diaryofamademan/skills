@@ -63,7 +63,7 @@ podcast-yourself/
 
 ## <img src="assets/icons/book-open-01.svg" width="20" height="20" alt="" /> Sources and credits
 
-The method synthesises: the retention discipline of high-output video creators — the cold open and the first-thirty-seconds rule are practitioner craft, stated as practice in the skill, not as studied fact; the claim sort and the founder-speaks rule from the comms playbook in this collection; the shape-testing backbone from stop-the-scroll; the doorway close from fundraising's process discipline. The four-line beat format and the mine-then-sort order are this skill's own. No third-party text is reproduced.
+The method synthesises: the retention discipline of high-output video creators — the cold open and the first-thirty-seconds rule are practitioner craft, stated as practice in the skill, not as studied fact; the claim sort and the founder-speaks rule from the say-it-yourself playbook in this collection; the shape-testing backbone from stop-the-scroll; the doorway close from fundraising's process discipline. The four-line beat format and the mine-then-sort order are this skill's own. No third-party text is reproduced.
 
 ## <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> Contributing
 

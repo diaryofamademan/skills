@@ -1,10 +1,10 @@
 ---
-name: comms
+name: say-it-yourself
 description: Founder communications — how a founder names the moment, takes the narrative personally, and says it directly. Covers announcements, launches, crises, and everyday content. Built on Lulu Cheng Meservey's Go Direct doctrine, with narrative structure from Andy Raskin, a positioning diagnostic from Al Ries, distribution from Gary Vaynerchuk, and a plain-writing gate from Paul Graham.
-version: 1.1.5
+version: 1.2.0
 ---
 
-# <img src="assets/icons/megaphone-01.svg" width="20" height="20" alt="" /> comms
+# <img src="assets/icons/megaphone-01.svg" width="20" height="20" alt="" /> Say It Yourself
 
 Communications is not a service the founder buys. It is one of the founder's jobs, because the story is the product: nobody would outsource the product, and outsourcing the story is the same mistake in a different department. This skill is a decision procedure for the moments when a founder or a company has to say something that matters — and for the everyday content that decides whether anyone is listening when those moments come.
 
@@ -109,7 +109,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **When the message is public and must stop a feed, call stop-the-scroll** — the opening is built and tested as a hook with a job, not as a first sentence.
 
-- **When the message must sound like a named person, call write-in-your-voice** — the subject's attested voice governs the draft; comms sets the purpose, the voice skill sets the sound.
+- **When the message must sound like a named person, call write-in-your-voice** — the subject's attested voice governs the draft; say-it-yourself sets the purpose, the voice skill sets the sound.
 
 ## <img src="assets/icons/security-check.svg" width="20" height="20" alt="" /> Guardrails
 

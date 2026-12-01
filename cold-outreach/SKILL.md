@@ -48,7 +48,7 @@ Use this skill when a **founder**, **operator**, or delegated agent is:
 
 - **The person has history with you.** A prior thread, a past negotiation, an old introduction: that is a warm conversation, not cold outreach. Route it as one.
 - **Relationship-first outreach.** Investors, LPs, and partners you actually know are a fundraising motion, governed by the fundraising skill. Running them through a cold sequence damages the relationship it depends on.
-- **A communications moment.** A launch, a crisis, a public response: that is the comms skill's ground. A cold email is a sales motion.
+- **A communications moment.** A launch, a crisis, a public response: that is the say-it-yourself skill's ground. A cold email is a sales motion.
 - **Sending mechanics.** Cadence, daily caps, list hygiene, bounce handling, domain health: the sending process owns them. This skill's rules assume the copy is written for spaced, low-volume sends to verified addresses.
 - **Volume plays.** This skill is built for small, high-value batches where each prospect is worth real research. A thousand-send spray is a different game with different math, and it spends the sender's name — see the limits section.
 
@@ -156,7 +156,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **Writing only.** This skill researches, writes, and judges. Cadence, caps, sequencing tools, inboxes, warm-up, authentication, and bounce handling belong to the sending process; deliverability and domain health belong to whoever runs it. This skill's only delivery-adjacent rule is copy simplicity.
 - **Not the fundraising skill.** Outreach to investors, LPs, and partners with any real relationship is relationship-first and follows the fundraising process: build the list, qualify fast, work introductions, create honest momentum. This skill's lanes are buyer and prospect lanes, where no relationship exists yet.
-- **Not the comms skill.** Comms decides what a founder says in public moments — announcements, crises, responses. A cold email is a sales motion to one person, not a public moment.
+- **Not the say-it-yourself skill.** Comms decides what a founder says in public moments — announcements, crises, responses. A cold email is a sales motion to one person, not a public moment.
 - **Voice sits above structure.** When an email goes out under a person's name as that person, their voice skill governs how they sound; this skill governs the structure, the sequence, and the evidence. Company lanes follow the company's writing rules instead.
 - **The evidence is thin, and it ages.** No peer-reviewed experiment on cold B2B outreach exists. Most rules here rest on large observational vendor datasets, and the vendors sell the remedies their data recommends; the references grade every finding and name the contradictions instead of smoothing them over. Reply rates fall year over year in every longitudinal dataset, so every number in this skill carries its year — and the research re-runs before any major version.
 - **DM evidence is thinner than email evidence.** LinkedIn has one large independent dataset; X/Twitter direct messages have no credible dataset at all. The DM material in the references is labeled practice where that is all it is.

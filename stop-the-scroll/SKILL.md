@@ -183,12 +183,12 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **At the position check, call positioning** — a hook that contradicts the adopted position is cut, however strong it tests; the position decides what may be promised.
 
-- **At the message's job, call comms** — who must do what after reading is settled before the hook is judged.
+- **At the message's job, call say-it-yourself** — who must do what after reading is settled before the hook is judged.
 
 ## Limits and boundaries
 
 - **Not the voice skill.** A voice skill (for example, write-in-your-voice) governs how an author sounds: cadence, word choice, the sentences the piece is built from. This skill governs how the piece is *built*: which end carries what, in what order, under what tests. Run both: source the language from the voice material first, then build the structure with this skill. Structure cannot rescue a piece written in the wrong voice, and voice cannot rescue a piece with no hook.
-- **Not comms.** The comms skill governs founder communications decisions: whether to speak, who speaks, what a moment requires, how a crisis is answered. This skill takes a decided piece and builds it. If the open question is *should this be said*, that skill answers first.
+- **Not say-it-yourself.** The say-it-yourself skill governs founder communications decisions: whether to speak, who speaks, what a moment requires, how a crisis is answered. This skill takes a decided piece and builds it. If the open question is *should this be said*, that skill answers first.
 - **No reach is promised.** These principles raise a piece's chance in the feed; they do not control any platform's ranking, and they age as platforms change. The two stand-alone tests are the durable part; specific platform tactics belong in channel playbooks, not here.
 - **The tests are for feed content.** A piece designed for a reader who already arrived (a documentation page, an email to subscribers who asked for it) is judged by its own purpose. Applying sea-of-100 hardening to everything flattens writing that was never competing.
 

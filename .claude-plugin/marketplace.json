@@ -64,12 +64,12 @@
    ]
   },
   {
-   "name": "comms",
+   "name": "say-it-yourself",
    "description": "Founder communications as a set of steps: name the moment, decide who speaks, work out how the audience already sees you, build the story, say it plainly and say it yourself, and keep your answers disciplined after it lands. For announcements, launches, crises, and everyday content.",
    "source": "./",
    "strict": false,
    "skills": [
-    "./comms"
+    "./say-it-yourself"
    ],
    "version": "1.1.5",
    "license": "MIT",

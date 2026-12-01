@@ -233,7 +233,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **At the counterparty read, call game-theory-for-decisions** — the sponsor's incentives, alternatives, and walk-away are mapped before any number is answered.
 
-- **At reply drafting, call comms** — the answer is one clear account for a named reader, with the decision asked for impossible to miss.
+- **At reply drafting, call say-it-yourself** — the answer is one clear account for a named reader, with the decision asked for impossible to miss.
 
 ## Output contract
 

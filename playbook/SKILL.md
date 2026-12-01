@@ -69,7 +69,7 @@ Use this skill when:
 
 4. **Selected skills keep their own gates.** A skill's guardrails, gates, and hard rules bind the merged run exactly as they bind a solo run. The router never overrides them for the sake of the merge: a publish gate still gates, an evidence rule still excludes, a trade-off gate still fails an empty record.
 
-5. **Conflicts resolve by boundary, or surface.** Each skill's limits section names what it owns and what it does not. When two outputs conflict, the owning skill's version stands — positioning owns the position, comms owns the words, the plan owns the split. When no boundary covers the conflict, it is surfaced to the owner with both versions and the router's recommendation. It is never silently averaged away.
+5. **Conflicts resolve by boundary, or surface.** Each skill's limits section names what it owns and what it does not. When two outputs conflict, the owning skill's version stands — positioning owns the position, say-it-yourself owns the words, the plan owns the split. When no boundary covers the conflict, it is surfaced to the owner with both versions and the router's recommendation. It is never silently averaged away.
 
 6. **Never invent a skill.** The router selects only from the roster in `references/roster.md`. A task shape no roster skill covers is named as a gap in the closing notes — it is not filled by an improvised procedure wearing a skill's name.
 
@@ -106,7 +106,7 @@ The router selects from the Made Man Playbooks. The summary below is the selecti
 | 14 | one-page-marketing-plan | The whole marketing system on one page | Plan |
 | 15 | cold-outreach | First messages to people with no prior relationship | Plan |
 | 16 | funnel-operator | A video channel run as a system, episode after episode | Plan |
-| 17 | comms | Public moments, and how a thing is said | Write |
+| 17 | say-it-yourself | Public moments, and how a thing is said | Write |
 | 18 | write-in-your-voice | Drafting in a named person's real voice, built from their speech | Write |
 | 19 | stop-the-scroll | Whether content earns attention: the hook and the call to action | Write |
 | 20 | storytelling | Narrative structure, the hook, and what every scene is for | Write |
@@ -131,7 +131,7 @@ Read the task against the roster's trigger conditions in `references/roster.md`.
 
 ### 3 — Select, and write the selection down
 
-Select every skill whose triggers the task matches. Then record, in the working notes, the full consideration list: each roster skill, ran or skipped, with a one-line reason. Skips need reasons as much as runs do — "fundraising: skipped, no raise or sale in this task" is a selection doing its job. Two failure shapes live at this step: selecting a favorite that does not match (decoration, guardrail 3) and missing a match because the task's wording hid its shape (a "quick announcement" that is actually a repositioning — positioning was the match, and comms alone would have written words for a position nobody had set).
+Select every skill whose triggers the task matches. Then record, in the working notes, the full consideration list: each roster skill, ran or skipped, with a one-line reason. Skips need reasons as much as runs do — "fundraising: skipped, no raise or sale in this task" is a selection doing its job. Two failure shapes live at this step: selecting a favorite that does not match (decoration, guardrail 3) and missing a match because the task's wording hid its shape (a "quick announcement" that is actually a repositioning — positioning was the match, and say-it-yourself alone would have written words for a position nobody had set).
 
 ### 4 — Order the selected skills
 
@@ -147,15 +147,15 @@ Run the selected skills in the collection's fixed order:
 
 4. **Plan** — the-10x-rule, one-page-marketing-plan, cold-outreach, funnel-operator. The target first — set at the size the current model cannot reach, with its driver math — then the system that carries the position to market: the plan, the first messages, the channel. The target runs first inside the phase because the plan is built to carry the target's numbers, not the other way round.
 
-5. **Write** — comms, write-in-your-voice, stop-the-scroll, storytelling, interview-yourself. The words: the moment named and said plainly, in the owner’s voice where the voice is the owner’s, with a hook that earns the attention, a story shape that holds it, and — for launches — the owner’s own answers as the only source.
+5. **Write** — say-it-yourself, write-in-your-voice, stop-the-scroll, storytelling, interview-yourself. The words: the moment named and said plainly, in the owner’s voice where the voice is the owner’s, with a hook that earns the attention, a story shape that holds it, and — for launches — the owner’s own answers as the only source.
 
 6. **Video** — podcast-yourself. The talking-head video: its riff sheet is built here — the counted shapes and the sorted claims, built into beats the performer can riff from and the edit can weave.
 
-The order is load-bearing because the collection is built as a chain of consumption: the marketing plan consumes the positioning record, the channel config consumes the position, comms says a position it does not set. A skill later in the order that finds its input missing does not improvise it — it sends the run back to the earlier skill that owns it.
+The order is load-bearing because the collection is built as a chain of consumption: the marketing plan consumes the positioning record, the channel config consumes the position, say-it-yourself says a position it does not set. A skill later in the order that finds its input missing does not improvise it — it sends the run back to the earlier skill that owns it.
 
 ### 5 — Run each selected skill for real
 
-Execute each selected skill's own core procedure, in order, on the task. Each run produces that skill's own output contract: the decomposition with its floor math, the constraint verdict, the game map, the positioning record, the nine squares, the episode package, the statement. The selected skill's guardrails and verification checklist apply inside its run. Where a skill's procedure calls a sibling — positioning calling comms at the statement step, the plan calling business-model-canvas at its economics — the call is honored as part of that skill's run, and noted in the working notes.
+Execute each selected skill's own core procedure, in order, on the task. Each run produces that skill's own output contract: the decomposition with its floor math, the constraint verdict, the game map, the positioning record, the nine squares, the episode package, the statement. The selected skill's guardrails and verification checklist apply inside its run. Where a skill's procedure calls a sibling — positioning calling say-it-yourself at the statement step, the plan calling business-model-canvas at its economics — the call is honored as part of that skill's run, and noted in the working notes.
 
 ### 6 — Merge into one deliverable
 
@@ -163,7 +163,7 @@ Assemble the selected skills' outputs into the single deliverable the task named
 
 - **One verdict, stated once.** Where several skills reach the same conclusion, the deliverable states it once and lets the reasoning sit below it.
 
-- **Boundaries decide overlaps.** Each skill's contribution stays inside what it owns. The position in the deliverable is positioning's record, word for word in its load-bearing fields. The words that carry it are comms'. The split is the plan's.
+- **Boundaries decide overlaps.** Each skill's contribution stays inside what it owns. The position in the deliverable is positioning's record, word for word in its load-bearing fields. The words that carry it are say-it-yourself's. The split is the plan's.
 
 - **Numbers keep their labels.** Every figure carries the label its own skill gave it — measured, documented, declared, estimated — through the merge. A merge that blends an estimate into a fact has corrupted the run.
 

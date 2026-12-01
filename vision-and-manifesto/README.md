@@ -16,7 +16,7 @@ It answers three questions:
 2. Can the future be stated as one aspiration, a countable objective, and checkable milestones, in words a stranger can picture?
 3. What decisions do the statements change — in hiring, in firing, in money — and can the people doing the work say what the vision means for theirs?
 
-The skill runs standalone at a founding, a refounding, or the moment a team outgrows the founder's voice. Its record chains outward: positioning can excavate from a finished vision, comms borrows the core for public moments, and fundraising borrows it whole — a grander variant written for a raise is a claims violation under this skill's rules, not a communications choice.
+The skill runs standalone at a founding, a refounding, or the moment a team outgrows the founder's voice. Its record chains outward: positioning can excavate from a finished vision, say-it-yourself borrows the core for public moments, and fundraising borrows it whole — a grander variant written for a raise is a claims violation under this skill's rules, not a communications choice.
 
 ## <img src="assets/icons/message-01.svg" width="20" height="20" alt="" /> Who it is for
 

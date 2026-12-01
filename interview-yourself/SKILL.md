@@ -120,7 +120,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **When the output is a launch post, call stop-the-scroll** — the opening earns the read under that skill's tests, built from the answers, never from a brief.
 
-- **At the interview's framing, call comms** — each question is set up for its audience: the universal subject named, the reason it matters stated before the ask.
+- **At the interview's framing, call say-it-yourself** — each question is set up for its audience: the universal subject named, the reason it matters stated before the ask.
 
 ## Agent guardrails
 
@@ -140,7 +140,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **Not the structure skill.** A structure skill (for example, stop-the-scroll) governs how a finished piece is built: its hook, its body, its call to action. The answers this skill produces are raw material for that build, not a substitute for it.
 
-- **Not comms.** Whether the subject should speak on a topic at all, and what a moment requires, is a communications decision. This skill assumes the decision to speak is made and produces questions inside it.
+- **Not say-it-yourself.** Whether the subject should speak on a topic at all, and what a moment requires, is a communications decision. This skill assumes the decision to speak is made and produces questions inside it.
 
 - **The subject is the user.** This is a self-interview method: the interviewer and the subject work for the same person. Interviewing someone else for publication is journalism, with consent and accuracy duties this skill does not cover.
 

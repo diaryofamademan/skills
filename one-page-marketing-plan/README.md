@@ -14,7 +14,7 @@ It answers three questions:
 2. What does the system do, square by square, from first reach to referral — and what evidence does each square stand on?
 3. What is the split between building future demand and harvesting present demand, when will it be reviewed, and which of the user's own numbers will replace the imported ones?
 
-The skill consumes a positioning record when one exists — its message square takes the record's five fields as given — and it plans the system that public moments live in, while the wording of the moments themselves belongs to the comms skill.
+The skill consumes a positioning record when one exists — its message square takes the record's five fields as given — and it plans the system that public moments live in, while the wording of the moments themselves belongs to the say-it-yourself skill.
 
 ## <img src="assets/icons/message-01.svg" width="20" height="20" alt="" /> Who it is for
 

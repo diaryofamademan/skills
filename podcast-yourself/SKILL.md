@@ -103,7 +103,7 @@ Then name the **winning shapes** — the repeatable forms behind the top pieces,
 
 ### 3 — Sort the claims
 
-List every claim the video wants to make — results, numbers, stories, firsts, onlys. Sort each one, under the comms discipline:
+List every claim the video wants to make — results, numbers, stories, firsts, onlys. Sort each one, under the say-it-yourself discipline:
 
 - **Said by the performer.** Their story, their reasons, their decision, their goal stated as a goal. These carry the video.
 - **Needs a witness.** Facts about the performer the audience cannot check — how something ended, what a number really was. Each needs its witness named: the post, the filing, the public record, the customer. A claim whose witness does not exist yet is cut or reframed as a goal, never asserted as a result.
@@ -152,7 +152,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **At Step 2, call stop-the-scroll** — its testing backbone governs how counted results judge shapes: counts first, taste breaks ties.
 
-- **At Step 3, call comms** — the claim sort is comms' step, run at comms' standard: founder speaks, claims sorted, confidence treated as debt.
+- **At Step 3, call say-it-yourself** — the claim sort is say-it-yourself's step, run at say-it-yourself's standard: founder speaks, claims sorted, confidence treated as debt.
 
 - **At Step 4, call storytelling** — the beat order is a story order: the turn first, the receipts as proof the story is coming true, the quest as the unfinished ending, the close inside the story's own vocabulary.
 
@@ -180,7 +180,7 @@ Every run returns three things:
 
 - **Boundary — funnel-operator.** That skill runs a channel as a system: cadence, packaging, series. This skill preps a single video, wherever it will live.
 
-- **Boundary — comms.** Comms decides whether and how a founder speaks at a moment. This skill assumes the moment is decided and builds the performer's sheet for it. A claim the sort cannot carry goes back to comms, not onto the sheet.
+- **Boundary — say-it-yourself.** Comms decides whether and how a founder speaks at a moment. This skill assumes the moment is decided and builds the performer's sheet for it. A claim the sort cannot carry goes back to say-it-yourself, not onto the sheet.
 
 - **Boundary — the edit.** This skill's brief directs the edit's order and standards. The edit's craft — transcription engines, cut points, sound, motion — belongs to the production skills, and their own rules govern inside the edit.
 
