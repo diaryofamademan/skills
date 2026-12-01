@@ -1,14 +1,14 @@
 ---
-name: 10x-agents
+name: critical-agents
 description: "Use when a founder, operator, or team runs work through AI agents and needs to find the few roles that carry the operation's value and check what is running in them: the run draws the critical roles from the strategy before looking at any agent, marks the small share of roles that create most of the value, audits each role's agent with the RACER test — rebuild, autonomous, clarity, results — records a verdict per role, and applies the resourcing rule: a critical role gets the strongest model, a real budget, and proper tooling, because a critical agent role running on the cheapest setup is the expensive option. Where a critical role is held by a person, the same audit applies in its original human form."
-version: 0.1.0
+version: 0.2.0
 author: Open skills contributors
 license: MIT
 metadata:
-  tags: [10x-agents, agents, roles, strategy, racer, resourcing, models]
+  tags: [critical-agents, agents, roles, strategy, racer, resourcing, models]
 ---
 
-# <img src="assets/icons/workflow.svg" width="20" height="20" alt="" /> 10x-agents
+# <img src="assets/icons/workflow.svg" width="20" height="20" alt="" /> Critical Agents
 
 > **How to read this**
 >
@@ -128,7 +128,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 - **Step 6 calls reference-checks** — inside the human translation: a person candidate for a critical role is verified through their references as evidence, with the rehire question asked directly; the hiring standard is only as good as the checking behind it.
 
-## Output contract — the 10x-agents record
+## Output contract — the critical-agents record
 
 Every run returns one record. The roles lead, because a reader should see what the strategy depends on before they read a single verdict.
 

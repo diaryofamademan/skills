@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 — 2026-11-30
+
+Renamed from 10x-agents to Critical Agents, at the owner’s direction. The old name collided with the-10x-rule and described neither skill: this one finds the few agents a company’s value rides on, audits what runs in them, and resources them at the level they multiply at. The procedure is unchanged.
+
 ## 0.1.0 — 2026-11-29
 
 First build, in publish shape from the first draft.

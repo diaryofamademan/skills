@@ -1,6 +1,6 @@
 # References
 
-The depth material for the 10x-agents skill, version **0.1.0**. `SKILL.md` carries the procedure; these files carry the evidence and its limits, the audit and the resourcing rule worked slowly, the human translation, and an illustrative worked example it points to.
+The depth material for the critical-agents skill, version **0.2.0**. `SKILL.md` carries the procedure; these files carry the evidence and its limits, the audit and the resourcing rule worked slowly, the human translation, and an illustrative worked example it points to.
 
 | File | What it holds |
 | --- | --- |

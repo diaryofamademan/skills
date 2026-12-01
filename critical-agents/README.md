@@ -1,4 +1,4 @@
-# <img src="assets/icons/workflow.svg" width="20" height="20" alt="" /> 10x-agents (open skill)
+# <img src="assets/icons/workflow.svg" width="20" height="20" alt="" /> Critical Agents (open skill)
 
 **How to find the few roles that carry an agent-run operation's value — and check what is running in them.** Start with the strategy, not the fleet: draw the roles the strategy depends on, with no agent named, and mark the critical few whose output compounds across every run. Then audit each role's agent with the RACER test — rebuild, autonomous, clarity, results — where hesitation on any letter is itself the finding. Record a verdict per role. Resource the role against the output it can return, not against the cheapest tier on the price list. And select, for the roles that are open, agents and models that have already performed at the size you are growing into. Where a critical role is held by a person, the same audit runs in its original human form.
 
@@ -74,5 +74,7 @@ Improvements are welcome. The bar is the same as the method: a proposed change n
 MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
+
+0.2.0 — renamed to Critical Agents: the few agents a company’s value rides on, audited and resourced at the level they multiply at. The procedure is unchanged from 0.1.0. See `CHANGELOG.md`.
 
 0.1.0 — first build: the roles drawn from the strategy before any agent is named, the critical roles marked by compounding, the RACER audit with hesitation counted as failure, the verdict per role, the resourcing rule priced on the output a role can return, the selection standard with trial runs and the rebuild question, and the human translation kept as the output contract's closing step. See `CHANGELOG.md`.

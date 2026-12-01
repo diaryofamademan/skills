@@ -97,7 +97,7 @@ The router selects from the Made Man Playbooks. The summary below is the selecti
 | 5 | game-theory-for-decisions | Outcomes that depend on other actors' choices | Decide |
 | 6 | fundraising | Raising capital, or selling a business, as a competitive process | Decide |
 | 7 | due-diligence | What is verifiably true about a person or company, checked against the public record | Decide |
-| 8 | 10x-agents | The few roles that carry an agent-run operation, what runs in them, and whether they are resourced at the level they multiply at | Decide |
+| 8 | critical-agents | The few roles that carry an agent-run operation, what runs in them, and whether they are resourced at the level they multiply at | Decide |
 | 9 | positioning | What a company or product will be thought of as | Position |
 | 10 | zero-to-one | Whether a venture is a creation or a copy: its secret, its definite plan, and whether it ends in a monopoly | Position |
 | 11 | business-model-canvas | How a business makes money, stated and tested on one sheet | Position |
@@ -141,7 +141,7 @@ Run the selected skills in the collection's fixed order:
 
 1. **Understand** — first-principles-thinking, the-80-20-principle, fix-the-bottleneck, psychological-profiling. What is true, what it costs at the floor, where the result concentrates and what stops feeding it, where the running system actually loses its output, and who the person across the table is, from their own record.
 
-2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, 10x-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
+2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, critical-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
 
 3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto, mascot-system. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, what it stands for, and the recurring character it is recognised by — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
 

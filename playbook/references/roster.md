@@ -92,7 +92,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the verified fact sheet — which feeds psychological-profiling when the subject is a person — and the evidence base for a commit or do-not-commit decision.
 
-### 10x-agents
+### critical-agents
 
 - **Owns:** the few roles that carry an agent-run operation's value: the critical roles drawn from the strategy before any agent is looked at — fitting the strategy around the agents already built quietly shrinks it — each critical role's agent audited with the RACER test (rebuild, autonomous, clarity, results), a verdict recorded per role, and the resourcing rule: a critical role gets the strongest model, a real budget, and proper tooling, because a critical role running on the cheapest setup is the expensive option. Where a critical role is held by a person, the same audit applies in its original human form.
 
