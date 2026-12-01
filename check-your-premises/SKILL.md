@@ -1,7 +1,7 @@
 ---
 name: check-your-premises
-description: "Use before stating a cause, a diagnosis, or that a fix is done: list the premises the claim rests on — including the frame premises nobody stated (what a label means, what a report measures, what a source covers) — verify each load-bearing one at its source (the code path, the clause, the record itself, never a summary of it), and refuse the claim until the premises hold. Any failure class above the stated threshold gets its mechanism read the same day it is counted, and a fix counts as done only at a live re-read after it lands."
-version: 0.2.0
+description: "Use before stating a cause, a diagnosis, or that a fix is done, and before naming the item responsible for anything: list the premises the claim rests on — including the frame premises nobody stated (what a label means, what a report measures, what a source covers, which item a name refers to) — verify each load-bearing one at its source (the code path, the clause, the record itself, never a summary of it), and refuse the claim until the premises hold. Any failure class above the stated threshold gets its mechanism read the same day it is counted, and a fix counts as done only at a live re-read after it lands."
+version: 0.3.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -35,6 +35,7 @@ The discipline is three sentences:
 Run this skill:
 
 - **Before stating any cause** — in a diagnosis, a report, a post-mortem, a briefing, or an answer to "why."
+- **Before naming the item** — the change, file, step, or person said to be responsible, its place in a sequence, its owner, or its current state — in any output, including a short chat answer or a plain-language explanation. A quick message is not an exemption; the wrong name in a two-line answer does the same damage as the wrong name in a report.
 - **Before acting on a number** — a count, a rate, a balance, a score — that came from a label, a summary, a dashboard, or another agent's or person's report.
 - **Before recommending an action because a measure moved** — the recommendation makes the measure's mechanism load-bearing, even when the measure itself is stated as a bare count.
 - **Before calling a fix done** — a change merged, a process updated, a message sent, a ticket closed.
@@ -69,6 +70,8 @@ Run this skill:
 
 10. **Collected is read.** Data the same run collected is part of the source. A breakdown sitting in the run's own collected data — a reason table, a per-part breakdown, a raw sample — that nobody opened is an unread source. "Cause unknown" may not be claimed until the collected breakdowns are checked and the check is named.
 
+11. **A name is a premise, and every name has one deciding source.** A name, a title, a position in a sequence, an owner, or a state may be stated only when it was read in this run from the record that decides it: a blocker from the failure record, or from the standing verdict bound to the current head; an order from the code that runs it; a title or a state from the live item itself; a check state from the latest run per check name. A nearby surface is never a verification of a name: not a summary, not an earlier census, not a label, not a list order, not a file name, not an item that merely looks related to the failure. If the deciding record was not read, the output states only what was read, or leaves the detail out. Field instance: a report named one pull request as the cause of a merge stall because its base branch looked wrong, and placed it near the front of the line; the failure record named a different pull request, and the code placed that one last.
+
 ## Core procedure
 
 Run all six steps, in order, on **one** claim: a cause about to be stated, a diagnosis about to be acted on, or a fix about to be called done.
@@ -86,6 +89,7 @@ List every claim the conclusion rests on. Then list the frame premises separatel
 - For any rate or share: the numerator and the denominator are separate premises, and so is the mix — what entered the count in this window versus the window it is compared against. A rate whose volume or mix moved is a claim about the movement until the movement is stated.
 - What each source covers, and its scope limit.
 - What state words claim: "done," "live," "sent," "resolved," "covered" — each names a specific observable state, or it is a premise failure waiting to happen.
+- Which item each name in the claim refers to, and which record decides it — the failure record for a blocker, the code for an order, the live item for a title or a state.
 
 Give each premise an ID (**P1, P2, …**) and mark which are **load-bearing**: the claim falls if they fall.
 
@@ -152,6 +156,7 @@ Before the gated claim ships, confirm:
 - [ ] The breakdowns in the run's own collected data were opened before any cause was called unknown, and the check is named.
 - [ ] Every rate claim states its volume and mix movement against the comparison window, or the claim does not ship.
 - [ ] No load-bearing premise is left "unproven" past the day it was named without an escalation.
+- [ ] Every name, title, position, owner, and state in the output was read this run from the record that decides it — not from a summary, a census, a label, or a list order.
 - [ ] The claim as shipped says only what the verified premises support.
 - [ ] For a fix: the re-read happened after the fix was live in its system, and the before and after numbers are in the report.
 - [ ] If two prior fixes for this problem landed without effect, this gate re-ran before any third fix was proposed.
