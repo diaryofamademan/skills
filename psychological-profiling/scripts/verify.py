@@ -2,7 +2,7 @@
 import re, sys
 from pathlib import Path
 root = Path(__file__).resolve().parent.parent
-required = ['SKILL.md', 'README.md', 'CHANGELOG.md', 'references/README.md', 'references/the-evidence.md', 'references/scoring-the-dimensions.md', 'references/dossier-format-and-example.md', 'assets/icons/README.md', 'assets/icons/LICENSE.md']
+required = ['SKILL.md', 'README.md', 'CHANGELOG.md', 'references/README.md', 'references/the-evidence.md', 'references/scoring-the-dimensions.md', 'references/dossier-format-and-example.md', 'references/the-meeting-page.md', 'references/type-grid.md', 'assets/icons/README.md', 'assets/icons/LICENSE.md']
 missing = [f for f in required if not (root / f).exists()]
 if missing: print("MISSING FILES:", missing); sys.exit(1)
 bad = []
@@ -17,5 +17,5 @@ icons = list((root / "assets/icons").glob("*.svg"))
 nostroke = [i.name for i in icons if "#6E7FD6" not in i.read_text()]
 if nostroke: print("ICONS WITHOUT HOUSE STROKE:", nostroke); sys.exit(1)
 fm = (root / "SKILL.md").read_text().split("---")[1]
-assert "name: psychological-profiling" in fm and "version: 0.3.15" in fm, "frontmatter mismatch"
+assert "name: psychological-profiling" in fm and "version: 0.6.3" in fm, "frontmatter mismatch"
 print(f"OK: {len(required)} required files, img paths resolve, {len(icons)} icons at house stroke, frontmatter parses")
