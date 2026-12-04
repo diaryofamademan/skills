@@ -100,7 +100,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the strategy and the few outcomes it depends on; the fleet's actual record in the critical roles — runs logged, decisions taken, escalations made or not made, results delivered — as the audit's evidence.
 
-- **Hands off:** the 10x-agents record — the drawn roles, the critical set, the RACER grades and verdict per role, the resourcing read, the selection standard for open roles, and the re-run triggers. Hands a failed or empty critical role that is the binding constraint to fix-the-bottleneck. Calls the-10x-rule at the drawing step when the roles serve a 10x target, and reference-checks inside the human form.
+- **Hands off:** the critical-agents record — the drawn roles, the critical set, the RACER grades and verdict per role, the resourcing read, the selection standard for open roles, and the re-run triggers. Hands a failed or empty critical role that is the binding constraint to fix-the-bottleneck. Calls the-10x-rule at the drawing step when the roles serve a 10x target, and reference-checks inside the human form.
 
 ## Position
 
@@ -152,7 +152,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** the piece's panel list or storytelling's scene cards, the series' character bible with its reference anchors, and the caller's text-layer flags for the job.
 
-- **Hands off:** the finished images in order, a drift-check result per panel, and any bible updates the run made. Channel-operator calls it at its assets stage when a channel's style bible names a character system.
+- **Hands off:** the finished images in order, a drift-check result per panel, and any bible updates the run made. funnel-operator calls it at its assets stage when a channel's style bible names a character system.
 
 ## Plan
 

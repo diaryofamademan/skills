@@ -67,7 +67,7 @@ for icon in $ICONS; do
 done
 
 # --- Roster skills exist on disk ------------------------------------------------
-ROSTER_SKILLS="first-principles-thinking 80-20 fix-the-bottleneck game-theory-for-decisions fundraising positioning business-model-canvas vision-and-manifesto the-10x-rule one-page-marketing-plan cold-outreach funnel-operator comms write-in-your-voice stop-the-scroll storytelling interview-yourself 10x-agents playbook"
+ROSTER_SKILLS="check-your-premises first-principles-thinking the-80-20-principle fix-the-bottleneck psychological-profiling game-theory-for-decisions fundraising due-diligence critical-agents positioning zero-to-one business-model-canvas vision-and-manifesto mascot-system the-10x-rule one-page-marketing-plan cold-outreach funnel-operator say-it-yourself write-in-your-voice stop-the-scroll storytelling interview-yourself podcast-yourself playbook"
 for skill in $ROSTER_SKILLS; do
   if [ -f "$SKILLS_ROOT/$skill/SKILL.md" ]; then
     pass "roster skill installed: $skill"

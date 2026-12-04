@@ -1,7 +1,7 @@
 ---
 name: playbook
 description: "Use when a substantive task should be worked through the whole Made Man Playbooks collection without the owner naming skills one by one — on the trigger phrase 'run the playbook,' or on any task handed over with no skills named: classify the task, select the playbook skills whose triggers it matches, run each selected skill's procedure for real and in order (understand, decide, position, plan, say), and merge the results into one deliverable that closes by naming which skills ran and what each one changed."
-version: 0.1.3
+version: 0.1.4
 author: Open skills contributors
 license: MIT
 metadata:

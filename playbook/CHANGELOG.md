@@ -1,5 +1,10 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 0.1.4 — 2026-12-04
+
+- Roster names brought current: the critical-agents entry's hand-off no longer calls its record by the skill's old name (10x-agents), and the mascot-system entry now names funnel-operator as the skill that calls it at its assets stage, instead of a channel-operator name no repo skill carries. No order or content change.
+- The package check (scripts/verify.sh) carried the same stale names in its own roster list — 80-20, comms, 10x-agents — and missed several roster skills, so it failed checks it should have passed. The list now names the full current roster, and the check passes.
+
 ## 0.1.3 — 2026-11-29
 
 - Roster rename: the Understand-phase skill published earlier today as eighty-twenty is renamed 80-20 (the concept is written with numbers). Roster table, phase prose, and references/roster.md updated to the new name; no order or content change.
