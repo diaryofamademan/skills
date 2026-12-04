@@ -1,6 +1,6 @@
 # Build notes — the four-skill pass on version 0.1.0
 
-Before this skill was called done, its draft was run through four method skills from the same library: first-principles-thinking, game-theory-for-decisions, fundraising, and comms. Each pass below names what it checked and what it changed. A pass that changes nothing is recorded as changing nothing; none of the four came back empty.
+Before this skill was called done, its draft was run through four method skills from the same library: first-principles-thinking, game-theory-for-decisions, fundraising, and say-it-yourself. Each pass below names what it checked and what it changed. A pass that changes nothing is recorded as changing nothing; none of the four came back empty.
 
 ## 1. First-principles-thinking — decompose the claims
 
@@ -48,7 +48,7 @@ The fundraising skill's shared core was applied to the desk steps, in its own te
 
 ## 4. Comms — the output contract and the draft shapes
 
-The comms skill's plain-writing gate and output discipline were applied to everything a buyer or an approver reads:
+The say-it-yourself skill's plain-writing gate and output discipline were applied to everything a buyer or an approver reads:
 
 - **The output is a fixed return set, in a fixed order.** Comms returns the same four parts on every run; this skill returns five (verdict, what they said, the money, the draft reply, the next step), verdict first, so the approver reads the decision before the evidence.
 

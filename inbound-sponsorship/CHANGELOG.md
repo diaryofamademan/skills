@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 — 2026-12-04
+
+The build notes name a sibling skill by a name it no longer carries. The skill once called comms is say-it-yourself now, and the build notes say so in both places they name it. Nothing else changes.
+
 ## 0.1.3 — 2026-11-21
 
 Sibling calls wired, under the playbook rule: a skill calls the sibling skills its work needs, by name, at the step that needs them. The four-skill pass shaped this skill at build time, but the procedure itself named no calls — a run could complete without ever taking them. Now they are steps: fundraising at valuation, game-theory at the counterparty read, comms at reply drafting.

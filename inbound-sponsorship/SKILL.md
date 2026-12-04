@@ -1,7 +1,7 @@
 ---
 name: inbound-sponsorship
 description: "Use when a media property (publisher, newsletter, creator) receives inbound sponsorship, advertising, paid-placement, or affiliate inquiries: triage them against a bar, sort them into pricing lanes, negotiate on evidence, close hybrid deals with a floor, and run each placement through its lifecycle to renewal."
-version: 0.1.3
+version: 0.1.4
 author: Open skills contributors
 license: MIT
 metadata:
