@@ -76,6 +76,13 @@ Skills that touch fundraising, contracts, or external communication must keep **
 4. Describe **what you changed**, **why**, and **sources** for new reference material.
 5. Open a PR against `main`. Maintainers will review for structure, credits, and hygiene.
 
+## Publishing checklist
+
+When a change is published to this repo — a new skill, a version bump, or a rename — two follow-ups ride in the same pass, so the repo does not drift against itself:
+
+1. **Update the root README skills table.** Every row's version matches the `version` in that skill's `SKILL.md`, and a new or renamed skill gets its row under its current name.
+2. **Sweep for stale skill names.** Search the whole repo for the old names of renamed skills (for example `comms`, `80-20`, `10x-agents`) and for any skill name that does not exist in this repo. A skill's own history keeps the name it carried at the time — CHANGELOG entries are not rewritten. Live text uses current names only: procedures, rosters, references, and scripts.
+
 ## Questions
 
 Open a [GitHub Issue](https://github.com/diaryofamademan/skills/issues) for questions, source suggestions, or larger proposals before a big rewrite.
