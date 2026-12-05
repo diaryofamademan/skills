@@ -22,7 +22,7 @@ When a flag is off, the layer does not exist for that job:
 
 - **Text is set as type at assembly.** It is never drawn by the image model. The generation prompt forbids text in the art itself, so the words stay crisp, spelled right, and correctable without regenerating an image.
 - **Positions are series constants.** Each layer sits in its fixed place on every page of the piece, at its fixed size relationship to the page. A layer that moves between pages breaks the piece even when every word is right.
-- **The words are not this skill's job.** Headline and caption copy comes from the caller or from a sibling skill — comms for public moments, stop-the-scroll when the piece must earn attention. This skill sets the type to the grammar and reports what it set.
+- **The words are not this skill's job.** Headline and caption copy comes from the caller or from a sibling skill — say-it-yourself for public moments, stop-the-scroll when the piece must earn attention. This skill sets the type to the grammar and reports what it set.
 
 ## The headline layer — `headline` on
 
