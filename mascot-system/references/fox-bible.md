@@ -1,6 +1,6 @@
 # The character bible — the Made Man fox system
 
-This is the filled bible for the Made Man fox series. It mirrors the locked art direction in `~/workspace/ian-balina-website/DESIGN.md` ("Locked art direction," Ian, 2026-11-24). DESIGN.md is the governing source: if this bible and DESIGN.md ever disagree, DESIGN.md wins and this file is updated to match it.
+This is the filled bible for the Made Man fox series. The locked art direction for the series is stated in this file, and this file governs: if any other document disagrees with this bible, this bible wins and the other document is updated to match it.
 
 ## Part 1 — Series rules
 
@@ -40,7 +40,7 @@ This is the filled bible for the Made Man fox series. It mirrors the locked art 
 
 **Signature props and wardrobe:** none. He wears no clothes and carries no standing prop; props belong to the scene (a lever, a book, a card), never to the character.
 
-**Reference set:** the standing anchors listed in Part 3. Every generation of the fox carries style-a-carousel.jpg plus the deck scene closest to the panel's setting.
+**Reference set:** the standing anchors listed in Part 3. Every generation of the fox carries the Option A carousel scene plus the deck scene closest to the panel's setting.
 
 **Drift notes:** the recurring failure is a rounder, stockier, big-eyed fox — a children's-cartoon take that reads as a different character. It came from anchoring to superseded takes (the game-theory strip fox and the agents-carousel fox are retired and must never be used as anchors). The fix that holds: anchor to the Option A deck scenes named in Part 3 and name the traits in the prompt — "lean and adult, tall proportions, long pointed snout, one small plain black dot eye, calm deadpan expression, never round or stocky." A second scar: the fox arriving with a grin or visible teeth. The deadpan line is "mouth is a short straight line, no grin, no teeth."
 
@@ -60,7 +60,7 @@ This is the filled bible for the Made Man fox series. It mirrors the locked art 
 
 **Signature props and wardrobe:** none of their own; their props are their tools — keyboards, cameras, film reels, books — supplied by the scene.
 
-**Reference set:** the same standing anchors as the fox; the robots are drawn from the regenerated deck scenes (art-no-employees.jpg and art-playbook.jpg show them best), never from the retired round white robots in the original style-options sheet.
+**Reference set:** the same standing anchors as the fox; the robots are drawn from the regenerated deck scenes (the office scene and the handoff scene show them best), never from the retired round white robots in the original style-options sheet.
 
 **Drift notes:** the recurring failures are a smile creeping onto the face and the body shrinking into a round cute mascot. Both fail the panel outright. The wording that holds: "sleek matte gray robot, smooth elongated oval head, two plain black dot eyes, no mouth at all, no smile, slim adult machine proportions."
 
@@ -76,26 +76,26 @@ This is the filled bible for the Made Man fox series. It mirrors the locked art 
 
 **Palette:** solid brown coat, lighter muzzle, black nose.
 
-**Reference set:** art-invitation.jpg (with the fox and a robot at the book table).
+**Reference set:** the invitation scene (with the fox and a robot at the book table).
 
 **Drift notes:** none recorded yet.
 
 ## Part 3 — Reference-set rules
 
-**Standing anchors** — the canonical set, locked by Ian on 2026-11-24 when he picked Option A from three rendered directions:
+**Standing anchors** — the canonical set, locked on 2026-11-24 when Option A was picked from three rendered directions. The anchor scenes are kept with the series' own art files, under the scene names used here:
 
 - `fox-anchor.jpg` in this folder — a copy of the picked Option A scene, kept here so the anchor travels with the skill.
-- `~/workspace/videos/playbook-launch/deck/assets/art/style-options/style-a-carousel.jpg` — the picked Option A scene itself; the first anchor on every fox generation.
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-no-employees.jpg` — the fox directing robots in the office; the robot anchor.
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-playbook.jpg` — the fox handing a book to a robot at the shelf; the handoff and library anchor.
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-first-principles.jpg`
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-bottleneck.jpg`
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-game-theory.jpg`
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-quest.jpg`
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-invitation.jpg` — the fox, the bear, and a robot at the book table; the counterparty anchor.
-- `~/workspace/videos/playbook-launch/deck/assets/art/art-vision.jpg`
+- The Option A carousel scene — the picked scene itself; the first anchor on every fox generation.
+- The office scene — the fox directing robots in the office; the robot anchor.
+- The handoff scene — the fox handing a book to a robot at the shelf; the handoff and library anchor.
+- The first-principles scene.
+- The bottleneck scene.
+- The game-theory scene.
+- The quest scene.
+- The invitation scene — the fox, the bear, and a robot at the book table; the counterparty anchor.
+- The vision scene.
 
-**Retired anchors — never use:** the game-theory strip fox (`~/workspace/typefully/previews/carousel-game-theory/strip.png`) and the agents-carousel fox are superseded takes. Any panel anchored to them is anchored to the wrong character.
+**Retired anchors — never use:** the game-theory strip fox and the agents-carousel fox are superseded takes. Any panel anchored to them is anchored to the wrong character.
 
 **Working anchors:** within one piece, every approved panel joins the working set at once, and later panels are generated against the standing anchors plus the working set — at minimum the immediately prior approved panel, plus any earlier panel sharing the setting, the props, or the secondary characters.
 
