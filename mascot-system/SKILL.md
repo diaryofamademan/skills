@@ -1,7 +1,7 @@
 ---
 name: mascot-system
 description: "Use when a piece must show a recurring character and the character has to stay the same across every image: a cartoon strip, a carousel, a deck, a character-led video. The skill produces images only — clean panels generated from a character bible, chained so each approved image anchors the next, and passed through a drift check before anything ships. Headlines, captions, and a signature block are optional text layers, each behind its own flag, all off by default. Returns the finished images, a drift-check result per image, and any updates to the character bible."
-version: 0.3.0
+version: 0.3.1
 author: "Open skills contributors"
 license: MIT
 metadata:
