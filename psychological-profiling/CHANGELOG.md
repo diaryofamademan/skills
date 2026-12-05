@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.4 — 2026-12-04
+
+Six changes.
+
+- The type grid's source line pointed at a photo file on the author's own machine, a path no other reader can open. It now names the source in plain words: the author's printed type-grid poster.
+- **The connected route is the preferred route — the owner's ruling, 2026-12-04.** Guardrail 4 is rewritten to match Step 1: where a platform is reachable through the user's own logged-in, connected accounts, that route comes first, because a signed-in account returns more than the logged-out page does; public material is the base layer, and the fallback where no connected account exists. The read-only limits stand, stated with it: never follow the subject, never send a friend or connection request, never message the subject, reading pace only, and stop and log on any platform pushback. Step 1 and the scoring reference state the same boundary.
+- **The writing pass declares its dependency.** Step 3 now names work-humanizer and writing-styles as required sibling skills, published in this repository — a run that cannot call them has not finished the pass.
+- **The source language now matches the method.** The description and the introduction no longer describe the gather as public-only. Under the same ruling, the skill's sources are the person's own words and record — what they made public or legitimately shared — gathered read-only through public sources, handle resolution across platforms, and the user's own connected accounts, and every place that states the source base now says so.
+- **The README states the duties.** A new privacy, consent, and lawful-use section names what the guardrails already implied: the read-only public-or-shared boundary, one dossier for one decision, no clinical labels, honest use only, the user's own responsibility under privacy law (the GDPR and the CCPA named), and keeping gathered source material only as long as the decision needs it.
+- **The format reference carries its own boundary.** The dossier format now opens with the boundary every section sits inside — public-or-shared material gathered read-only, one dossier for one decision, no threats, deception, or trading on compromise, no clinical labels, and the operator's duty under privacy law — stated in the document that specifies the pressure points and levers, not only in the README.
+
 ## 0.6.3 — 2026-12-01
 
 Reader pages now carry no internal language. Field origin: the owner read his own dossier and asked, "Seems to have internal language, why? Did the skills do that?" He was right, and the skills did it — the MBTI label was fixed word for word in the output contract in wording no reader would say out loud, and the dossier format carried test and analyst terms onto pages a reader sees. This version fixes the skill, not the one dossier.
