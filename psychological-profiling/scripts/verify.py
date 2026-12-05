@@ -17,5 +17,5 @@ icons = list((root / "assets/icons").glob("*.svg"))
 nostroke = [i.name for i in icons if "#6E7FD6" not in i.read_text()]
 if nostroke: print("ICONS WITHOUT HOUSE STROKE:", nostroke); sys.exit(1)
 fm = (root / "SKILL.md").read_text().split("---")[1]
-assert "name: psychological-profiling" in fm and "version: 0.6.3" in fm, "frontmatter mismatch"
+assert "name: psychological-profiling" in fm and "version: 0.6.4" in fm, "frontmatter mismatch"
 print(f"OK: {len(required)} required files, img paths resolve, {len(icons)} icons at house stroke, frontmatter parses")
