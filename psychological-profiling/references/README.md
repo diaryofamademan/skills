@@ -1,6 +1,6 @@
 # References
 
-These references support **psychological-profiling**, version **0.6.3**. The main `../SKILL.md` holds the seven-step procedure, the guardrails, and the output contract. These files carry the depth: the graded evidence under every method the skill uses, the scoring rubrics for each dimension, the dossier format with a worked example, and the meeting page a dossier produces when it feeds a specific meeting.
+These references support **psychological-profiling**, version **0.6.4**. The main `../SKILL.md` holds the seven-step procedure, the guardrails, and the output contract. These files carry the depth: the graded evidence under every method the skill uses, the scoring rubrics for each dimension, the dossier format with a worked example, and the meeting page a dossier produces when it feeds a specific meeting.
 
 | File | What it holds |
 | --- | --- |
