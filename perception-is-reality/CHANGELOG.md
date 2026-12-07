@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 — 2026-12-07
+
+Package conformance pass, after the owner caught the published package breaking the repo's own CONTRIBUTING rule on diagrams and icons. The README is rebuilt to the standard sibling layout (icon title, the 9 standard sections, the model diagram), the reference docs gain their diagrams, the icon set grows to the 6 icons the package actually uses with the mapping table CONTRIBUTING requires, and the package gains its verify script, which now checks the diagram and icon rules along with files, frontmatter, sections, banned terms, README layout, and changelog currency.
+
 ## 0.7.0 — 2026-12-07
 
 The pre-publish pass: the refinements the third test round earned, folded in, and nothing else. Step 3 gains a fourth handling rule (catalog-shaped slices are audited against the source they list). Step 8's status row gains the credibility-pile placement rule (a founder-led subject's builder record sits where the decider first meets the name). The doctrine block gains its standing drafting principle (the subject's own reading goes out first, in ordinary presentation too), the precedence rule (a governing positioning or claims record outranks the doctrine), and the self-set frame rule (correct at the source, never counter-attack your own artifact). Queued and deliberately not added: a cold-reader instrument for the five-second conclusion, a record-versus-artifact field, a scoreboard/credibility double-count split, a founder boundary rule for companies, a claim-versus-reach check, and a repair-ordering rule — no run has hit friction that earns them yet.
