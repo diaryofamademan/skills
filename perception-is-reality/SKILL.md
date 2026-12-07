@@ -1,7 +1,7 @@
 ---
 name: perception-is-reality
 description: "Use when an outcome turns on how a person, company, product, or idea is perceived — before a launch, a pitch, a negotiation, a hire, a job application, a public moment, or a repair. Separates the record from the picture people hold of it, audits the first slice and the current frame, maps what each audience uses as proof, then builds a target perception, a frame, and a signal stack that present the record in its best true light, with a plan to repeat it until it becomes the consensus and measures to prove it landed."
-version: 0.8.0
+version: 0.9.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -95,6 +95,20 @@ Every encounter happens inside a frame: one party's definition of what this situ
 
 **The bound.** Holding your own frame is always in bounds. The manipulation toolkit that grew up around this material in its original world — manufactured tests, deliberate destabilization of a person, frames set to extract what the other party would not choose inside their own — stays out, for the same reason the Cohn doctrine below is gated: this skill's frames must survive the other party checking, and a person who discovers they were maneuvered re-prices everything. Frame control here is the defense of the subject's true definition and the discipline of not conceding a false one. Nothing more is needed, and nothing more survives a checking audience.
 
+## Perception at scale
+
+Everything above runs at the scale of an encounter: a room, a decider, a feed. Some subjects are perceived by publics — a subscriber base, a market, an electorate — and at that scale three more mechanics appear. A run on a public-facing subject runs this section alongside the encounter mechanics, not instead of them.
+
+**The decider is a coalition.** Selectorate theory (Bueno de Mesquita and Smith) splits every audience around a decision into the **interchangeables** (everyone with a nominal say), the **influentials** (who actually choose), and the **essentials** (the winning coalition whose support decides). Perception work at scale only has to hold the essentials, and the coalition's size sets the method: a small coalition is held by personal signals and private proof; a large one is held by public narrative, because nobody briefs 100,000 people one at a time. Step 4 carries the mapping.
+
+**There are two publics, and they hold different pictures.** Guriev and Treisman's spin dictators survive on a gap: an informed elite that can see the record, and a mass public that sees the performance; the ruler's craft is keeping the elite's picture from becoming the public's. The same gap exists around companies and public figures, without the censorship. The informed few — analysts, insiders, the trade press — hold one picture, the many hold another, and the few's picture leaks into the many's over time: through coverage, through defections, through the record surfacing. A run maps both pictures separately and treats the informed picture as the leading indicator. It is where the mass picture is going.
+
+**Public consensus can be performed.** Kuran's preference falsification, with Noelle-Neumann's spiral of silence as its engine: people conceal beliefs they believe are in the minority, so the expressed consensus overstates itself. Everyone performs agreement with a picture many privately doubt, and each performance makes the next person's doubt feel lonelier. Two consequences bind a run. As a measurement warning: expressed consensus is a biased instrument. Measure behavior — what people buy, renew, attend, forward — alongside statements, and treat unanimous public agreement as a fragility flag, not a strength. Performed consensus is the kind that collapses overnight, as it did across Eastern Europe in 1989. As a build rule: the honest way to move a performed consensus is to make the privately held true picture sayable, by showing visible proof that others hold it too. Never manufacture a performance of your own; guardrail 7 already bars the fake version.
+
+**Distribution at scale has a dark model, and its counters are the takeaway.** RAND's firehose of falsehood: a hostile actor floods many channels with high-volume, rapid, repetitive messaging, with no commitment to consistency or truth, and it works because volume from many apparent sources manufactures the feeling of consensus. The skill refuses the model; its power comes from exactly the parts the guardrails bar. What the skill takes is the counter-doctrine. You do not out-argue a firehose point by point. You **forewarn** the audience: name the coming frame and the technique behind it before it lands, which measurably blunts it (McGuire's inoculation research is the evidence), and you keep your own true frame's repetition steady, because the firehose's weakness is that none of its versions can be checked and held. Step 9's holding plan gains the forewarning move for any subject facing organized hostile distribution, and Step 10's repair runs it ahead of rebuttal.
+
+**The bound at scale.** The state version of this material runs on censorship, co-opted media, and manufactured performance. None of that is available to this skill, and none of it would survive its audiences. What transfers is the reading: coalitions, two publics, performed consensus, and the firehose are machines a run must be able to see, in its subject's arena and aimed at its subject. The honest counters are the ones above. A run that cannot name which of these machines is running in its subject's arena has not finished Steps 4 and 5.
+
 ## The Cohn doctrine, gated
 
 Frame control has a hardest form — defense against a hostile frame — and this skill adopts it with its boundaries written in. The doctrine comes from Roy Cohn, Senator Joseph McCarthy's chief counsel, who taught it to Donald Trump across a thirteen-year mentorship; the sources file carries the full case study, including McCarthy's own mechanics as the warning entry and *The Art of the Deal* as the doctrine's own statement. Its three rules, in this skill's bounded form:
@@ -159,7 +173,7 @@ Run all ten steps, in order, on **one** named subject and **one** named decision
 
 ### 1 — Name the decision and the decider
 
-Write down: the **subject** (the person, company, product, or idea being perceived), the **decision** its perception has to move (a hire, a purchase, an investment, a yes in a negotiation), the **decider** (the person or group who makes it), and the **moment** where the perception forms (the page they land on, the first meeting, the application screen). A run with no named decision produces atmosphere. This skill does not do atmosphere.
+Write down: the **subject** (the person, company, product, or idea being perceived), the **decision** its perception has to move (a hire, a purchase, an investment, a yes in a negotiation), the **decider** (the person or group who makes it), and the **moment** where the perception forms (the page they land on, the first meeting, the application screen). A run with no named decision produces atmosphere. This skill does not do atmosphere. Where the decider is a group or a public rather than a person in a room, name the winning coalition, the essentials whose support decides, and treat them as the decider (see Perception at scale).
 
 ### 2 — Separate the record
 
@@ -190,6 +204,8 @@ Four handling rules. **Several slices:** some subjects are met through more than
 For each audience that touches the decision, record: what they **want**, what they **fear**, what they **respect**, what they accept as **proof**, and **whose word** they trust more than the subject's. Perception is set inside the observer's incentives, not the subject's intentions. Where one named decider matters most, call **psychological-profiling** on their public record. Where the outcome turns on several actors' moves, call **game-theory-for-decisions**. A run that skips this step builds signals for an audience it invented.
 
 **Class deciders.** Often the decider is a class, not a person: screeners, buyers in a segment, operators evaluating a tool. Do not profile the one named example and call it the class. Build the class map from the class's own stated criteria instead: the role's published screening rubric, the segment's own words in interviews and win/loss accounts, the checklist the class is known to run. Where a sibling skill has already been run on this class (a game-theory pass in an earlier strategy run), cite its result rather than re-running it.
+
+**At scale.** Where the audience is a public, map it in the scale section's terms: the interchangeables, influentials, and essentials for this decision; the informed picture and the mass picture, held separately; and whether the expressed consensus is believed or performed, read from behavior wherever behavior is observable.
 
 ### 5 — Name the current frame
 
@@ -249,7 +265,7 @@ Two disciplines close the step. **Costly signals first:** a cue that is expensiv
 
 A perception becomes a consensus through repetition across trusted channels. This step plans it: the **channels** the decider actually attends to, the **messengers** they trust (Step 4), the **cadence**, and the **consistency rule**: the same frame, in the same words, at every touchpoint, until the decider starts repeating it back. Agenda-setting research is the mechanism: repeated emphasis transfers salience — it teaches the audience what to think about and how much it matters. Repetition of one true frame is the method. Novelty is the enemy at this step: five clever variations read as five different subjects.
 
-**Holding the frame.** Distribution is not only repetition; it is repetition under attack. The plan names the frame attacks to expect, by type where they can be typed (power, time, analyst — see Frame control), and the holding response for each: restate the subject's own frame, or decline to enter the attacker's, never a rebuttal inside the hostile frame's terms. Guardrail 3 is the rule; this step is where it is planned, not improvised. A frame that has only been repeated in friendly channels has not been distributed. It has been rehearsed.
+**Holding the frame.** Distribution is not only repetition; it is repetition under attack. The plan names the frame attacks to expect, by type where they can be typed (power, time, analyst — see Frame control), and the holding response for each: restate the subject's own frame, or decline to enter the attacker's, never a rebuttal inside the hostile frame's terms. Guardrail 3 is the rule; this step is where it is planned, not improvised. A frame that has only been repeated in friendly channels has not been distributed. It has been rehearsed. Where the subject faces organized hostile distribution, volume built to drown rather than persuade, the plan adds **forewarning**: the audience is told the hostile frame and the technique behind it before it lands, because a named technique loses most of its force (see Perception at scale).
 
 **One-shot subjects.** Some subjects are submitted once, not campaigned: an application, a filing, a bid. There, repetition lives in the fixed artifacts the decider cross-checks afterward — the profiles, the public pages, the earlier documents. The plan for a one-shot subject is a consistency sweep of those artifacts: same frame, same figures, same story, everywhere the decider might look next. A contradiction found in the sweep goes back to Step 2's unknown pile and gets resolved at the source, not explained at the surface.
 
@@ -257,7 +273,7 @@ A perception becomes a consensus through repetition across trusted channels. Thi
 
 ### 10 — Verify and repair
 
-Name, before the work ships, how landing will be read: what deciders repeat back unprompted, win and loss accounts in their words, the questions that stop being asked, the rooms that open. **Capture the baseline in the same pass:** the current state of each measure, read at run time, goes into the record. A landing read later against a reconstructed baseline is an opinion, not a measurement. Label each baseline with its source class: **read directly** (the run inspected it), **owner's account** (supplied, not inspected), or **documents' state** (for a document package, where decider behavior is outside the run's view, the capturable baseline is the state of the documents themselves, and the record says so rather than pretending to an outcome baseline it cannot see). Then, after exposure, read those measures and compare picture against target. Three findings are possible:
+Name, before the work ships, how landing will be read: what deciders repeat back unprompted, win and loss accounts in their words, the questions that stop being asked, the rooms that open. **Capture the baseline in the same pass:** the current state of each measure, read at run time, goes into the record. A landing read later against a reconstructed baseline is an opinion, not a measurement. Label each baseline with its source class: **read directly** (the run inspected it), **owner's account** (supplied, not inspected), or **documents' state** (for a document package, where decider behavior is outside the run's view, the capturable baseline is the state of the documents themselves, and the record says so rather than pretending to an outcome baseline it cannot see). At scale, add the **performed-consensus check**: expressed agreement is read against behavior, and a consensus that is unanimous in statements and thin in behavior is recorded as performed, with the fragility that implies. Then, after exposure, read those measures and compare picture against target. Three findings are possible:
 
 - **Landed.** The decider's own words match the target perception. Record the proof and stop pushing; overclaiming past this point spends credibility.
 
@@ -299,6 +315,7 @@ Believed now:         <what audiences currently repeat, labeled by audience>
 Current frame:        <one sentence per audience: read as X, because Y; who set it; what it costs>
 Perception gap:       <where belief and record part, in which direction, and what it costs>
 Frame strength:       <the frame in force graded on the five factors, its weakest joint, and the challenger move where the subject is the challenger>
+Scale read:           <public subjects only: the coalition map, the informed and mass pictures, and whether the expressed consensus is believed or performed>
 
 — The build —
 Target perception:    <one sentence, in the decider's vocabulary>
@@ -356,6 +373,8 @@ Before a run is called done, confirm:
 - [ ] The current frame is stated in one sentence per audience, with who set it and what it costs.
 
 - [ ] The frame in force is graded for strength on the five factors, its weakest joint is named, and where the subject is the challenger, the challenger move is named. The distribution plan names the expected frame attacks and the holding response for each.
+
+- [ ] For a public-facing subject, the scale read is done: the coalition is named, the informed and mass pictures are held separately, and the expressed consensus is tested against behavior.
 
 - [ ] If this run is a frame contest or a repair, the Cohn doctrine was run as written and its two gates were checked: no gated-off move appears anywhere in the output, and the doctrine was not used outside a contest.
 
