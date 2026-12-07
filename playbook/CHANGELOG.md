@@ -1,5 +1,9 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 0.1.5 — 2026-12-07
+
+- Roster: perception-is-reality added at the Position phase (row 25 in the summary table, full entry in references/roster.md). It owns how a subject is perceived in deciding encounters; positioning keeps the market position.
+
 ## 0.1.4 — 2026-12-04
 
 - Roster names brought current: the critical-agents entry's hand-off no longer calls its record by the skill's old name (10x-agents), and the mascot-system entry now names funnel-operator as the skill that calls it at its assets stage, instead of a channel-operator name no repo skill carries. No order or content change.
