@@ -1,5 +1,12 @@
 # The source base
 
+```mermaid
+flowchart LR
+  A["Source"] --> B["What it contributes"]
+  B --> C["What the skill takes"]
+  C --> D["Where it is weak"]
+```
+
 What each source contributes to this skill, what the skill takes from it, and where each source is weak. A run cites a source at the strength it carries here, never stronger.
 
 ## Philosophy
