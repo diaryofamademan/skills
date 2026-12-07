@@ -44,7 +44,7 @@ Point your agent at `SKILL.md` and name the subject, the decision, and the momen
 
 | Path | What it holds |
 | --- | --- |
-| `SKILL.md` | The full procedure: the premise, the winner layer, frame control, the gated Cohn doctrine, the 10 steps, the output contract, and the verification checklist. |
+| `SKILL.md` | The full procedure: the premise, the winner layer, frame control, perception at scale, the gated Cohn doctrine, the 10 steps, the output contract, and the verification checklist. |
 | `references/sources.md` | The source base: what each source contributes, what the skill takes from it, and where each is weak. |
 | `references/README.md` | The index of the reference files. |
 | `assets/icons/` | The Hugeicons free SVGs this skill uses, with the license and the icon mapping table. |
@@ -64,4 +64,4 @@ MIT. Part of the Made Man Playbook.
 
 ## Version
 
-0.8.0 — see `CHANGELOG.md`.
+0.9.0 — see `CHANGELOG.md`.
