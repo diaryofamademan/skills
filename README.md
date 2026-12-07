@@ -1,10 +1,14 @@
-# Made Man Playbooks
+# The Made Man Playbook
 
-What could your agent do with a better method? These are open playbooks by Ian Balina that AI agents can load and run end to end, with human checkpoints.
+One playbook, 28 skills. These are the methods I built and ran at Token Metrics, Token Metrics Ventures, 100x Advisors, IBM, and Deloitte, written as step-by-step procedure. An AI agent loads a skill, runs it end to end, and shows the proof it ran.
+
+The record so far: 28 skills published. One launched in public, first-principles-thinking, in November 2026. The rest are in the queue. Every run ends by naming the skills it used and what each one changed.
+
+New skills drop as I build them.
 
 ## About
 
-I'm Ian Balina. I founded [Token Metrics](https://www.tokenmetrics.com) and raised about $8M to build it, then raised nearly $20M for Token Metrics Ventures, a crypto fund. These are the playbooks I wish I'd had, free for anyone to use.
+I'm Ian Balina. I founded Token Metrics and raised about $8 million to build it, then raised nearly $20 million for Token Metrics Ventures. Before crypto, I sold enterprise software at IBM and made the Hundred Percent Club, and I consulted at Deloitte. My work has been featured on Bloomberg, CNBC, and CNN, and in the Wall Street Journal and Forbes. I've spoken at MIT. My book, Crypto Investing Guide, is an Amazon bestseller. The Playbook is the methods from that record, written down as procedure. It's free for anyone to use.
 
 - **X:** [@diaryofamademan](https://x.com/diaryofamademan)
 - **GitHub:** [@diaryofamademan](https://github.com/diaryofamademan)
@@ -32,9 +36,17 @@ flowchart TB
   Human -->|starts here| README
 ```
 
+## Using with a chat agent (ChatGPT, Grok, or any agent without a skill loader)
+
+If your agent cannot load skill folders, paste the prompt below at the start of the conversation, then give it your task. It tells the agent to fetch the Playbook from this repo, run it as procedure, and prove the run.
+
+> You are working from the Made Man Playbook repo (github.com/diaryofamademan/skills). Treat each skill's SKILL.md as binding procedure, not background reading. For my task: first fetch `playbook/SKILL.md` and `playbook/references/roster.md` from the repo. Classify the task against the roster, and write down which skills you select and which you skip, with a one-line reason for each. Then, for each selected skill, fetch its `SKILL.md` from the repo and run its full procedure, in this order: gate, understand, decide, position, plan, say. Merge the results into one answer, and end with a line that starts "Playbook:" naming the skills that ran, in order, and what each one changed. If any step cannot be run, say so and name what is missing instead of skipping it silently.
+
+Nothing in this repo sends email, signs documents, or moves money by itself. You (or your designated approver) stay in the loop for consequential steps.
+
 ## Skills
 
-The playbooks run in five groups, in the order the work runs: understand the problem, decide, position, plan, then say it. Every skill is free.
+The Playbook runs in five groups, in the order the work runs: understand the problem, decide, position, plan, then say it. Every skill is free.
 
 ### Understand
 
@@ -52,13 +64,14 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 | --- | --- | --- |
 | [game-theory-for-decisions](./game-theory-for-decisions/) | Decide when the result depends on what other people do. **Map who is playing**, what each one gains or loses, who knows what, and who moves when. Work out how they are likely to answer. Then pick your best move, or **change the game** itself. It covers negotiations, competition, enforcement, and cooperation. The method follows Farnam Street's [game theory mental model](https://fs.blog/mental-model-game-theory/), and the sources are listed in `references/sources-and-urls.md`. | **v1.0.4** |
 | [fundraising](./fundraising/) | Run a **startup** raise, a fund raise from **LPs**, or the **sale of a company**, from the first list to the close: one shared process, the rules that keep it honest, and a playbook for each kind of raise. It also includes lessons from Travis Kalanick, retold in plain words, from his interview on the [David Senra podcast](https://www.davidsenra.com/episode/travis-kalanick), in `references/interview-lessons.md`. | **v3.3.6** |
-| [due-diligence](./due-diligence/) | Check what is verifiably true about a person or a company before committing — identity, entities, legal and regulatory history, distress signals, and whether their claims match the record. | 0.2.10 |
+| [due-diligence](./due-diligence/) | Check what is verifiably true about a person or a company before committing — identity, entities, legal and regulatory history, distress signals, and whether their claims match the record. | **v0.2.10** |
 | [critical-agents](./critical-agents/) | Find the few roles that carry an operation run by agents, and check what is running in them. The roles are **drawn from the strategy first**, before any agent is looked at. Each critical role's agent is audited with the **RACER test** — rebuild, autonomous, clarity, results — and the close is the **resourcing rule**: a critical role gets the strongest model, a real budget, and proper tooling. Where a person holds a critical role, the same audit runs in its original human form. | **v0.2.0** |
 
 ### Position
 
 | Skill | What it does | Status |
 | --- | --- | --- |
+| [perception-is-reality](./perception-is-reality/) | Manage how a person, company, product, or idea is **perceived** in the encounters that decide its outcomes. Separate the **record** from the picture people hold of it, audit the **first slice** and the current frame, then build a target perception, a frame, and a **signal stack** that present the record in its best true light, with measures to prove it landed. Positioning decides the market place; this skill owns the encounter. | **v0.7.0** |
 | [positioning](./positioning/) | Decide what a product will be thought of as, before a launch, a repositioning, or a new segment. Work five components in order: what buyers would do instead, what the product uniquely has, what that is worth **with proof**, who cares most, and the **category last**. Then pass it through a strategy gate that demands **named trade-offs** and separates table stakes from real differences. Get back a positioning record: the owned concept, the category, the named alternatives, the best-fit customers, and the trade-offs. | **v0.2.1** |
 | [business-model-canvas](./business-model-canvas/) | State how a business makes money on **one sheet**, and test it. A fit test picks the **Lean Canvas** while the model is still being searched for, or the nine-block **Business Model Canvas** once it is found. Fill the sheet from evidence. Then rank the **riskiest assumptions**, each with its next test. | **v0.1.3** |
 | [vision-and-manifesto](./vision-and-manifesto/) | Write a **vision, mission, or manifesto** that does work. One core set of beliefs at three lengths: the vision as a **picturable future** with a number on it, the mission as the work now, and a manifesto only when a public job exists for one. It ships only when the statements **change real decisions** about hiring, firing, and money. | **v0.1.3** |
@@ -72,7 +85,7 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 | [one-page-marketing-plan](./one-page-marketing-plan/) | Put the whole marketing system on **one page**. Diagnose first. Then fill nine squares in order: target market, message, media; capture, nurture, convert; experience, lifetime value, referrals. Each square stands on **measured evidence** about how buyers actually behave. Finish by stating the split between building future demand and harvesting present demand as a hypothesis your own numbers will judge. | **v0.3.3** |
 | [cold-outreach](./cold-outreach/) | Write a **cold email or cold DM** that earns replies. Test the offer first. Build the batch from a **trigger**. Check the warm path and the history. Research **one true observation**. Ask one question about interest. Every rule shows the evidence behind it. The claims that failed the checking are named and kept out. And the draft is judged in a separate pass, with nothing sent until a person approves it. | **v0.1.5** |
 | [inbound-sponsorship](./inbound-sponsorship/) | Run the **inbound** sponsorship desk for a media property: triage inquiries against a bar, sort them into **pricing lanes**, negotiate on evidence, structure **hybrid deals with a floor**, and run each placement through its lifecycle to renewal. Includes a **reputation check** and a custody test for sponsors whose business holds their customers' money. | **v0.1.4** |
-| [funnel-operator](./funnel-operator/) | Run a **video channel as a system**, not as one-off uploads. Set the channel up once as a **single config file**. Then run the whole funnel: research feeds the topic engine, every episode moves through the **same nine stages** — topic engine, script, storyboard, assets, voice and music, assembly, packaging, publish gate, numbers read — distribution carries each episode to the channel's other platforms, and a **scoreboard** reads the funnel end to end. A second channel costs a new config, not a new method. | **v0.6.0** |
+| [funnel-operator](./funnel-operator/) | Run a **video channel as a system**, not as one-off uploads. Set the channel up once as a **single config file**. Then run the whole funnel: research feeds the topic engine, every episode moves through the **same nine stages** — topic engine, script, storyboard, assets, voice and music, assembly, packaging, publish gate, numbers read — distribution carries each episode to the channel's other platforms, and a **scoreboard** reads the funnel end to end. A second channel costs a new config, not a new method. | **v0.7.0** |
 
 ### Write
 
@@ -96,21 +109,13 @@ The playbooks run in five groups, in the order the work runs: understand the pro
 
 | Skill | What it does | Status |
 | --- | --- | --- |
-| [playbook](./playbook/) | The **router** for this collection. Hand it a task with **no skills named**: it classifies the task, selects the playbook skills whose triggers it matches, runs each one **for real and in order** — understand, decide, position, plan, say — and merges the results into **one deliverable** that closes by naming which skills ran and what each one changed. | **v0.1.4** |
+| [playbook](./playbook/) | The **router** for this collection. Hand it a task with **no skills named**: it classifies the task, selects the skills whose triggers it matches, runs each one **for real and in order** — understand, decide, position, plan, say — and merges the results into **one deliverable** that closes by naming which skills ran and what each one changed. | **v0.1.5** |
 
 ## How to use
 
 1. **Download or clone** this repository (or copy a single skill folder into your project).
 2. **Point your agent** at the skill’s `SKILL.md` — works with Claude, Cursor, Codex, or any agent that reads markdown skill files (see your product’s skill docs).
 3. **Read the skill’s own `README.md`** for track selection, reference map, and human checkpoint rules before you let the agent act externally.
-
-### Using with a chat agent (ChatGPT, Grok, or any agent without a skill loader)
-
-If your agent cannot load skill folders, paste the prompt below at the start of the conversation, then give it your task. It tells the agent to fetch the Playbook from this repo, run it as procedure, and prove the run.
-
-> You are working from the Made Man Playbooks repo (github.com/diaryofamademan/skills). Treat each skill's SKILL.md as binding procedure, not background reading. For my task: first fetch `playbook/SKILL.md` and `playbook/references/roster.md` from the repo. Classify the task against the roster, and write down which skills you select and which you skip, with a one-line reason for each. Then, for each selected skill, fetch its `SKILL.md` from the repo and run its full procedure, in this order: gate, understand, decide, position, plan, say. Merge the results into one answer, and end with a line that starts "Playbook:" naming the skills that ran, in order, and what each one changed. If any step cannot be run, say so and name what is missing instead of skipping it silently.
-
-Nothing in this repo sends email, signs documents, or moves money by itself. You (or your designated approver) stay in the loop for consequential steps.
 
 ## Repository layout
 
