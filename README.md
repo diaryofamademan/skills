@@ -2,7 +2,7 @@
 
 One playbook, 28 skills. These are the methods I built and ran at Token Metrics, Token Metrics Ventures, 100x Advisors, IBM, and Deloitte, written as step-by-step procedure. An AI agent loads a skill, runs it end to end, and shows the proof it ran.
 
-The record so far: 28 skills published. One launched in public, first-principles-thinking, in November 2026. The rest are in the queue. Every run ends by naming the skills it used and what each one changed.
+The record so far: 28 skills published, every one of them live and usable now. Promotion rolls out skill by skill: first-principles-thinking went first, in November 2026, and a launch video for the whole Playbook is coming, with a deep-dive video on each skill after it. Every run ends by naming the skills it used and what each one changed.
 
 New skills drop as I build them.
 
