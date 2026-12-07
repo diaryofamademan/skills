@@ -154,6 +154,16 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the finished images in order, a drift-check result per panel, and any bible updates the run made. funnel-operator calls it at its assets stage when a channel's style bible names a character system.
 
+### perception-is-reality
+
+- **Owns:** how a person, company, product, or idea is perceived in the encounters that decide its outcomes — the gap between the record and the picture audiences hold of it. A run separates the record (proven, unknown, believed), audits the first slice, maps each audience's proof standard, names the frame in force, then builds a target perception, a four-part frame, and a signal stack that present the record in its best true light, with a repetition plan and measures for whether it landed.
+
+- **Triggers:** before a deciding moment — a pitch, a launch, a negotiation, an interview, an application; when the picture lags the record; when a competitor, a headline, or an old story set the frame; when the cues disagree with each other; in a repair, when a hostile reading is spreading.
+
+- **Consumes:** the record with its proof; the actual first slice the decider meets; audience evidence — what each audience wants, fears, respects, and accepts as proof. A positioning record, where one exists, is consumed whole: the target perception is built from it, never beside it.
+
+- **Hands off:** the perception record — current frame, target perception, frame, first-slice fixes, signal stack, distribution plan, measures, disconfirmers, and any performance debt where the picture outruns the record. Calls check-your-premises at the record step, psychological-profiling and game-theory-for-decisions at the observer step, say-it-yourself at the frame step, and stop-the-scroll at distribution. Boundary: positioning owns the market position; this skill owns the encounter.
+
 ## Plan
 
 ### the-10x-rule
