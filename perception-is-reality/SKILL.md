@@ -1,7 +1,7 @@
 ---
 name: perception-is-reality
 description: "Use when an outcome turns on how a person, company, product, or idea is perceived — before a launch, a pitch, a negotiation, a hire, a job application, a public moment, or a repair. Separates the record from the picture people hold of it, audits the first slice and the current frame, maps what each audience uses as proof, then builds a target perception, a frame, and a signal stack that present the record in its best true light, with a plan to repeat it until it becomes the consensus and measures to prove it landed."
-version: 0.7.1
+version: 0.8.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -67,9 +67,37 @@ So a run treats **winning** as a first-class object, not a mood. The record step
 
 **Two routes to rank.** Status research separates two ways audiences confer standing. **Prestige**: deference freely given to demonstrated competence, knowledge, and generosity, because proximity to the prestigious teaches and elevates. **Dominance**: deference extracted by force, fear, or the ability to impose costs. Both work. They do not age the same. Dominance is fast, brittle, and invites revolt and quiet sabotage; prestige compounds, because the audience profits from conferring it. This skill builds prestige and borrows only dominance's honest surface: confidence, decisiveness, and speaking first are read as competence signals (Anderson and Kilduff's work is the evidence), and a run may use them when the record backs them. It never builds standing on fear, and it never fakes the scoreboard. Ringer's posture theory lives in this layer: posture is how rank is read in the room, before a word lands.
 
+## Frame control
+
+Every encounter happens inside a frame: one party's definition of what this situation is, who the people in it are, and what would count as a reasonable outcome. When two definitions meet, they do not blend. One becomes the frame the encounter runs inside, and the other becomes a position argued from inside it — which is why the party arguing from inside the other side's frame loses even when its facts are better. **Frame control is holding the definition: yours stays the one the encounter runs inside, under pressure, for as long as the encounter lasts.**
+
+**Frame strength.** A frame's strength is gradable, and a run grades it on five factors:
+
+- **Set first.** The first definition on the table is the default. Every later one is measured against it.
+
+- **The holder's congruence.** A frame holds while its holder behaves as if it is simply true. Hesitation, over-explaining, and qualifying are read as the holder doubting their own frame.
+
+- **Resonance.** A frame that connects to what the audience already believes travels. One that fights their existing picture pays full price for every inch.
+
+- **Proof behind it.** A frame the record can cash survives checking. A frame resting on assertion alone is one hard question from collapse.
+
+- **Attention discipline.** Whatever gets attention gets stronger. Answering an attack inside the attacker's frame builds the attacker's frame, however good the rebuttal is. Ignoring is a frame move: the frame you refuse to enter does not get your repetition.
+
+**Holding.** A frame rarely breaks under a better argument. It breaks when its holder starts answering on the other frame's terms: accepting its labels, its questions, its definition of what needs justifying. The holding discipline is therefore mostly refusal, done calmly. Restate your own definition. Answer the question your frame says matters. Let attacks that require your participation die unparticipated in. One diagnostic, from Klaff: **if you have to explain your authority, you do not hold the stronger frame.** Explaining your authority is what arguing from inside the other frame feels like from the inside.
+
+**The collisions, named.** Incoming frames arrive in recurring types. Klaff's taxonomy, from pitch rooms: the **power frame** (rank asserted — ego, dismissal, rudeness), the **time frame** (your time treated as worthless — lateness, rushing, open-ended delay), and the **analyst frame** (the encounter dragged into detail until the picture drowns). Each has a matched counter that stays inside your own frame: small, calm defiance against the power frame, never submission and never counter-ego; time made scarce and bounded against the time frame; story against the analyst frame, a concrete narrative the numbers then serve. None of the counters argues the incoming frame's content.
+
+**The room is part of the frame.** Status in an encounter is situational before it is personal: whose room it is, who waits, who sits where, who is made to perform for a panel built to receive performances. Klaff calls these settings **beta traps**: they assign the weaker frame before a word is spoken. The counter is local star power. Inside the encounter, command of the subject matter outranks imported rank; the specialist in the room beats the celebrity in the room. Where the setting assigns the weak frame, the run changes the setting or the format before it tries to win inside it.
+
+**The challenger problem.** An incumbent frame is the consensus by default. It does not have to win arguments; it only has to remain the thing arguments happen inside. A challenger therefore does not win by arguing louder inside it. The movement research names the challenger's four moves: **bridging** (link your frame to an adjacent frame the audience already holds), **amplification** (sharpen a belief they hold weakly), **extension** (widen your frame to cover what they already care about), and **transformation** (replace the meaning itself). The first three borrow the audience's existing picture. Only transformation displaces the incumbent, and it is aimed at the incumbent frame's weakest joint: the place where the record has already stopped supporting it. Outflank, do not outshout. The startup does not beat the incumbent's story by telling its own louder. It makes the incumbent's story stop explaining what the audience can see.
+
+**The group form.** In a group, frame dominance is comparative and visible: the frame belongs to whoever the group orients around. The pickup world named that figure the AMOG, alpha male of the group, and its modern descendant slang, mogging, names winning the comparison outright. The skill takes the mechanic and leaves the theater. In group settings a run reads who the room orients around, treats that orientation as the frame in force, and builds the subject's pull from the prestige route — demonstrated competence the group profits from copying — never from manufactured dominance displays, which are dominance-route theater and fail the winner layer's route rules.
+
+**The bound.** Holding your own frame is always in bounds. The manipulation toolkit that grew up around this material in its original world — manufactured tests, deliberate destabilization of a person, frames set to extract what the other party would not choose inside their own — stays out, for the same reason the Cohn doctrine below is gated: this skill's frames must survive the other party checking, and a person who discovers they were maneuvered re-prices everything. Frame control here is the defense of the subject's true definition and the discipline of not conceding a false one. Nothing more is needed, and nothing more survives a checking audience.
+
 ## The Cohn doctrine, gated
 
-Frame defense has a hardest form, and this skill adopts it with its boundaries written in. The doctrine comes from Roy Cohn, Senator Joseph McCarthy's chief counsel, who taught it to Donald Trump across a thirteen-year mentorship; the sources file carries the full case study, including McCarthy's own mechanics as the warning entry and *The Art of the Deal* as the doctrine's own statement. Its three rules, in this skill's bounded form:
+Frame control has a hardest form — defense against a hostile frame — and this skill adopts it with its boundaries written in. The doctrine comes from Roy Cohn, Senator Joseph McCarthy's chief counsel, who taught it to Donald Trump across a thirteen-year mentorship; the sources file carries the full case study, including McCarthy's own mechanics as the warning entry and *The Art of the Deal* as the doctrine's own statement. Its three rules, in this skill's bounded form:
 
 1. **Never settle the frame.** Deals can settle; labels cannot. The other side's name for the event is never accepted, and the subject's own reading goes out first.
 
@@ -155,7 +183,7 @@ Inventory the exact first slice the decider gets: the first screen, photo, headl
 
 One question governs the audit: **does this slice read as winning, rising, or falling?** Rank and trajectory are what the five seconds actually deliver; the details are read afterward, through that verdict. Mark every momentum cue in the slice (growth, recency, streaks, crowds, waiting lists, rising numbers) and every decay cue (staleness, shrinking numbers, a lead window that shows a losing stretch). Five verdicts are possible, and the run names the one it finds: **winning** (ahead now), **rising** (behind or level, visibly closing), **falling** (visibly losing ground), **won, past tense** (the wins are real and finished; nothing in the slice is still accruing), and **no trajectory shown** (the slice carries no rank or motion cues at all). The last two are findings, not non-answers: a past-tense winner read invites the decider's date math, and an absent trajectory defaults against the subject, because the decider answers the unanswered master question with "not that I can see."
 
-Four handling rules. **Several slices:** some subjects are met through more than one slice — an application package, a product with a landing page and a first session. Audit each, and name the governing one: the slice the decider meets first in the real process. The rest are cross-check surfaces, audited for contradiction with the governing slice. **An un-inspectable slice:** when a slice cannot be examined directly (it sits behind a login, it happens in a room the run cannot enter), proceed on the best available account, labeled as an account, and name what direct inspection would settle. Never present an un-inspected slice as audited. **The five-second conclusion** is a supposition unless audience evidence states it; label it as one, and let Step 10's measures test it. **Catalog-shaped slices:** when the slice is a catalog, index, or listing of the subject's own contents, audit it against the source it lists — the catalog against the repo, the menu against the kitchen, the roster against the payroll. An absence is then filed correctly the first time, as an omission or as a thing not yet published, instead of being read as a gap in the record.
+Four handling rules. **Several slices:** some subjects are met through more than one slice — an application package, a product with a landing page and a first session. Audit each, and name the governing one: the slice the decider meets first in the real process. The rest are cross-check surfaces, audited for contradiction with the governing slice. **An un-inspectable slice:** when a slice cannot be examined directly (it sits behind a login, it happens in a room the run cannot enter), proceed on the best available account, labeled as an account, and name what direct inspection would settle. Never present an un-inspected slice as audited. **The five-second conclusion** is a supposition unless audience evidence states it; label it as one, and let Step 10's measures test it. **Catalog-shaped slices:** when the slice is a catalog, index, or listing of the subject's own contents, audit it against the source it lists — the catalog against the repo, the menu against the kitchen, the roster against the payroll. An absence is then filed correctly the first time, as an omission or as a thing not yet published, instead of being read as a gap in the record. **The setting is part of the slice:** whose room it is, who waits, and what the format assigns are read before any content lands, and a setting that hands the subject the weaker frame before a word is spoken is marked as contradicting the target, like any other cue (see Frame control).
 
 ### 4 — Map the observers
 
@@ -166,6 +194,8 @@ For each audience that touches the decision, record: what they **want**, what th
 ### 5 — Name the current frame
 
 State the frame in force, in one sentence: "Right now, [decider] reads [subject] as [label], because [the cues that taught them]." Name who set the frame (a competitor, the press, an old version of the subject, the subject's own inconsistency, chance) and what it costs: the deals, rooms, or prices it closes off. If several audiences hold several frames, name each. The frame you do not name is the one you are working inside.
+
+**Grade the frame's strength.** Using the frame-control section's five factors — set first, the holder's congruence, resonance, proof behind it, attention discipline — grade the frame in force, and name its weakest joint: the place where the record has stopped supporting it or the audience has stopped believing it. Where the subject is the challenger against an incumbent frame, name which of the four challenger moves (bridging, amplification, extension, transformation) the build in Steps 6 to 9 will run. A frame audit that names the frame but not its strength has not finished this step.
 
 **Frame defense.** When a hostile frame lands, the run is a frame contest, and the Cohn doctrine above governs the response: read it and run it as written, inside its two gates. Guardrails 1 and 3 govern here without exception.
 
@@ -219,6 +249,8 @@ Two disciplines close the step. **Costly signals first:** a cue that is expensiv
 
 A perception becomes a consensus through repetition across trusted channels. This step plans it: the **channels** the decider actually attends to, the **messengers** they trust (Step 4), the **cadence**, and the **consistency rule**: the same frame, in the same words, at every touchpoint, until the decider starts repeating it back. Agenda-setting research is the mechanism: repeated emphasis transfers salience — it teaches the audience what to think about and how much it matters. Repetition of one true frame is the method. Novelty is the enemy at this step: five clever variations read as five different subjects.
 
+**Holding the frame.** Distribution is not only repetition; it is repetition under attack. The plan names the frame attacks to expect, by type where they can be typed (power, time, analyst — see Frame control), and the holding response for each: restate the subject's own frame, or decline to enter the attacker's, never a rebuttal inside the hostile frame's terms. Guardrail 3 is the rule; this step is where it is planned, not improvised. A frame that has only been repeated in friendly channels has not been distributed. It has been rehearsed.
+
 **One-shot subjects.** Some subjects are submitted once, not campaigned: an application, a filing, a bid. There, repetition lives in the fixed artifacts the decider cross-checks afterward — the profiles, the public pages, the earlier documents. The plan for a one-shot subject is a consistency sweep of those artifacts: same frame, same figures, same story, everywhere the decider might look next. A contradiction found in the sweep goes back to Step 2's unknown pile and gets resolved at the source, not explained at the surface.
 
 **Association value.** Winners get distributed by other people because attaching to them pays. Design for it: give third parties wins they can repeat as partly their own — the shared leaderboard, the public record they appear on, the room they get into by association. A frame that only elevates the subject competes for every inch of distribution. A frame that elevates the repeater too gets carried.
@@ -233,7 +265,7 @@ Name, before the work ships, how landing will be read: what deciders repeat back
 
 - **Outrun.** The picture now exceeds the record. This is the dangerous one. The run stops the push and routes the gap to performance work (guardrail 5).
 
-**Repair is a frame contest.** When the finding is Not landed or Outrun and a hostile frame is doing the damage, the repair runs on the Cohn doctrine (see "The Cohn doctrine, gated" above): read it and run it as written, inside its two gates.
+**Repair is a frame contest.** When the finding is Not landed or Outrun and a hostile frame is doing the damage, the repair runs on the Cohn doctrine (see "The Cohn doctrine, gated" above): read it and run it as written, inside its two gates. One field signal belongs in every repair read: whether the subject has been reduced to explaining its authority. That is the tell that the other frame is the one in force (see Frame control), and the repair starts by taking the subject out of the explaining position, not by improving the explanation.
 
 ## Calls on sibling skills
 
@@ -266,6 +298,7 @@ Believed now:         <what audiences currently repeat, labeled by audience>
 — The gap —
 Current frame:        <one sentence per audience: read as X, because Y; who set it; what it costs>
 Perception gap:       <where belief and record part, in which direction, and what it costs>
+Frame strength:       <the frame in force graded on the five factors, its weakest joint, and the challenger move where the subject is the challenger>
 
 — The build —
 Target perception:    <one sentence, in the decider's vocabulary>
@@ -302,7 +335,7 @@ The pass matters most where a stranger has to repeat the target perception; for 
 
 - **Hostile actors get a vote.** Competitors and critics run this same procedure in reverse. Step 5's frame audit is the defense: a frame you have named is a frame you can answer. One you have not named answers you.
 
-- **The evidence is uneven, and the skill says so.** Thin-slicing and halo effects are measured psychology. Framing and agenda-setting are well-supported communication research. The posture material is practitioner doctrine, used as such. Nietzsche is the philosophy the skill stands on, cited at the strength the texts carry — the published works as doctrine, the notebooks as fragments. Where a run leans on a weaker layer, it says so in the record.
+- **The evidence is uneven, and the skill says so.** Thin-slicing and halo effects are measured psychology. Framing and agenda-setting are well-supported communication research. The posture material is practitioner doctrine, used as such, and so is the frame-control material (Klaff; the pickup world's frame literature), with its manipulation toolkit refused in the frame-control section itself. Nietzsche is the philosophy the skill stands on, cited at the strength the texts carry — the published works as doctrine, the notebooks as fragments. Where a run leans on a weaker layer, it says so in the record.
 
 - **Boundary — positioning.** Positioning owns what a company or product is thought of as in a market. This skill owns how any subject is perceived in the encounters that decide its outcomes. Overlap is resolved by scope: market first (positioning), encounter second (this skill).
 
@@ -321,6 +354,8 @@ Before a run is called done, confirm:
 - [ ] Every audience's proof standard and trusted voices are named from evidence, not assumed.
 
 - [ ] The current frame is stated in one sentence per audience, with who set it and what it costs.
+
+- [ ] The frame in force is graded for strength on the five factors, its weakest joint is named, and where the subject is the challenger, the challenger move is named. The distribution plan names the expected frame attacks and the holding response for each.
 
 - [ ] If this run is a frame contest or a repair, the Cohn doctrine was run as written and its two gates were checked: no gated-off move appears anywhere in the output, and the doctrine was not used outside a contest.
 
