@@ -1,7 +1,7 @@
 ---
 name: perception-is-reality
 description: "Use when an outcome turns on how a person, company, product, or idea is perceived — before a launch, a pitch, a negotiation, a hire, a job application, a public moment, or a repair. Separates the record from the picture people hold of it, audits the first slice and the current frame, maps what each audience uses as proof, then builds a target perception, a frame, and a signal stack that present the record in its best true light, with a plan to repeat it until it becomes the consensus and measures to prove it landed."
-version: 0.7.0
+version: 0.7.1
 author: Open skills contributors
 license: MIT
 metadata:
