@@ -1,7 +1,7 @@
 ---
 name: playbook
-description: "Use when a substantive task should be worked through the whole Made Man Playbooks collection without the owner naming skills one by one — on the trigger phrase 'run the playbook,' or on any task handed over with no skills named: classify the task, select the playbook skills whose triggers it matches, run each selected skill's procedure for real and in order (understand, decide, position, plan, say), and merge the results into one deliverable that closes by naming which skills ran and what each one changed."
-version: 0.1.4
+description: "Use when a substantive task should be worked through the whole Made Man Playbook collection without the owner naming skills one by one — on the trigger phrase 'run the playbook,' or on any task handed over with no skills named: classify the task, select the skills whose triggers it matches, run each selected skill's procedure for real and in order (understand, decide, position, plan, say), and merge the results into one deliverable that closes by naming which skills ran and what each one changed."
+version: 0.1.5
 author: Open skills contributors
 license: MIT
 metadata:
@@ -33,7 +33,7 @@ flowchart LR
 
 A playbook collection only pays when its skills get used. Left to memory, they do not: the owner has to recall which skills exist, name the relevant ones task by task, and hope the naming was complete. Every task that arrives without names gets whichever skills happen to be in the room's head that day — usually none, or the same two favorites.
 
-This skill is the router that removes the naming step. Given a task, it classifies what kind of task it is, selects the playbook skills whose trigger conditions the task matches, runs those skills in the order the collection is built to run in, and merges their outputs into one deliverable. The owner stops being the index. The task itself pulls the skills it needs.
+This skill is the router that removes the naming step. Given a task, it classifies what kind of task it is, selects the skills whose trigger conditions the task matches, runs those skills in the order the collection is built to run in, and merges their outputs into one deliverable. The owner stops being the index. The task itself pulls the skills it needs.
 
 Three habits do the work. Selection is written down — which skills matched, which were considered and skipped, and why — so a wrong selection can be argued with, not just felt. The order is fixed — understand before decide, decide before position, position before plan, plan before say — because later skills in this collection consume earlier skills' outputs, and running them out of order produces work that has to be redone. And every run closes with the playbook line: the skills that ran, in order, and what each one changed in the output. A run that cannot write that line did not run the playbook. It mentioned it.
 
@@ -85,7 +85,7 @@ Everything else in this file is that sentence made operational: the roster, the 
 
 ## The roster
 
-The router selects from the Made Man Playbooks. The summary below is the selection surface; the full roster — what each skill owns, its trigger conditions, what it consumes, what it hands off — lives in [`references/roster.md`](references/roster.md). The roster is a living list: a newly published playbook skill is added to it in the same pass that installs the skill.
+The router selects from the Made Man Playbook. The summary below is the selection surface; the full roster — what each skill owns, its trigger conditions, what it consumes, what it hands off — lives in [`references/roster.md`](references/roster.md). The roster is a living list: a newly published skill is added to it in the same pass that installs the skill.
 
 | # | Skill | Owns, in one line | Runs at |
 | --- | --- | --- | --- |
@@ -114,6 +114,7 @@ The router selects from the Made Man Playbooks. The summary below is the selecti
 | 22 | interview-yourself | Content drawn from a person's own lived experience, by interview | Write |
 | 23 | podcast-yourself | A talking-head video prepped from counted results and documented receipts: the riff sheet and the edit brief | Video |
 | 24 | playbook | This router: selection, order, merge, and the closing line | — |
+| 25 | perception-is-reality | How a person, company, or idea is perceived in the encounters that decide its outcomes: the record, the picture, the frame, and the signal stack | Position |
 
 Two standing support skills sit outside the routed roster and are called by the writing pass in step 7 of every run: **work-humanizer** (rewrite mode) and **writing-styles** (the plain rules). They are not selected per task. They are how every merged deliverable gets finished.
 
@@ -143,7 +144,7 @@ Run the selected skills in the collection's fixed order:
 
 2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, critical-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
 
-3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto, mascot-system. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, what it stands for, and the recurring character it is recognised by — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
+3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto, mascot-system, perception-is-reality. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, what it stands for, and the recurring character it is recognised by — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
 
 4. **Plan** — the-10x-rule, one-page-marketing-plan, cold-outreach, funnel-operator. The target first — set at the size the current model cannot reach, with its driver math — then the system that carries the position to market: the plan, the first messages, the channel. The target runs first inside the phase because the plan is built to carry the target's numbers, not the other way round.
 
