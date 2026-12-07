@@ -1,12 +1,12 @@
 # <img src="assets/icons/workflow.svg" width="20" height="20" alt="" /> playbook (open skill)
 
-**A skill collection only pays when its skills get used — and left to memory, they do not.** This skill is the router for the Made Man Playbooks: hand it a task, and it works out which playbook skills the task needs, runs them for real and in the right order, and hands back one merged answer. The owner stops naming skills. The task pulls them.
+**A skill collection only pays when its skills get used — and left to memory, they do not.** This skill is the router for the Made Man Playbook: hand it a task, and it works out which skills the task needs, runs them for real and in the right order, and hands back one merged answer. The owner stops naming skills. The task pulls them.
 
 ## <img src="assets/icons/presentation-01.svg" width="20" height="20" alt="" /> What this is
 
-An open skill that routes any substantive task through a collection of method skills — the Made Man Playbooks — without the owner having to name the skills one by one.
+An open skill that routes any substantive task through a collection of method skills — the Made Man Playbook — without the owner having to name the skills one by one.
 
-Without a router, a collection decays into favorites: the two skills everyone remembers get run on everything, the rest gather dust, and tasks that arrive without names get no method at all. This skill works the other way. It classifies the task against each playbook skill's trigger conditions, selects the matches, and runs them in the order the collection is built to run in — understand, decide, position, plan, say — because the later skills consume the earlier skills' outputs. Then it merges everything into one deliverable and closes with the playbook line: which skills ran, and what each one changed.
+Without a router, a collection decays into favorites: the two skills everyone remembers get run on everything, the rest gather dust, and tasks that arrive without names get no method at all. This skill works the other way. It classifies the task against each skill's trigger conditions, selects the matches, and runs them in the order the collection is built to run in — understand, decide, position, plan, say — because the later skills consume the earlier skills' outputs. Then it merges everything into one deliverable and closes with the playbook line: which skills ran, and what each one changed.
 
 Three things make this version different from a prompt that says "use your judgment":
 
@@ -22,7 +22,7 @@ Three things make this version different from a prompt that says "use your judgm
 | --- | --- |
 | **Founders / operators** | Work any substantive task — a decision, a launch, a fix, a plan — through the whole collection by saying "run the playbook," instead of keeping the index of skills in your head |
 | **AI agents** | Load `SKILL.md`, take the task as handed over, and return one merged deliverable whose method can be checked: the consideration list, the per-skill outputs, and the playbook line |
-| **Skill authors** | Add a playbook skill to the roster the same pass it is installed, with its triggers written as task shapes a router can match |
+| **Skill authors** | Add a skill to the roster the same pass it is installed, with its triggers written as task shapes a router can match |
 | **Maintainers** | Keep `references/roster.md` honest against the skills' frontmatter; bump `version` in `SKILL.md` |
 
 ## <img src="assets/icons/workflow.svg" width="20" height="20" alt="" /> Process at a glance
@@ -58,7 +58,7 @@ flowchart LR
 | [`SKILL.md`](./SKILL.md) | Main skill: when to use / not use, guardrails, the roster in summary, the eight-step core procedure, sibling calls, output contract, limits, verification checklist |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Version history |
 | [`references/README.md`](./references/README.md) | Index of all reference files |
-| <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> [`references/roster.md`](./references/roster.md) | The full roster: every playbook skill's owned ground, trigger conditions, inputs, and hand-offs, in run order |
+| <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> [`references/roster.md`](./references/roster.md) | The full roster: every skill's owned ground, trigger conditions, inputs, and hand-offs, in run order |
 | <img src="assets/icons/book-open-01.svg" width="20" height="20" alt="" /> [`references/worked-example.md`](./references/worked-example.md) | One real run, generalized: a two-channel decision where six skills ran, nine were skipped with reasons, and one roster gap was named |
 | [`scripts/verify.sh`](./scripts/verify.sh) | Package check: required files, frontmatter, README sections, references index, and that every roster skill exists on disk — prints PASS/FAIL and exits non-zero on failure |
 
@@ -74,7 +74,7 @@ flowchart LR
 
 - Open a PR with sharper trigger conditions, merge rules, or fixes — keep **grep-clean** (no personal or company-specific strings inside the skill folder; worked examples are generalized before they land).
 
-- When a playbook skill is added, revised, or retired, update `references/roster.md` in the same pass, bump **`version`** in `SKILL.md` when the routing method itself changes, and add a **`CHANGELOG.md`** entry.
+- When a skill is added, revised, or retired, update `references/roster.md` in the same pass, bump **`version`** in `SKILL.md` when the routing method itself changes, and add a **`CHANGELOG.md`** entry.
 
 - New worked examples are welcome, especially ones where the selection was argued with and corrected. A run that only shows the router being right teaches half the method.
 
