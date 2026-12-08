@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 0.1.5 — 2026-11-21
 
 Sibling calls wired, under the playbook rule: a skill calls the sibling skills its work needs, by name, at the step that needs them. The four-skill pass shaped this skill at build time, but the procedure itself named no calls — a run could complete without ever taking them. Now they are steps: positioning before drafting, stop-the-scroll at the opener, write-in-your-voice at drafting.
