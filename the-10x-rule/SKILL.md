@@ -1,7 +1,7 @@
 ---
 name: the-10x-rule
 description: "Use when a founder, operator, or team sets a growth target: the run sets the target at ten times the wanted outcome — or the multiple the current model cannot reach — gives it the four-part anatomy of a real target (a clear outcome, a way to measure it, a deadline, and guardrails), answers the how-question with disbelief suspended, tests whether the current business model can reach it, decomposes the goal into drivers whose multipliers multiply to the target, audits every planned action against Grant Cardone's four degrees of action, and closes with the never-shrink rule: when a run falls behind, the target stands and the action level rises."
-version: 0.1.0
+version: 0.1.1
 author: Open skills contributors
 license: MIT
 metadata:
