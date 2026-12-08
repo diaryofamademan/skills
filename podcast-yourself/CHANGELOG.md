@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 0.2.0 — 2026-11-25
 
 Renamed: the skill is now **Podcast Yourself** (it was Tee Up the Take).
