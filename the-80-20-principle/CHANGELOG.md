@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 0.2.0 — 2026-11-30
 
 Renamed to The 80/20 Principle, and the name is now earned: Richard Koch's *The 80/20 Principle* (1997) is folded in as a source — a new evidence section grades it, and the Sources carry his Analysis/Thinking distinction, with the skill's labeled guesses named as the Thinking half. The procedure does not change.
