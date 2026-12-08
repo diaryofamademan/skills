@@ -1,7 +1,7 @@
 ---
 name: business-model-canvas
 description: "Use when a founder or team needs to state, test, or redraw how a business makes money: a fit test first picks the right sheet — the Lean Canvas while the model is still being searched for, the nine-block Business Model Canvas once it is found — then the sheet is filled from evidence, zoomed at the value proposition, checked against the environment the sheet omits, and finished with the deliverable that matters: the riskiest assumptions, ranked, each with its next test."
-version: 0.1.3
+version: 0.1.4
 author: Open skills contributors
 license: MIT
 metadata:
