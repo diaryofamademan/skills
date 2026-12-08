@@ -1,7 +1,7 @@
 ---
 name: interview-yourself
 description: "Use when a person wants content from their own lived experience but cannot face a blank page (a founder, an expert, an operator with more experience than time to write): an AI interviewer that asks questions a stranger already cares about, with the receipt drawn from the subject's own week and the numbers researched and attached, so the subject answers out loud in about thirty seconds and the answers become posts."
-version: 0.1.4
+version: 0.1.5
 author: Open skills contributors
 license: MIT
 metadata:
