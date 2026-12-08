@@ -1,5 +1,9 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 0.7.1 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The icon set gains the Hugeicons license file and the icon mapping table the rule requires (assets/icons/LICENSE.md, assets/icons/README.md). No procedure content changed.
+
 ## 0.6.2 — 2026-11-25
 
 Postiz recorded as this operation's chosen scheduler (owner's decision, 2026-11-25), named in all three distribution modules. The owner compared a single multi-platform tool against keeping Typefully and connecting the rest by hand, and chose one tool for everything: Postiz covers LinkedIn, X, Instagram, and YouTube through an API an agent can drive, at a flat channel tier, where Typefully has no Instagram or YouTube at any price and Hootsuite's API cannot post to YouTube. Typefully stays named as a route for channels that already run it. The modules' discipline is unchanged: the gate approves the exact copy and media, the scheduler holds only approved artefacts, and every post is read back on the platform itself.
