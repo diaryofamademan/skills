@@ -1,7 +1,7 @@
 ---
 name: fundraising
 description: "Use when raising capital or selling a business: startup seed/venture rounds, GP fund raises from LPs, or company M&A/strategic exits—shared competitive process (pipeline, ABC, lead/anchor, second offer, deadline close) plus track-specific playbooks from Startup Seed Raising Skilzzz, curated X posts, and the Fundraising YouTube playlist."
-version: 3.3.6
+version: 3.3.7
 author: Open skills contributors
 license: MIT
 metadata:
@@ -20,6 +20,15 @@ metadata:
 
 **Not legal, tax, or investment advice.** This skill is operational guidance for founders and agents. Binding terms, offerings, tax, and wires require **lawyer review** and **CPA review** where noted in references.
 
+
+```mermaid
+flowchart LR
+  A["Pick the track: startup raise, LP raise, or company sale"] --> B["Build the list and the story"]
+  B --> C["Run outreach in waves, as an auction"]
+  C --> D["Meetings, terms, and negotiation"]
+  D --> E["Diligence and close"]
+  E --> F["Report and hand off"]
+```
 ## End-to-end references
 
 End-to-end depth — term sheets & deal economics, due diligence & data rooms, cap table & dilution math, M&A process, fund closes & Reg D / marketing, post-close, interview lessons: full index in [`references/README.md`](references/README.md).
