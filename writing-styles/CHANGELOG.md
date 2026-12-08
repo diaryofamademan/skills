@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The README gains its title icon and the diagram the rule requires. The package also gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 0.2.3 — 2026-12-04
 
 First published version. Two additions on the way in: Style 1 gains the table rule — use a table when the information is comparison-shaped (several items against the same fields, numbers across rows, options side by side) and the table communicates it faster than prose; never as decoration, and never when a sentence or a short list does the job. And "Make it yours" now says plainly that the shipped defaults are the author's own house style, in daily use, offered as the starting point to customize from.
