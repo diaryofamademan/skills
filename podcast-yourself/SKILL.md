@@ -1,7 +1,7 @@
 ---
 name: podcast-yourself
 description: "Use when a founder or creator is about to film a talking-head video: mine what their audience already responded to, sort the claims their record can carry, and build a sequential riff sheet — one question per beat, the receipt to hit, the line to land — plus the edit brief that turns the single take into a retention-first cut with a sound-bite cold open."
-version: 0.2.0
+version: 0.2.1
 author: Open skills contributors
 license: MIT
 metadata:
