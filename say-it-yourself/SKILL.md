@@ -1,7 +1,7 @@
 ---
 name: say-it-yourself
 description: Founder communications — how a founder names the moment, takes the narrative personally, and says it directly. Covers announcements, launches, crises, and everyday content. Built on Lulu Cheng Meservey's Go Direct doctrine, with narrative structure from Andy Raskin, a positioning diagnostic from Al Ries, distribution from Gary Vaynerchuk, and a plain-writing gate from Paul Graham.
-version: 1.2.0
+version: 1.2.1
 ---
 
 # <img src="assets/icons/megaphone-01.svg" width="20" height="20" alt="" /> Say It Yourself
@@ -15,6 +15,15 @@ It runs in four modes. The procedure is the same; the stakes and the clock chang
 - **Response** — the moves after either of the above, when other people's reactions become the story.
 - **Everyday** — the steady output (posts, videos, newsletter) that builds the audience and the position the other three modes draw on.
 
+
+```mermaid
+flowchart LR
+  A["Name the moment"] --> B["Decide who speaks"]
+  B --> C["Read how the audience already sees you"]
+  C --> D["Build a story others can retell"]
+  D --> E["Say it plainly and go direct"]
+  E --> F["Keep answers disciplined after it lands"]
+```
 ## <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> What a run returns
 
 Every run of this skill, whatever the mode, returns the same four things, in this order:
