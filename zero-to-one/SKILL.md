@@ -1,7 +1,7 @@
 ---
 name: zero-to-one
 description: "Use when a founder, investor, or team needs to test whether a venture is a creation or a copy: the run answers the contrarian question and names the secret the venture rests on, reads the plan for definite or indefinite thinking, tests whether it ends in a monopoly or in competition — with René Girard's mimetic desire as the lens for why markets crowd — works Peter Thiel's seven questions with evidence, and closes with the beachhead sequence: the small market to dominate first, and the order of the ones after."
-version: 0.1.0
+version: 0.1.1
 author: Open skills contributors
 license: MIT
 metadata:
