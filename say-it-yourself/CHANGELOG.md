@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. SKILL.md gains the process diagram the rule requires, near the top. The package also gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 1.2.0 — 2026-11-30
 
 Renamed from comms to Say It Yourself, at the owner’s direction. "Comms" named a department; the skill is a doctrine — the founder says it himself, direct to his audience, before anyone says it for him. The procedure is unchanged.
