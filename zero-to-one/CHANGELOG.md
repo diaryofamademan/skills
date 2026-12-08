@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 0.1.0 — 2026-11-26
 
 First build, in publish shape from the first draft.
