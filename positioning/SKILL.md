@@ -1,7 +1,7 @@
 ---
 name: positioning
 description: "Use when a company or product needs to decide what it will be thought of as — before a launch, a repositioning, a new segment, or any moment where the market's current answer is vague, borrowed, or wrong. Works five components in order (competitive alternatives, unique attributes, value with proof, best-fit customers, market category last), then passes the result through a strategy gate of named trade-offs and a parity-versus-difference test, and returns a positioning record: the owned concept, the category, the named alternatives, the best-fit customers, and the trade-offs, in a form a marketing plan can consume directly."
-version: 0.2.1
+version: 0.2.2
 author: Open skills contributors
 license: MIT
 metadata:
@@ -14,6 +14,15 @@ metadata:
 >
 > Positioning decides what position is owned. Its sibling skills work downstream of that decision. Comms owns public moments and how a thing is said — it says the position, it does not set it. Fundraising owns one concept inside a raise — it borrows a finished position, it does not set one. The one-page-marketing-plan skill plans around the position: its message square consumes this skill's output record directly. This skill's whole job is the decision those skills depend on, made once, on evidence, and written down in a form that holds.
 
+
+```mermaid
+flowchart LR
+  A["Competitive alternatives: what buyers would do instead"] --> B["Unique attributes: what the product uniquely has"]
+  B --> C["Value: what that is worth, with proof"]
+  C --> D["Best-fit customers: who cares most"]
+  D --> E["Market category, named last"]
+  E --> F["Strategy gate: named trade-offs; table stakes separated from differences"]
+```
 ## What this skill is
 
 Ask a room of buyers what a company is for, and most companies get a shrug, a competitor's name, or a list of features. That is not a messaging problem. It is a position that was never decided — or was decided by default, by whoever shouted loudest in the category, until the company became the fourth name in someone else's frame.
