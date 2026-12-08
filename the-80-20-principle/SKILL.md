@@ -1,7 +1,7 @@
 ---
 name: the-80-20-principle
 description: "Use when a result matters and too many things claim to drive it: the run names one result and its measure, ranks its drivers from data — a ranking without measurement is labeled a guess — takes the top slice, and recurses into it two to three levels, from the 20% to the 4% to under 1%, until the surviving item is specific enough to act on this week. It then writes the other half of the deliverable: the cut list, with a disposition for everything outside the slice and the resource each cut frees, and closes by reallocating that resource onto the surviving item, zero-based, amounts named."
-version: 0.2.0
+version: 0.2.1
 author: Open skills contributors
 license: MIT
 metadata:
