@@ -1,6 +1,13 @@
-# writing-styles
+# <img src="assets/icons/pen-01.svg" width="20" height="20" alt="" /> writing-styles
 
 How one writer — a person and the agents who write for and with them — keeps several writing styles straight: relaxed and human in chat, disciplined plain language on work surfaces, and the person's own voice in anything that publishes under their name.
+
+```mermaid
+flowchart LR
+  A["Name the surface the text will land on"] --> B{"Chat, work surface, or published as the principal?"}
+  B --> C["Apply that surface's style rules"]
+  C --> D["Check the draft against the style before it ships"]
+```
 
 ## The problem
 
