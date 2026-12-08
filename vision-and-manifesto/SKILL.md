@@ -1,7 +1,7 @@
 ---
 name: vision-and-manifesto
 description: "Use when a founder or leadership team needs a vision, a mission, or a manifesto that does work: one core set of beliefs, written at three lengths — the vision as a picturable future scene with a quantifiable objective and milestones, the mission as the work now, and a manifesto only when a named public job exists for it. Built on the measured vision research, and finished only when the statements pass a decision gate: they change real decisions about hiring, firing, and money."
-version: 0.1.3
+version: 0.1.4
 author: Open skills contributors
 license: MIT
 metadata:
