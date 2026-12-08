@@ -1,7 +1,7 @@
 ---
 name: one-page-marketing-plan
 description: "Use when a business needs its whole marketing system on one page — who it is for, what it says, where it reaches people, how leads are caught, kept, and converted, and what happens after the sale. Runs diagnosis first, then fills Dib's nine squares in order, each square standing on measured evidence about how buyers actually behave, and finishes by stating the brand-versus-activation split as a hypothesis the user's own numbers will judge. Consumes a positioning record when one exists; plans the system that public moments live in."
-version: 0.3.3
+version: 0.3.4
 author: Open skills contributors
 license: MIT
 metadata:
@@ -14,6 +14,14 @@ metadata:
 >
 > Most marketing plans fail in one of two directions. The tactic pile: nine boxes filled with activities, no diagnosis underneath, nothing connecting them — motion that cannot say why it should work. Or the evidence pile: correct findings about buyers that never become a decision anyone can act on Monday morning. This skill takes the disciplined middle. The shape is Allan Dib's nine squares — three phases, Before, During, After, one page, a sentence or two per square. The order of work is Mark Ritson's: diagnosis before strategy before tactics. And each square stands on measured evidence about how buyers behave — the Ehrenberg-Bass buying laws, the IPA effectiveness databank, lead-response audits, lifetime-value models, referral-program data — with every rule labeled for where it was measured, because the user's own numbers are the court of appeal.
 
+
+```mermaid
+flowchart LR
+  A["Diagnose first: where the system leaks"] --> B["Before: target market, message, media"]
+  B --> C["During: capture, nurture, convert"]
+  C --> D["After: experience, lifetime value, referrals"]
+  D --> E["State the demand split as a hypothesis your numbers will judge"]
+```
 ## What this skill is
 
 A marketing plan is a set of choices about a system: who the business is trying to reach, what it will say, where it will say it, how a stranger becomes a lead and a lead becomes a customer, and what a customer is worth afterward. This skill builds that system on one page, in a fixed order, and refuses two common cheats. It refuses to fill the grid before the diagnosis — a plan written without one is tactics in nine boxes. And it refuses to let any square stand on a guru's assertion when the square has been measured: follow-up speed has audit data behind it, lifetime value has probability models behind it, referrals have a tracked bank cohort behind it. Where the evidence is practice rather than measurement, the plan says so.
