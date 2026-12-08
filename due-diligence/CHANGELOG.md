@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.11 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. SKILL.md gains the process diagram the rule requires, near the top. The package also gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 0.2.10 — 2026-11-19
 
 - **Step 5's writing rule is now a called-in pass, not a reminder.** The "write it like a person" paragraph asked for plain style in prose, the same shape that failed in the sibling profiling skill the same week: its field dossiers shipped in analyst register and the reader rejected them as legalese. Step 5 now names the procedure: run the work-humanizer skill in rewrite mode over the summary and the sheet's prose (statuses, quotes, names, and dates never change), then apply the writing-styles skill's plain rules. The summary is the reader version and the deliverable; the full sheet is the record under it. A gate closes the step: the sheet is not done until the pass has run on the exact text being delivered. The two standing habits (explain registry terms in plain words on first use; loose bulleted lists) ride inside the gate. Field origin: the owner's correction of 2026-11-19 — the writing skills exist to be called in by the skills that need them. Profiling carries the matching change in its v0.3.15.
