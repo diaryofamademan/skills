@@ -1,5 +1,9 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 0.1.6 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The icon set gains the Hugeicons license file and the icon mapping table the rule requires (assets/icons/LICENSE.md, assets/icons/README.md). No procedure content changed.
+
 ## 0.1.5 — 2026-12-07
 
 - Roster: perception-is-reality added at the Position phase (row 25 in the summary table, full entry in references/roster.md). It owns how a subject is perceived in deciding encounters; positioning keeps the market position.
