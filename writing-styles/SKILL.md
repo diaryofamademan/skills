@@ -1,7 +1,7 @@
 ---
 name: writing-styles
 description: Keep an agent's writing styles straight by surface and by channel. Three base styles. Chat with the principal is relaxed, human briefing style, never clipped controlled language. Work surfaces such as GitHub issues and pull requests follow plain-language discipline grounded in ISO 24495-1 with ASD-STE100 sentence discipline. Anything that publishes or sends as the principal follows the principal's own voice profile, which outranks the other two for content. Channel notes for X, LinkedIn, email, newsletters, and video scripts say who reads each one and what does well there. Use whenever an agent writes anything a person or a team will read.
-version: 0.2.3
+version: 0.2.4
 ---
 
 # Writing styles
