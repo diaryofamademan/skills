@@ -1,7 +1,7 @@
 ---
 name: funnel-operator
 description: "Use when a content funnel needs to run as a system rather than as one-off posts: set the channel up once as a single config file, then run the whole funnel — research feeding the topic engine, every episode produced through the same nine stages (topic engine, script, storyboard, assets, voice and music, assembly, packaging, publish gate, numbers read), distribution carrying each episode to the channel's other platforms, and a scoreboard reading the funnel end to end — so a second channel costs a new config, not a new method. Returns an episode package ready for the channel owner's approval, plus the channel state updates that let any session run the funnel cold."
-version: 0.7.0
+version: 0.7.1
 author: Open skills contributors
 license: MIT
 metadata:
