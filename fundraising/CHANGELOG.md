@@ -1,5 +1,9 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 3.3.7 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. SKILL.md gains the process diagram the rule requires, near the top. The package also gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
+
 ## 3.3.6 — 2026-11-21
 
 Sibling calls wired, under the playbook rule: a skill calls the sibling skills its work needs, by name, at the step that needs them. The four-skill pass shaped this skill at build time, but the procedure itself named no calls — a run could complete without ever taking them. Now they are steps: game-theory at negotiation, comms at the story steps, first-principles at valuation.
