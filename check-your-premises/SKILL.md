@@ -1,14 +1,14 @@
 ---
 name: check-your-premises
 description: "Use before stating a cause, a diagnosis, or that a fix is done, and before naming the item responsible for anything: list the premises the claim rests on — including the frame premises nobody stated (what a label means, what a report measures, what a source covers, which item a name refers to) — verify each load-bearing one at its source (the code path, the clause, the record itself, never a summary of it), and refuse the claim until the premises hold. Any failure class above the stated threshold gets its mechanism read the same day it is counted, and a fix counts as done only at a live re-read after it lands."
-version: 0.3.0
+version: 0.3.1
 author: Open skills contributors
 license: MIT
 metadata:
   tags: [verification, premises, diagnosis, evidence, epistemics, quality-gate]
 ---
 
-# check-your-premises
+# <img src="assets/icons/security-check.svg" width="20" height="20" alt="" /> check-your-premises
 
 > **How to read this**
 >
@@ -18,6 +18,15 @@ metadata:
 
 **Not a substitute for the analysis itself.** This skill does not decompose, decide, or fix. It audits the ground those things stand on — see **Limits and boundaries**.
 
+
+```mermaid
+flowchart LR
+  A["State the claim or the fix"] --> B["List its premises, stated and unstated"]
+  B --> C["Verify each load-bearing premise at the record that decides it"]
+  C --> D{"Every load-bearing premise holds?"}
+  D -->|Yes| E["Proceed, and re-read the result live before calling it done"]
+  D -->|No| F["Stop: name the failed premise and what it changes"]
+```
 ## The one idea
 
 Reasoning rarely fails in the reasoning. It fails in the premises: the claims a conclusion rests on that nobody checked, because they arrived wearing the clothes of facts — a label, a count, a dashboard, a summary, a confident sentence in a report.
