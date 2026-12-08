@@ -1,8 +1,17 @@
-# Check Your Premises
+# <img src="assets/icons/security-check.svg" width="20" height="20" alt="" /> check-your-premises (open skill)
 
 Reasoning rarely fails in the reasoning. It fails in the premises — the claims a conclusion rests on that nobody checked, because they arrived wearing the clothes of facts: a label, a count, a dashboard, a confident summary.
 
 **Check Your Premises** is the gate that audits the ground before anything is built on it. First-principles thinking questions the assumptions inside a problem as framed. This skill questions the frame: what a label means, what a number measures, what a source covers, what "done" actually names.
+
+```mermaid
+flowchart LR
+  A["State the claim or the fix"] --> B["List its premises, stated and unstated"]
+  B --> C["Verify each load-bearing premise at the record that decides it"]
+  C --> D{"Every load-bearing premise holds?"}
+  D -->|Yes| E["Proceed, and re-read the result live before calling it done"]
+  D -->|No| F["Stop: name the failed premise and what it changes"]
+```
 
 Three rules do the work:
 
