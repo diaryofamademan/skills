@@ -1,7 +1,7 @@
 ---
 name: due-diligence
 description: "Use before committing to a person or a company — a partnership, an investment, a hire, a major contract — to check what is verifiably true about them from public records: identity, entities, legal and regulatory history, financial-distress signals, and whether their claims match the record. Every item returns with a status, a source, and a date. The verified fact sheet feeds psychological-profiling as record evidence."
-version: 0.2.10
+version: 0.2.11
 author: Open skills contributors
 license: MIT
 metadata:
@@ -14,6 +14,17 @@ metadata:
 >
 > This skill verifies. It does not profile. Profiling asks how a person thinks and how to approach them; this skill asks what is verifiably true about a person or a company, and where the risk sits, before something real is committed to them. The two skills are siblings with a one-way feed: the fact sheet this skill produces is the record — the hardest evidence tier — that psychological-profiling reads. This skill never infers personality, motives, or character. It reports what the record shows, what it contradicts, and what it cannot reach.
 
+
+```mermaid
+flowchart LR
+  A["Name the subject and the stake"] --> B["Pick the depth: light, standard, or deep"]
+  B --> C["Gather the record: identity, entities, legal and regulatory history, distress signals"]
+  C --> D["Test each claim against the record"]
+  D --> E{"The record supports the claims?"}
+  E -->|Yes| F["Proceed"]
+  E -->|Gaps that can be explained| G["Proceed, with named conditions"]
+  E -->|Contradiction| H["Block, with the evidence attached"]
+```
 ## What this skill is
 
 Every commitment has a moment before it where the facts are still cheap: before the partnership is signed, the wire is sent, the hire is made, the contract is awarded. After that moment, the same facts cost lawyers. This skill works in the cheap window. It takes a person, a company, or a person and their company, and checks them against the public record — registries, dockets, regulators, licensing boards, and the claims they themselves have made — and returns a fact sheet where every item carries a status, a source, and a date.
