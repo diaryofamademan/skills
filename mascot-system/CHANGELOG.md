@@ -1,3 +1,7 @@
+## 0.3.2 — 2026-12-07
+
+Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The icon set gains the Hugeicons license file and the icon mapping table the rule requires (assets/icons/LICENSE.md, assets/icons/README.md). No procedure content changed.
+
 ## 0.3.1 — 2026-12-04
 
 The fox bible is now self-contained. It no longer points at files on the author's machine: the standing anchors are named by scene, and the art direction stated in the bible itself governs the series, instead of a design file on one machine. In text-layers, the sibling skill once called comms is named by its current name, say-it-yourself.
