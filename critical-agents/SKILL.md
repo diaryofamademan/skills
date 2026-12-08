@@ -1,7 +1,7 @@
 ---
 name: critical-agents
 description: "Use when a founder, operator, or team runs work through AI agents and needs to find the few roles that carry the operation's value and check what is running in them: the run draws the critical roles from the strategy before looking at any agent, marks the small share of roles that create most of the value, audits each role's agent with the RACER test — rebuild, autonomous, clarity, results — records a verdict per role, and applies the resourcing rule: a critical role gets the strongest model, a real budget, and proper tooling, because a critical agent role running on the cheapest setup is the expensive option. Where a critical role is held by a person, the same audit applies in its original human form."
-version: 0.2.0
+version: 0.2.1
 author: Open skills contributors
 license: MIT
 metadata:
