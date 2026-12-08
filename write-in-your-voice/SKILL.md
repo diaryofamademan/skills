@@ -1,13 +1,21 @@
 ---
 name: write-in-your-voice
 description: "Build a working voice for a person from how they actually speak, then draft in it: assemble a tiered source bank from their speech (recordings, transcripts, dictations), compose drafts from their own sentences, and gate the result on shape, not just words. Use when setting up AI drafting for a founder, creator, or executive, when drafts keep coming back 'not my voice,' or when a voice profile built from published posts is not working."
-version: 1.2.6
+version: 1.2.7
 ---
 
 # <img src="assets/icons/mic-01.svg" width="20" height="20" alt="" /> Write in Your Voice
 
 A voice cannot be learned from text the person never wrote or said. This skill builds the evidence base first (a source bank cut from the person's speech), then drafts from it under a procedure, then checks the draft's shape. It exists because the obvious approach (feed the model the person's published posts and a style description) fails in a specific, repeatable way, documented in the case study in `references/`.
 
+
+```mermaid
+flowchart LR
+  A["Build the source bank from speech, not posts"] --> B["Pull passages on the same move as the piece"]
+  B --> C["Compose from the person's own sentences"]
+  C --> D["Gate the draft: word, shape, grammar"]
+  D --> E["Run the writing pass; the person approves the exact text"]
+```
 ## The principle
 
 Published is not the same as theirs. If any of a person's published posts were ghostwritten or AI-generated, training on them teaches the model its own voice back to itself, and the loop is invisible because the output looks plausible. Speech is the ground truth: recordings and transcripts of the person actually talking carry their cadence, sentence habits, and judgment moves. Everything else is a weaker source, in a fixed order, and the weakest source (published posts) is quarantined in writing.
