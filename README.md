@@ -1,8 +1,8 @@
 # The Made Man Playbook
 
-One playbook, 28 skills. These are the methods I built and ran at Token Metrics, Token Metrics Ventures, 100x Advisors, IBM, and Deloitte, written as step-by-step procedure. An AI agent loads a skill, runs it end to end, and shows the proof it ran.
+One playbook, 30 skills. These are the methods I built and ran at Token Metrics, Token Metrics Ventures, 100x Advisors, IBM, and Deloitte, written as step-by-step procedure. An AI agent loads a skill, runs it end to end, and shows the proof it ran.
 
-The record so far: 28 skills published, every one of them live and usable now. Promotion rolls out skill by skill: first-principles-thinking went first, in November 2026, and a launch video for the whole Playbook is coming, with a deep-dive video on each skill after it. Every run ends by naming the skills it used and what each one changed.
+The record so far: 30 skills published, every one of them live and usable now. Promotion rolls out skill by skill: first-principles-thinking went first, in November 2026, and a launch video for the whole Playbook is coming, with a deep-dive video on each skill after it. Every run ends by naming the skills it used and what each one changed.
 
 New skills drop as I build them.
 
@@ -105,6 +105,8 @@ The Playbook runs in five groups, in the order the work runs: understand the pro
 | Skill | What it does | Status |
 | --- | --- | --- |
 | [podcast-yourself](./podcast-yourself/) | Prep a **talking-head video** before the camera rolls. Mine the performer's own posts for the shapes that already worked. Sort every claim by who can say it. Then build a **riff sheet** — one question per beat, the receipt to hit, the line to land — plus the **edit brief** the footage is cut under. | **v0.2.1** |
+| [video-editing-system](./video-editing-system/) | Edit a **talking-head video** in three stages — **rough cut**, tighten with a **trailer intro**, **B-roll** only after approval — and gate every draft with **deterministic checks** run on the exact finished file, then **layered review** with the strongest model last and its findings **presumed real** until the deciding record clears them. | **v0.1.0** |
+| [youtube-thumbnail-system](./youtube-thumbnail-system/) | Design a **thumbnail** that earns the click: at most three elements — **one person, one object, one text** — with the object carrying the video's **promise** in physical form. Build ten or more variations, **score** each on standing out, drawing the eye, and sparking curiosity, **rank** them before a human picks, and verify the winner at **feed size**. | **v0.1.0** |
 
 ### The router
 
