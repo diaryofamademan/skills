@@ -1,0 +1,28 @@
+# The source base
+
+```mermaid
+flowchart LR
+  A["Source"] --> B["What it contributes"]
+  B --> C["What the skill takes"]
+  C --> D["Where it is weak"]
+```
+
+What each source contributes to this skill, what the skill takes from it, and where each source is weak. A run cites a source at the strength it carries here, never stronger.
+
+## The MrBeast breakdowns
+
+**wthumb.co — "MrBeast Thumbnails: What Makes Them Work, in Six Parts."** https://wthumb.co/blog/mrbeast-thumbnail-style — The pattern stated in one line: one person reacting to one thing, and almost nothing else. The reaction is a small story — the face is turned toward the object, so the viewer reads person, thing, feeling in one glance — and text runs one to three words because the picture already made the claim. It also states the constraint the whole style answers: on a phone the thumbnail is a tile of roughly 210 px beside a title, and only a design built from one face, one object, and one contrast survives shrinking. **Taken:** the three-element cap, the object as the promise made visible, and the reaction-toward-the-object composition. **Weak:** a single-author analysis of one creator's catalog, with no controlled data; and the creator's face is itself a brand mark, which a smaller channel cannot borrow.
+
+**ytthumbnails.org — "The MR Beast Thumbnail Formula."** https://ytthumbnails.org/mr-beast-thumbnail-formula/ — The one-story rule (a single clear concept, zero filler), the shrink test (view the design at 10 percent size for three seconds), a four-color high-contrast palette worked as a 60/30/10 split, and the curiosity gap named as the mechanism: the thumbnail shows the setup and withholds the resolution, and the click is what closes the loop. **Taken:** the feed-size verification — this skill's 320 px check is the same test at working size — and the saturation rule for backgrounds. **Weak:** practitioner synthesis; the percentages it quotes are asserted in the piece, not measured there.
+
+**artiphik.com — "MrBeast thumbnail analysis: the 5 patterns that show up in every viral video."** https://artiphik.com/blog/mrbeast-thumbnail-analysis — Pattern extraction across the 2023–2026 catalog: one focal subject with nothing competing; an exaggerated single-emotion face, readable at 200 px with brightness down, the face at least 40 percent of the thumbnail height; a number or stake visible in the frame; saturation and contrast treated as a volume knob for small screens; and text minimal and concrete, two to four words, chosen by writing five to ten options and keeping the shortest that still carries the hook. **Taken:** the 40-percent face rule and the single-emotion rule. **Weak:** pattern-matching over a survivor catalog — it cannot separate what the thumbnails caused from what the channel's scale caused.
+
+**thumbnailai.pro — "MrBeast Thumbnail Breakdown: Why Every Element Is Intentional."** https://www.thumbnailai.pro/blog/mrbeast-thumbnail-analysis — The formula as one clear subject + one strong emotion + one contextual element + minimal text, processable in under half a second, and the testing discipline behind it: 10–20 thumbnail variations per video, thumbnails swapped after publishing when click-through lags, performance monitored closely in the first 48 hours. **Taken:** the ten-variation minimum and the rank-before-pick loop. **Weak:** a vendor's content marketing; the click-through figures it repeats (12–15 percent) are the creator's own claims, not audited numbers.
+
+## The platform
+
+**YouTube — "Thumbnail & title tips" (official Help).** https://support.google.com/youtube/answer/12340300 — The platform's own guidance: design thumbnails that stand out, do not make the design too complex, use a font that is easy to read if text is added, take pictures during the shoot so several thumbnail options exist at upload time, and judge effectiveness by click-through rate on Home and Suggested in the first 24 hours. **Taken:** the posed photo set — YouTube recommends capturing thumbnail stills during the shoot, and this skill moves that capture to before the take and puts it on the session checklist — and the simplicity ceiling over every design. **Weak:** deliberately general; it names no formula and no number a design can be checked against, which is the gap the rest of this base fills.
+
+## The method's own measurements (internal evidence)
+
+**The scoring runs behind this skill (December 2026).** Roughly 35 thumbnail designs were built for one talking-head video and scored with a vision model on three questions — does it stand out among a hundred competing thumbnails, does it draw the eye, does it spark curiosity — with the composite as the mean. The findings the skill rests on: raw conversation stills scored 0.45–0.65 on stands out; treatment (cutout, one background, a heavy display face) lifted the same still to about 0.70; adding the promise object bought about +0.04 on curiosity; and every layout lever tried after the formula was right — background color swaps, outlines, borders, split layouts — landed within noise of the design it varied. The plateau for mid-conversation stills is a composite near 0.78 (stands out ~0.72, draws eye ~0.85, curiosity ~0.82). **Strength:** measured on the exact workflow the skill prescribes, with the failed designs kept in the record. **Limits:** one video, one face, one scoring model. The absolute numbers are that model's calibration; only the ranking inside a set should be trusted, and the plateau claim should be re-measured, not assumed, on a new channel. This is the evidence under the skill's calibration section and its rule against softening the scoring questions.
