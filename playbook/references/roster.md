@@ -270,6 +270,26 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the riff sheet (beats in filming order, four lines each), the edit brief in its fixed five-step order, and the evidence note with the counts, the claim sort, and the cut list. Calls stop-the-scroll at its mining step, say-it-yourself at its claim sort, storytelling at its beat order, and fundraising at its invitation beat. Boundary: interview-yourself draws material out by interview when none exists yet; funnel-operator runs a channel as a system, where this skill preps one video.
 
+### video-editing-system
+
+- **Owns:** the cut of a long-form talking-head video and the proof it is clean: the three-stage edit (rough cut; tighten with a trailer intro; B-roll only after the tight cut is approved), per-take sync measurement, the deterministic gate on the exact finished file, and the layered review that runs the strongest model last, its findings presumed real until the deciding record clears them.
+
+- **Triggers:** a filmed take to be edited into a draft; a draft to be reviewed before the creator watches it; an editing pipeline to be set up, or repaired after a defect shipped to the creator.
+
+- **Consumes:** the take (the camera files and the program file), the cut plan if one exists, and the stage-2 approval before any B-roll is built.
+
+- **Hands off:** the delivered draft with its gate results bound to that exact file, the review findings each marked fixed or cleared with evidence, and the checks table. Calls youtube-thumbnail-system for the packaging once the edit is final. Boundary: podcast-yourself preps the video before the camera rolls; this skill owns everything from the filmed take to the delivered draft.
+
+### youtube-thumbnail-system
+
+- **Owns:** the thumbnail as a measured design problem: the one-person-one-object-one-text formula, the overlap law, the feed-size check, the ten-variation scoring loop that ranks designs before a human picks, and the posed photo set that gives the design a face worth scoring.
+
+- **Triggers:** a video that needs a thumbnail; a thumbnail that is not earning its click; a packaging pass where the options must be ranked from scores, not argued from taste.
+
+- **Consumes:** the video, or its title and topic; the stills or footage a face can be cut from; and the human's pick from the ranked set.
+
+- **Hands off:** the ranked set of finished designs with their scores, the feed-size proof of the winner, and the note of which face and object each variation used. Boundary: stop-the-scroll hardens a piece's hook and call to action in copy; this skill owns the thumbnail image itself, and takes the title as an input it must not repeat.
+
 ## The router itself
 
 ### playbook
