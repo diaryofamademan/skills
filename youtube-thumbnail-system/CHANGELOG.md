@@ -1,0 +1,5 @@
+# Changelog
+
+## 0.1.0 — 2026-12-15
+
+First version. The one-person-one-object-one-text formula: the object carries the video's promise in physical form, the face carries one emotion at 40 percent of frame height or more, and the text runs three to four words and never repeats the title. The overlap law — text, face, and object never touch, verified with pixel margins — and the feed-size check at 320 px. The scoring loop: at least ten variations, each scored on standing out, drawing the eye, and sparking curiosity, ranked before a human picks. The calibration is stated in the open: stills pulled from mid-conversation footage plateau near a 0.78 composite, layout changes stop helping once the formula is right, and the posed photo set — 30 seconds of direct-to-camera expressions shot before the take — is the named way past the plateau. Production notes cover cutout placement by measured face-center, object-cutout verification against the source photo, grading, and the re-encode fix for a scoring call that fails on an image's encoding. Source base in `references/sources.md`, with the method's own measurements labeled as internal evidence.
