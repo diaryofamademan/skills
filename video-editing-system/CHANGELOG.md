@@ -1,0 +1,5 @@
+# Changelog
+
+## 0.1.0 — 2026-12-15
+
+First version. The three-stage edit — rough cut; tighten with a trailer intro; B-roll only after the tight cut is approved — with eye-line cutting and per-take sync measurement, since camera files start their clocks apart and no take inherits another take's offsets. The deterministic gate runs on the exact finished file: repeated footage, lip sync re-measured on the draft, angle dwell, duration against plan, single-pass loudness, clean decode, pause flow, no embedded subtitles on long-form, and transcript containment. The layered review runs strongest last, under two finding rules: a strong reviewer's finding is presumed real until the deciding record clears it, and the audio — never a second transcript — decides whether a word is present. Inserts ship with a manifest, drift-corrected timing, the fullscreen-versus-card rule for stills, and the occlusion bar: overlays never cover the speaker's face or the content shown. Audio lessons cover AAC priming drift under stream-copy concatenation and the program track as master. Source base in `references/sources.md`, stated as the internal production evidence it is.
