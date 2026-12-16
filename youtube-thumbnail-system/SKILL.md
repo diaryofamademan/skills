@@ -1,7 +1,7 @@
 ---
 name: youtube-thumbnail-system
 description: "Design, build, and score YouTube thumbnails that earn the click: the one-person-one-object-one-text formula, cutout production, overlap and feed-size checks, and honest model scoring."
-version: 0.1.0
+version: 0.1.1
 author: Open skills contributors
 license: MIT
 metadata:
@@ -62,6 +62,18 @@ Generate at least ten variations (faces, backgrounds, object placements), then s
 Composite is the mean. Present the full scored set, ranked, and let the human pick; taste overrules the model when they conflict, and the model's ranking inside a set is more reliable than its absolute numbers.
 
 Calibration, measured over ~35 designs: thumbnails built from mid-conversation video stills plateau at a composite near 0.78 (stands out ~0.72, draws eye ~0.85, curiosity ~0.82). Layout changes stop helping once the formula is right. **Never soften the scoring questions to inflate the number**; the score is a quality bar, not a target to game. What breaks the plateau is the photograph, not the design: the channels with the strongest thumbnails pose for them.
+
+## The wall test (the real bar)
+
+Isolated scoring flatters a design. The deciding test is a wall: nine real competitor thumbnails from the same niche (pull the actual thumbnail files from the platform) plus the candidate in one cell of a 5-by-2 grid, judged in context.
+
+- Number the cells on a strip **below** each thumbnail, never on the art. A badge on the thumbnail can cover a word and silently invalidate the run; this happened, and the candidate was judged on a mangled design.
+- Run at least three shuffles per candidate so position cannot decide the result, and judge with two different decision models when available; models have measurably different taste.
+- Ask one question per cell: *this thumbnail is one of the two in the grid a scrolling viewer would most want to click.* Rank cells by that probability.
+- A candidate **wins** when it takes a top-2 finish in at least two of three shuffles under at least one model. Report each model's standings separately; do not average two models into one verdict.
+- Iterate the design against the wall, not against the isolated score: change one lever at a time (background saturation, face size, a recognizable second face, word count) and rerun.
+
+Measured on a founder-advice wall (established channels, money and famous-face thumbnails): quiet white-background designs with abstract shapes (halos, highlight blobs) finished at the bottom under both models, however well they scored alone. The levers that moved a design into the top 2 were a full-bleed saturated background and a recognizable person the video actually discusses, placed opposite the creator. Abstract contrast shapes are decoration, not content; the background should be a color field or real content, never a shape whose only job is contrast.
 
 ## The posed photo set
 
