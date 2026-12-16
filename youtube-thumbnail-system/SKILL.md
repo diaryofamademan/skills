@@ -1,7 +1,7 @@
 ---
 name: youtube-thumbnail-system
 description: "Design, build, and score YouTube thumbnails that earn the click: the one-person-one-object-one-text formula, cutout production, overlap and feed-size checks, and honest model scoring."
-version: 0.1.1
+version: 0.2.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -39,13 +39,27 @@ At most three elements: **one person, one object, one text.** Nothing else compe
 - **One background.** Either a single saturated color (red and electric blue test strongest) or clean white with one graphic device behind the head, such as a solid halo circle. Both work; saturated color buys a little more curiosity, white with a halo reads more premium. Pick per channel, then stay consistent.
 - **The picture shows the setup and withholds the payoff.** If the thumbnail answers the question the title asks, there is no reason to click.
 
+## The locked two-person template
+
+When the video discusses a recognizable person, this layout is the house style. It was locked after roughly sixty tested designs, and it beat every other layout on the wall (combined average place 1.3 to 1.5 of 10, top-2 finishes in every run).
+
+- **People:** the guest on the left, the creator on the right, both in color, both cutouts. Place each by its measured head position, never by the cutout's edges.
+- **Field:** one full-bleed saturated color. Red is the locked color; black is the tested alternate. No halos, circles, or contrast shapes.
+- **Grounding:** heads sit about 30 px from the top with a little breathing room, and the bodies run off the bottom edge. A figure that ends mid-frame floats, and floating reads as a mistake.
+- **Text:** a stacked block in the center column, Bebas Neue, white, with the key word reversed black on a yellow box. The box is computed from the word's glyph box with the same padding on every side, so it covers the word evenly.
+- **Centering:** the block sits at the midpoint between the guest's cheek and the creator's ear, measured on the eye-line band of the placed cutouts, not at the frame's center. The frame center and the middle between two faces are different points. After the measurement, the creator's eye gets the final nudge; if the creator says it leans, it moves.
+- **Size trade:** bigger faces mean a narrower center column and a smaller font. Widen the gap by moving the heads apart, not by shrinking the faces below the grounding rule.
+- **Gates, all checked in the build:** zero shared pixels between the text layer and either cutout; at least 12 px of clearance everywhere (test the text against the cutouts dilated by 12 px); the highlight box covers its word evenly.
+
+**Solo variant:** when there is no guest, the formula above governs instead: the creator plus one object that carries the promise, the text on the opposite side, the same overlap and clearance gates.
+
 ## Text rules
 
 - A condensed heavy display face (Anton is the working standard). Never a default system font; a generic font is the first thing that makes a thumbnail look amateur.
 - At most three to four words, uppercase, and never a repeat of the title. The thumbnail text and the title do different jobs. Keep the text between half the title's character length and the title's full length.
 - The key word gets the emphasis: reversed inside a solid highlight box, or set largest. On a colored background use white text with a thick black stroke; on white use black text with the key word black on a yellow box.
 - Give the lines real spacing. A tight stack reads cramped, and the highlight box must never clip the line above it.
-- **The overlap law: nothing overlaps.** Text never touches the face. Text never covers any part of the object. The object is fully visible. Verify with pixel margins (keep at least ~30 px between the text block and the object), not by eye at full size.
+- **The overlap law: nothing overlaps.** Text never touches a face, and a face never covers text. Both stay fully visible, the way the Diary of a CEO thumbnails do it: faces at the edges, text in its own zone. This is a hard gate in the build, not an eyeball check: compose the text on its own transparent layer, intersect it with each cutout's alpha mask, and require zero shared pixels. If the count is not zero, shrink the faces and rebuild until it is. (Added after a round where several shipped candidates let the text bleed over the faces and the creator caught it by eye.)
 
 ## Verify at feed size
 
@@ -60,6 +74,8 @@ Generate at least ten variations (faces, backgrounds, object placements), then s
 3. Does it spark curiosity?
 
 Composite is the mean. Present the full scored set, ranked, and let the human pick; taste overrules the model when they conflict, and the model's ranking inside a set is more reliable than its absolute numbers.
+
+**Reporting:** give every score by model, never blended into one number, and give scores as percentages (80%, not 0.803). Wall places are places, not scores: report them per model as the list of finishes and their average.
 
 Calibration, measured over ~35 designs: thumbnails built from mid-conversation video stills plateau at a composite near 0.78 (stands out ~0.72, draws eye ~0.85, curiosity ~0.82). Layout changes stop helping once the formula is right. **Never soften the scoring questions to inflate the number**; the score is a quality bar, not a target to game. What breaks the plateau is the photograph, not the design: the channels with the strongest thumbnails pose for them.
 
