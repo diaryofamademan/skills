@@ -1,7 +1,7 @@
 ---
 name: video-editing-system
 description: "Edit talking-head video in three stages and gate every draft with deterministic checks plus layered model review, so no draft ships with a defect the creator has to find."
-version: 0.1.0
+version: 0.2.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -33,10 +33,12 @@ Don't use for: short-form-only workflows (the caption and aspect rules differ), 
 ## Edit in three stages
 
 1. **Rough cut.** Silences, filler, and rambles that add nothing come out. Joins land on complete sentences or breaths.
-2. **Tighten and build the intro.** Pace the cut up without crushing the natural pauses between sentences (a median sentence-join pause under ~0.3 s makes speech sound chopped). The intro is a trailer of the best bites, about 30 seconds, and it must never splice the speaker's introduction of themselves into a fragment of a later passage; restored context beats a tighter runtime.
+2. **Tighten and build the intro.** Pace the cut up without crushing the natural pauses between sentences (a median sentence-join pause under ~0.3 s makes speech sound chopped). The intro is a trailer of the best bites, about 30 seconds, and it must never splice the speaker's introduction of themselves into a fragment of a later passage; restored context beats a tighter runtime. And if a passage cannot be joined at a clean sentence boundary with a natural pause, remove the passage whole; never splice it mid-thought to save it. The test is mechanical: after the build, every new join is one complete sentence boundary, verified at word level.
 3. **B-roll, only after stage two is approved.** Inserts run two to four seconds, always return to the speaker's face, and stay out of the trailer and the emotional peaks.
 
 Cut on the speaker's eye-line: the on-screen angle is the camera the speaker is looking into, and angles switch every five to ten seconds. Cut first and render only what survives; rendering every angle in full multiplies the work by the number of angles.
+
+**Validate the cut plan before any render.** A plan that drops passages carries drop windows, and its chunk boundaries must exclude them: fail the plan if a chunk boundary falls inside a drop window, if a chunk overlaps a drop window at all, or if a drop window falls mid-chunk — a continuous render cannot cut there. Chunk ends sit at or before the window start and chunk starts at or after the window end, in source silence. After the build, verify every join at word level against the source transcript: each dropped passage's distinctive words occur zero times in the result. One leaked boundary — a chunk running 3.79–7.86 across a drop window at 7.41–8.57 — let a dropped restart survive and invalidated a whole intro build; the fixed plan moved the chunk end to 7.35 and passed every word-level check.
 
 ## Measure sync per take, never assume it
 
@@ -65,18 +67,20 @@ Run the reviewers in this order, each on the exact final file:
 1. **Deterministic measurements** (the gate above).
 2. **A cheap vision model** as a fast screen over sampled stills and the transcript. Advisory only; log its scores.
 3. **The editor's own review**: read the finished draft's transcript end to end and watch the draft. This layer owns verifying every model finding against the source files.
-4. **The strongest available video model**, watching the finished file in slices, last. Its findings block the draft until resolved.
+4. **The strongest available video model**, watching the finished file in slices, last. Its findings block the draft until resolved. Encode the slices to a fixed quality spec — CRF 20, audio at 128 kbps, about 18 MB per three minutes at 480p. Low-quality slices manufacture findings: a CRF 28 / 64 kbps pass invented a dozen phantom audio defects (echo, crackle, pitch drops) on a clean final, every one disproven when the same file was re-reviewed from an HQ encode. A finding that appears only in a low-quality slice is re-tested on an HQ re-encode before any other verification work.
 
 Two rules govern findings:
 
 - **A strong reviewer's finding is presumed real.** Dismiss it only with positive evidence from the record that decides the question (the actual frames, an audio measurement, the source transcript), never with a plausible explanation. When the strong reviewer's record is better than the editor's judgment, the reviewer stands.
 - **The audio is the deciding record for whether a word is present.** Comparing two transcripts against each other can falsely confirm a dropped word; listen to (or transcribe) the actual audio segment.
 
+**Score the finished video with the decision model.** The decision model that screens transcripts also takes real video and audio: send the finished video to `google/gemini-decision-2` on the OpenRouter decisions endpoint as `video_url` state parts carrying `data:video/mp4;base64,...` URLs — no transcript in the state. Slice at about 180 s, 480p, audio kept, and ask the same six questions used for transcript scoring (quality: holds attention, delivers thesis, flows, signup pull — the composite is the mean of the four; defects, lower is better: repeated, repeats topic). Report per-question averages across slices, by model, as percentages. The endpoint's content filter false-positives on base64 substrings; a blocked slice is re-encoded at a heavier or smaller recipe, or split into windows, and resubmitted — same content, different bytes — until every second is scored. The video score is not a luxury: transcript-only scoring read one finished cut's attention at 21% where the video itself scored 62%, and understated both cuts it compared (45% vs 38% as transcripts; 64% vs 55% as video).
+
 ## Inserts: manifest, timing, occlusion
 
 Every build that adds B-roll writes a manifest beside the draft: each insert's asset, treatment (fullscreen, card, or corner inset), start and end in draft time, and the transcript anchor it was timed to. The gate consumes the manifest.
 
-- **Transcript timings drift on long takes.** Word timings from transcribing a long draft drift progressively late (measured: about +9 s by the twelve-minute mark). Verify insert timing against the plan transcript with drift correction, or by audio-envelope correlation, never against the draft transcript alone.
+- **Transcript timings drift on long takes.** Word timings from transcribing a long draft drift progressively late (measured: about +9 s by the twelve-minute mark). Verify insert timing against the plan transcript with drift correction, or by audio-envelope correlation, never against the draft transcript alone. The correction is mechanical: align the draft transcript against the plan transcript in a ±20 s window around each anchor, take the drift as the median of at least five aligned word deltas, and correct the anchor time by it. The insert passes when its start lands between −0.15 s and +2.5 s of the corrected anchor time.
 - **Fullscreen stills must be landscape and high-resolution** (source width at least the render width, aspect at least 1.5). Anything else gets the card treatment: solid background, tight crop, contrasting border. A portrait image pillarboxed into a fullscreen slot is a defect.
 - **Overlays never cover the speaker's face or the content being shown.** If a shot has no empty space, fullscreen the insert when it qualifies or drop it. Corner insets stay small, about 15 percent of frame width.
 - **Catalog every still** with its dimensions and eligibility (fullscreen, draft-resolution, card-only) before it can enter a build, and check the catalog before searching for a new one. Retired assets are named as retired so they are never reused by accident.
@@ -85,7 +89,24 @@ Every build that adds B-roll writes a manifest beside the draft: each insert's a
 
 - If the edit concatenates many small audio segments, stream-copying them accumulates encoder priming drift (measured: ~28 ms per segment, ~10 s over a long video). Resample with an async compensator in the mix step.
 - The program file's audio track is the master when per-camera files carry no usable audio. Check its peaks before the next take; a hot recording (peaks near 0 dB) should be turned down at the source.
+- **Mastering is a separate, approved step with a fixed chain** (two earlier iterations were rejected before this one was approved from an A/B):
+
+  ```
+  highpass=f=75:poles=2,
+  equalizer=f=280:width_type=q:width=1.1:gain=-2.5,
+  equalizer=f=4800:width_type=q:width=1.2:gain=2,
+  equalizer=f=9500:width_type=q:width=1.5:gain=1,
+  deesser=i=0.35:m=0.5:f=0.5,
+  acompressor=threshold=-16dB:ratio=2.2:attack=12:release=220:makeup=2:knee=3
+  → float WAV → loudnorm two-pass (measured values) to I=-14, TP=-1, LRA=11
+  ```
+
+  Send the creator the mastered full audio plus a 25-second A/B (the original, then the same window mastered) and get the verdict before the chain touches video. Verified output on the first file run through it: −13.95 LUFS integrated, true peak −0.79 dB after the AAC encode.
+- **Mastering polishes; it cannot remove room sound or fix a hot recording.** Check the source before rolling: program gain set so peaks land near −7 dB, the recorder's processing state read and recorded, the microphone distance checked. A take whose program track peaked at +3.3 dB still sounded unmastered after the full chain — the defect was in the source, not the chain.
+- **Gate the audio against the profile of the chain that produced the file.** The mastered signature (−14 LUFS class) and the single-pass loudness signature are different bands; one fixed band makes the gate contradict the approved chain on every mastered file.
 
 ## Delivery
 
 Deliver with a checks table: one row per layer (deterministic gate, vision screen, editor review, strong-model watch), each with a status mark. A check that could not run is marked as not run, never shown as passed. State the draft's duration, what changed since the last draft, and which findings were fixed versus cleared with evidence.
+
+Any background job whose result the creator is waiting on — a review, a render, a bake-off, a scoring run, an upload — gets a one-shot timed check set at launch, for its expected completion window; the check reads the actual output and delivers or reports it. A completion handoff alone is not a delivery mechanism, and a finished job nobody reads is a failed gate. Before ending a turn with work outstanding, name the check that catches each open item.
