@@ -1,7 +1,7 @@
 ---
 name: youtube-thumbnail-system
 description: "Design, build, and score YouTube thumbnails that earn the click: the one-person-one-object-one-text formula, cutout production, overlap and feed-size checks, and honest model scoring."
-version: 0.2.0
+version: 0.3.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -48,6 +48,7 @@ When the video discusses a recognizable person, this layout is the house style. 
 - **Grounding:** heads sit about 30 px from the top with a little breathing room, and the bodies run off the bottom edge. A figure that ends mid-frame floats, and floating reads as a mistake.
 - **Text:** a stacked block in the center column, Bebas Neue, white, with the key word reversed black on a yellow box. The box is computed from the word's glyph box with the same padding on every side, so it covers the word evenly.
 - **Centering:** the block sits at the midpoint between the guest's cheek and the creator's ear, measured on the eye-line band of the placed cutouts, not at the frame's center. The frame center and the middle between two faces are different points. After the measurement, the creator's eye gets the final nudge; if the creator says it leans, it moves.
+- **Stack top offset:** the distance from the top of the frame to the first text line is a tuned parameter of the template, not a constant of the layout. The current value is 40 px, set when a later revision reduced all word widths to 0.9× and bought the top word breathing room (the offset moved from 12 px to 40 px).
 - **Size trade:** bigger faces mean a narrower center column and a smaller font. Widen the gap by moving the heads apart, not by shrinking the faces below the grounding rule.
 - **Gates, all checked in the build:** zero shared pixels between the text layer and either cutout; at least 12 px of clearance everywhere (test the text against the cutouts dilated by 12 px); the highlight box covers its word evenly.
 
@@ -78,6 +79,19 @@ Composite is the mean. Present the full scored set, ranked, and let the human pi
 **Reporting:** give every score by model, never blended into one number, and give scores as percentages (80%, not 0.803). Wall places are places, not scores: report them per model as the list of finishes and their average.
 
 Calibration, measured over ~35 designs: thumbnails built from mid-conversation video stills plateau at a composite near 0.78 (stands out ~0.72, draws eye ~0.85, curiosity ~0.82). Layout changes stop helping once the formula is right. **Never soften the scoring questions to inflate the number**; the score is a quality bar, not a target to game. What breaks the plateau is the photograph, not the design: the channels with the strongest thumbnails pose for them.
+
+## Bake off the title and thumbnail text
+
+Packaging is two jobs: the image (the formula, scoring, and wall in this skill) and the words — the video title and the thumbnail text. The words get their own bake-off, run before the image is finalized:
+
+- **Generate 100 candidates for each** — 100 titles and 100 thumbnail texts — including the incumbent as a control and verbatim quotes from the transcript as candidates.
+- **Relevance screen before judging (a gate, not a score):** every candidate must name the episode's promise in words a stranger understands. Riddle or licence constructions are cut even if they would score well.
+- **Score each survivor alone, with both decision models**, on three questions: click, curiosity, and clarity — where clarity tests that the click feels informed, not tricked: the words must not promise something the video does not deliver. Composite is the mean of the three; rank by the two-model average.
+- **Report scores by model, as percentages**, never blended and never decimals. Present the top 10 and the top 3.
+- **Titles and thumbnail texts are never wall-tested.** The wall test below is for thumbnail images only. Report the two test types separately, always; mixing them in one report confuses the read.
+- **Optional second pass:** a de-personed rescore — strip first-person framing from the leaders and rescore — when the creator's role framing is in question. Measured: removing the first person cost most titles a few points and reordered the top 10.
+
+Why both models for text, when image scoring is led by one: the benchmark verdict (one model stays the image scorer) is about images. For text, the split between the two models is itself the signal — one shipped control title scored 76% with one model and 24% with the other, and a one-model read would have called it strong. The process this bake-off replaces had picked, from 10 candidates, a title that ranked #44 of 100 at 50% and thumbnail text that ranked #61 at 58%; the bake-off replaced both before publish.
 
 ## The wall test (the real bar)
 
