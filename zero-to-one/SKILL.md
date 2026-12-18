@@ -1,7 +1,7 @@
 ---
 name: zero-to-one
 description: "Use when a founder, investor, or team needs to test whether a venture is a creation or a copy: the run answers the contrarian question and names the secret the venture rests on, reads the plan for definite or indefinite thinking, tests whether it ends in a monopoly or in competition — with René Girard's mimetic desire as the lens for why markets crowd — works Peter Thiel's seven questions with evidence, and closes with the beachhead sequence: the small market to dominate first, and the order of the ones after."
-version: 0.1.1
+version: 0.2.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -98,6 +98,8 @@ Decide, on evidence, what kind of venture this is. **Creation:** the offer does 
 
 Answer the contrarian question in one sentence: **what important truth do very few people agree with you on?** Then classify the secret it points to. A **secret about nature**: a fact about the world — a cost curve, a behavior, a technical possibility — that is true and not yet widely known. A **secret about people**: something most people do not see, or cannot say, about what people actually want or will actually do. Then test it three ways. If everyone came to believe it tomorrow, would the advantage survive — or is the edge the not-knowing itself? What evidence, beyond the founder's conviction, says it is true? And what observation would prove it false? A claim that cannot state its disprover is a belief, and is recorded as one. The full method is in [`references/the-secret.md`](references/the-secret.md).
 
+Then run **the consensus test** — the room read, taken on the secret before the market takes it. A secret is graded in a room first, and rooms misread in two directions. **The fast-agreement check:** if everyone in the room agrees with the claim quickly, the run names what was removed or softened from the idea to reach that agreement, and grades whether the removed part was load-bearing. Agreement bought by sanding off the part that made the idea a creation is a fail — the consensus was purchased with the secret. **The objection sort:** if a large share of the room objects, the objections are sorted into two classes before any of them is answered. **Truth objections** carry evidence about whether the idea works; they can kill it, and they are answered on evidence or not at all. **Comfort objections** are about norms, appearances, or the social cost of being wrong; they are recorded as signal — the discomfort a real secret produces in a room — and never as evidence against the idea. **The guardrail, stated plainly:** discomfort alone grades nothing. An idea earns nothing for being unpopular; most unpopular ideas are unpopular because they are wrong. The test removes two false signals and no more — fast consensus read as quality, and comfort objections read as refutation. The secret still stands or falls on the three tests above. The test in full, with its source and its limits, is in [`references/the-secret.md`](references/the-secret.md).
+
 ### Step 2 — Definite or indefinite
 
 Read the plan as a document about the future. **Definite:** it names a specific state of the world — this product, for these people, at this scale, by this date — and the steps are engineered backward from it. **Indefinite:** it hedges — optionality praised as strategy, milestones that are really observations, a future described as something that will happen to the venture rather than something the venture will make happen. Rewrite the plan's core as one definite claim with a date. Whatever cannot survive the rewrite is recorded in the record's bets line: named, owned, and no longer dressed as a plan.
@@ -160,6 +162,7 @@ The secret:           <one sentence — the important truth few agree with>
 Kind:                 <about nature / about people>
 Evidence:             <what says it is true, beyond conviction>
 Disprover:            <the observation that would prove it false — or "none statable: recorded as a belief">
+Consensus test:       <what fast agreement removed, and whether it was load-bearing / the objection sort: the truth objections and how they were answered, the comfort objections recorded as signal>
 
 — The plan —
 Definite claim:       <the specific future, with its date>
@@ -226,6 +229,8 @@ Before calling a run done, confirm:
 - [ ] The creation verdict ran first and leads the record, with the two or three facts that decided it.
 
 - [ ] The secret is stated in one sentence, classified (nature or people), carries its evidence, and states its disprover — or is recorded as a belief.
+
+- [ ] The consensus test ran on the secret: what fast agreement removed is named and graded for load-bearing, and the objections are sorted — truth objections answered on evidence, comfort objections recorded as signal, never as refutation.
 
 - [ ] The plan's core is rewritten as one definite claim with a date, and everything that could not be made definite is named in the bets line.
 
