@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 — 2026-12-18
+
+The consensus test, folded in beside the secret: a named instrument at Step 1 of the procedure, in full in references/the-secret.md, with its result carried in the record's secret block and a line in the verification checklist. Two reads on the room a secret is graded in. The fast-agreement check names what was removed or softened from the idea to reach quick agreement, and grades whether the removed part was load-bearing; agreement bought by sanding off the load-bearing part is a fail. The objection sort separates truth objections — evidence about whether the idea works, which can kill it and must be answered on evidence — from comfort objections, which are about norms, appearances, and the social cost of being wrong, and are recorded as signal, never as refutation. The guardrail is written into the skill: discomfort alone grades nothing, an idea earns nothing for being unpopular, and the test only removes the two false signals — fast consensus read as quality, and comfort objections read as refutation. Source: a saying attributed to Elon Musk, retold in a social post in 2026; the quote is documented to no venue, so the skill cites it as a saying in circulation, never as a documented statement, and its SpaceX and Tesla examples are labeled in the skill as winners picked after the fact.
+
 ## 0.1.1 — 2026-12-07
 
 Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.
