@@ -75,4 +75,4 @@ MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.1.0 — first build: the creation verdict, the secret with its three tests, the definite-plan rewrite, the monopoly read with the mimetic lens, the seven questions, and the beachhead sequence as the output contract's center of weight. See `CHANGELOG.md`.
+0.2.0 — adds the consensus test beside the secret: the fast-agreement check and the objection sort, under the written guardrail that discomfort alone grades nothing. The first build (0.1.0) carried the creation verdict, the secret with its three tests, the definite-plan rewrite, the monopoly read with the mimetic lens, the seven questions, and the beachhead sequence as the output contract's center of weight. See `CHANGELOG.md`.
