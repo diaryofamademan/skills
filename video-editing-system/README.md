@@ -61,4 +61,4 @@ MIT. Part of the Made Man Playbook.
 
 ## Version
 
-0.2.0 — see `CHANGELOG.md`.
+0.3.0 — see `CHANGELOG.md`.
