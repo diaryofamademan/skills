@@ -1,7 +1,7 @@
 ---
 name: video-editing-system
 description: "Edit talking-head video in three stages and gate every draft with deterministic checks plus layered model review, so no draft ships with a defect the creator has to find."
-version: 0.2.0
+version: 0.3.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -29,6 +29,10 @@ flowchart LR
 - "Set up an editing pipeline for my videos."
 
 Don't use for: short-form-only workflows (the caption and aspect rules differ), or live streaming.
+
+## Gate the filming materials before the shoot
+
+Any deck or PDF the creator will film from is reviewed before filming, not after: send the file itself to the decision model (`google/gemini-decision-2` on the OpenRouter decisions endpoint, which accepts PDFs directly) and check it against the channel's brand rules, its banned words and claims, its facts (names, counts, figures — a renamed publication or a stale count survives every other check), its handles and links, and the stranger test: a cold viewer who knows nothing about the creator can follow every slide. Fix what the gate finds and re-render before the shoot. A deck defect found after filming costs the take; the same defect found by the gate costs a re-render.
 
 ## Edit in three stages
 
@@ -74,7 +78,7 @@ Two rules govern findings:
 - **A strong reviewer's finding is presumed real.** Dismiss it only with positive evidence from the record that decides the question (the actual frames, an audio measurement, the source transcript), never with a plausible explanation. When the strong reviewer's record is better than the editor's judgment, the reviewer stands.
 - **The audio is the deciding record for whether a word is present.** Comparing two transcripts against each other can falsely confirm a dropped word; listen to (or transcribe) the actual audio segment.
 
-**Score the finished video with the decision model.** The decision model that screens transcripts also takes real video and audio: send the finished video to `google/gemini-decision-2` on the OpenRouter decisions endpoint as `video_url` state parts carrying `data:video/mp4;base64,...` URLs — no transcript in the state. Slice at about 180 s, 480p, audio kept, and ask the same six questions used for transcript scoring (quality: holds attention, delivers thesis, flows, signup pull — the composite is the mean of the four; defects, lower is better: repeated, repeats topic). Report per-question averages across slices, by model, as percentages. The endpoint's content filter false-positives on base64 substrings; a blocked slice is re-encoded at a heavier or smaller recipe, or split into windows, and resubmitted — same content, different bytes — until every second is scored. The video score is not a luxury: transcript-only scoring read one finished cut's attention at 21% where the video itself scored 62%, and understated both cuts it compared (45% vs 38% as transcripts; 64% vs 55% as video).
+**Score the finished video with the decision model.** The decision model that screens transcripts also takes real video and audio: send the finished video to `google/gemini-decision-2` on the OpenRouter decisions endpoint as `video_url` state parts carrying `data:video/mp4;base64,...` URLs — no transcript in the state. Slice at about 180 s, 480p, audio kept, and ask the same six questions used for transcript scoring (quality: holds attention, delivers thesis, flows, signup pull — the composite is the mean of the four; defects, lower is better: repeated, repeats topic). Report per-question averages across slices, by model, as percentages. The endpoint's content filter false-positives on base64 substrings; a blocked slice is re-encoded at a heavier or smaller recipe, or split into windows, and resubmitted — same content, different bytes — until every second is scored. One class of file can stay blocked through the whole ladder: studio program files have been refused on three different encodes while review copies of the same material passed. When a file stays blocked, the listen is marked not run, the verdict falls back to the deterministic measurements, and the delivery says plainly that the model listen was blocked — it never claims an audio property the measurements cannot prove. Absence of echo is the standing example: loudness, peaks, and noise floor do not measure reverberation, so "no echo" is a claim only a listen can make. The video score is not a luxury: transcript-only scoring read one finished cut's attention at 21% where the video itself scored 62%, and understated both cuts it compared (45% vs 38% as transcripts; 64% vs 55% as video).
 
 ## Inserts: manifest, timing, occlusion
 
@@ -84,6 +88,15 @@ Every build that adds B-roll writes a manifest beside the draft: each insert's a
 - **Fullscreen stills must be landscape and high-resolution** (source width at least the render width, aspect at least 1.5). Anything else gets the card treatment: solid background, tight crop, contrasting border. A portrait image pillarboxed into a fullscreen slot is a defect.
 - **Overlays never cover the speaker's face or the content being shown.** If a shot has no empty space, fullscreen the insert when it qualifies or drop it. Corner insets stay small, about 15 percent of frame width.
 - **Catalog every still** with its dimensions and eligibility (fullscreen, draft-resolution, card-only) before it can enter a build, and check the catalog before searching for a new one. Retired assets are named as retired so they are never reused by accident.
+
+## Short-form derivatives: density carries the cut
+
+Shorts cut from a finished long-form live or die on density. The talking head alone does not hold a short-form viewer, however good the line is: a build whose motion sits in a few of its seconds reads as a static head with captions, and the creator will call it bland.
+
+- **A visual change every two to three seconds.** No stretch longer than three seconds passes without a visual event — an insert, the card, a transition, a caption accent. The build writes an event map (every event, timestamped) into the manifest, and the gate audits it: the longest gap between events is a checked number, not an impression.
+- **Never zoom the speaker's face.** Punch-in zooms and scale punches on the face are banned — the creator rejected them on sight. Motion belongs on the inserts: a dolly move, a wipe, or a push on the B-roll itself is fine and expected.
+- **Use the motion library's blocks as shipped.** Inventory the animation library before building and compose its registry blocks — the transition families, the caption components — rather than hand-rolling equivalents in raw tween code. A build that ignores the library ships visibly blander motion, and the gap is obvious to the creator.
+- **Generated B-roll is a first-class source.** When the catalog lacks a scene, object, or concept a line calls for, generate it: an AI image for a still, an AI video clip for motion. Where the line implies movement — flames, water, a machine running — a moving clip beats a still of the same subject, and a still of inherently moving content reads as static to a reviewer. Real people are never generated: a real person's likeness is a fabrication, so real people stay real photographs from the catalog. Every generated asset enters the catalog with a full entry, marked as generated, with its prompt recorded, in the same pass that first uses it.
 
 ## Audio lessons
 
