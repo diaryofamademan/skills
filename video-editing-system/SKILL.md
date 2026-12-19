@@ -1,7 +1,7 @@
 ---
 name: video-editing-system
 description: "Edit talking-head video in three stages and gate every draft with deterministic checks plus layered model review, so no draft ships with a defect the creator has to find."
-version: 0.3.0
+version: 0.4.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -117,6 +117,24 @@ Shorts cut from a finished long-form live or die on density. The talking head al
   Send the creator the mastered full audio plus a 25-second A/B (the original, then the same window mastered) and get the verdict before the chain touches video. Verified output on the first file run through it: −13.95 LUFS integrated, true peak −0.79 dB after the AAC encode.
 - **Mastering polishes; it cannot remove room sound or fix a hot recording.** Check the source before rolling: program gain set so peaks land near −7 dB, the recorder's processing state read and recorded, the microphone distance checked. A take whose program track peaked at +3.3 dB still sounded unmastered after the full chain — the defect was in the source, not the chain.
 - **Gate the audio against the profile of the chain that produced the file.** The mastered signature (−14 LUFS class) and the single-pass loudness signature are different bands; one fixed band makes the gate contradict the approved chain on every mastered file.
+
+## Deliver with the checklist
+
+Every draft or final delivered to the creator ships with the pipeline's own checklist, in this order. Each line carries its proof — a gate result, a measurement, a score — or an explicit not-done with the stage it belongs to. No line is claimed done without its proof named. An early-stage draft reports the later stages' lines as not done rather than leaving them blank or implying a finished edit; the checklist is how the creator knows what the draft in front of them actually is without auditing it themselves.
+
+1. Cuts match the plan; dropped passages verified absent
+2. Ums, ahs, and fillers removed
+3. Restarts and false starts removed
+4. Pauses natural (pause-flow gate numbers)
+5. Lip sync measured for this take and inside tolerance
+6. Motion on every camera
+7. Audio mastered (chain named, LUFS and true peak measured)
+8. B-roll added per the B-roll map, inserts gated
+9. Trailer intro / soundbite highlight in place
+10. Captions sidecar present and corrected
+11. Deterministic gate results, every fail dispositioned with evidence
+12. Decision-model score on the exact delivered file (percentages, per question)
+13. Editor's own full watch and listen done
 
 ## Delivery
 
