@@ -1,7 +1,7 @@
 ---
 name: video-editing-system
 description: "Edit talking-head video in three stages and gate every draft with deterministic checks plus layered model review, so no draft ships with a defect the creator has to find."
-version: 0.4.0
+version: 0.5.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -61,6 +61,8 @@ No draft is delivered until a scripted check suite passes on the finished file. 
 - Pause flow: sentence joins keep a natural median gap and few joins are very tight.
 - No embedded subtitle stream on long-form (captions travel as a sidecar file; burned-in captions are for short-form only, bigger and bolder).
 - Transcript containment: the draft's transcript is contained in the planned transcript above a threshold, which catches splices that drop or invent words.
+- The audio battery, deterministic half: true peak and a count of samples at digital full scale; integrated loudness and loudness range; the noise floor (a low percentile of block loudness across the whole file, not one lucky quiet moment); mains hum at the line frequency and its harmonics measured against their neighbouring frequencies; the silence inventory (no long dead stretch mid-file) and digital dropouts (near-zero runs where the feed died); DC offset; channel balance and the correlation between channels; spectral bandwidth and sub-bass rumble. A stereo pair fed by one microphone whose channels diverge is flagged: divergent channels mean a second source may be in the mix.
+- The audio battery, listening half: measurements cannot hear a doubled voice, so a decision model listens to windows spread across the file and answers defect-specific questions per window — the voice doubled (the same voice twice at the same time, two recordings slightly out of sync), slap-back echo, excess room reverb, hum or buzz, distortion, background noise, dropouts, a second audio source under the voice. A defect over 50% in any window fails the gate; 30–50% flags the window for a human listen before delivery. The battery also runs standalone on any file with audio — a raw take, a short, a twenty-second pre-roll test — so a bad feed is caught before the edit exists, not after. A window the model refuses through the whole re-encode ladder is reported as not run, never as passed.
 
 A failed check sends the draft back for a fix. A draft is never delivered with a warning in place of a pass.
 
@@ -100,6 +102,7 @@ Shorts cut from a finished long-form live or die on density. The talking head al
 
 ## Audio lessons
 
+- **One microphone live, proven before the take.** A recording can sum a second microphone the editor never sees: a global auxiliary channel in the recording software, set to the operating system's default input, fed a capture card carrying a camera's built-in room mic at full volume alongside the real microphone, and every level, sync and pause check passed the result — twice, in two drafts — because none of them listens. The creator heard the doubling both times. The defences are mechanical: in the recording software, disable every global audio channel and mute every capture source's audio so only the intended microphone's channel is live; set the OS default input to that microphone, so "default" can never mean a capture card; and before filming, record twenty seconds at take levels and run the listening panel on it. A summed second microphone cannot be unmixed from a finished recording; the same defect is a twenty-second catch before the take.
 - If the edit concatenates many small audio segments, stream-copying them accumulates encoder priming drift (measured: ~28 ms per segment, ~10 s over a long video). Resample with an async compensator in the mix step.
 - The program file's audio track is the master when per-camera files carry no usable audio. Check its peaks before the next take; a hot recording (peaks near 0 dB) should be turned down at the source.
 - **Mastering is a separate, approved step with a fixed chain** (two earlier iterations were rejected before this one was approved from an A/B):
