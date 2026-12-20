@@ -1,7 +1,7 @@
 ---
 name: video-editing-system
 description: "Edit talking-head video in three stages and gate every draft with deterministic checks plus layered model review, so no draft ships with a defect the creator has to find."
-version: 0.5.0
+version: 0.5.1
 author: Open skills contributors
 license: MIT
 metadata:
@@ -62,7 +62,7 @@ No draft is delivered until a scripted check suite passes on the finished file. 
 - No embedded subtitle stream on long-form (captions travel as a sidecar file; burned-in captions are for short-form only, bigger and bolder).
 - Transcript containment: the draft's transcript is contained in the planned transcript above a threshold, which catches splices that drop or invent words.
 - The audio battery, deterministic half: true peak and a count of samples at digital full scale; integrated loudness and loudness range; the noise floor (a low percentile of block loudness across the whole file, not one lucky quiet moment); mains hum at the line frequency and its harmonics measured against their neighbouring frequencies; the silence inventory (no long dead stretch mid-file) and digital dropouts (near-zero runs where the feed died); DC offset; channel balance and the correlation between channels; spectral bandwidth and sub-bass rumble. A stereo pair fed by one microphone whose channels diverge is flagged: divergent channels mean a second source may be in the mix.
-- The audio battery, listening half: measurements cannot hear a doubled voice, so a decision model listens to windows spread across the file and answers defect-specific questions per window — the voice doubled (the same voice twice at the same time, two recordings slightly out of sync), slap-back echo, excess room reverb, hum or buzz, distortion, background noise, dropouts, a second audio source under the voice. A defect over 50% in any window fails the gate; 30–50% flags the window for a human listen before delivery. The battery also runs standalone on any file with audio — a raw take, a short, a twenty-second pre-roll test — so a bad feed is caught before the edit exists, not after. A window the model refuses through the whole re-encode ladder is reported as not run, never as passed.
+- The audio battery, listening half: measurements cannot hear a doubled voice, so a decision model listens to windows spread across the file and answers defect-specific questions per window — the voice doubled (the same voice twice at the same time, two recordings slightly out of sync), slap-back echo, excess room reverb, hum or buzz, distortion, background noise, dropouts, a second audio source under the voice. A defect over 50% in any window fails the gate; 30–50% flags the window for a human listen before delivery. A borderline first read — any defect between 35% and 70% — is confirmed by two more listens on different encodes, and the median of the reads decides: the model is non-deterministic near a boundary (one clean reference window read 50%, then 59%, on the same defect across two runs, against a deterministic count of exactly zero), while a defect that is really there reads high on every listen. The battery also runs standalone on any file with audio — a raw take, a short, a twenty-second pre-roll test — so a bad feed is caught before the edit exists, not after. A window the model refuses through the whole re-encode ladder is reported as not run, never as passed.
 
 A failed check sends the draft back for a fix. A draft is never delivered with a warning in place of a pass.
 
