@@ -6,7 +6,7 @@ Use these SVGs via relative `<img src="…" width="20" height="20" alt="">` in s
 
 | File | Use for |
 | --- | --- |
-| `book-open-01.svg` | | Any run — what a full run looks like, end to end |  [`references/worked-example.md`](./references/worked-example.md) | |
+| `book-open-01.svg` | | Any run — what a full run looks like, end to end |  [`references/worked-example.md`](../../references/worked-example.md) | |
 | `calendar-03.svg` | Version |
 | `check-list.svg` | 1.  **Selection is written down** — every skill in the roster is marked ran or skipped, with a one-line reason, in the run's working notes. A wrong selection can be argued with and fixed. A silent one cannot. |
 | `legal-01.svg` | License |

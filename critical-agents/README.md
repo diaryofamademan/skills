@@ -75,6 +75,6 @@ MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.2.0 — renamed to Critical Agents: the few agents a company’s value rides on, audited and resourced at the level they multiply at. The procedure is unchanged from 0.1.0. See `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).
 
 0.1.0 — first build: the roles drawn from the strategy before any agent is named, the critical roles marked by compounding, the RACER audit with hesitation counted as failure, the verdict per role, the resourcing rule priced on the output a role can return, the selection standard with trial runs and the rebuild question, and the human translation kept as the output contract's closing step. See `CHANGELOG.md`.

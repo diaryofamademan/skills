@@ -54,14 +54,21 @@ def scan(cli, skill_dir):
         try:
             # The CLI exits 1 when it recommends against install; that is a
             # result, not a failure. Only a missing or unreadable report is.
-            subprocess.run(cmd, capture_output=True, text=True,
+            result = subprocess.run(cmd, capture_output=True, text=True,
                            timeout=SCAN_TIMEOUT)
         except subprocess.TimeoutExpired:
             return None, f"scan timed out after {SCAN_TIMEOUT}s"
+        if result.returncode not in (0, 1):
+            return None, f"scanner exited unexpectedly ({result.returncode})"
         if not out.exists():
             return None, "scanner produced no report"
         try:
-            return json.loads(out.read_text()), None
+            report = json.loads(out.read_text())
+            if not isinstance(report, dict) or not isinstance(report.get("issues"), list):
+                return None, "scanner report missing an issues list"
+            if any(not isinstance(item, dict) for item in report["issues"]):
+                return None, "scanner report contains an invalid issue"
+            return report, None
         except (json.JSONDecodeError, OSError) as exc:
             return None, f"scanner report unreadable: {exc}"
 

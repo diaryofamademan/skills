@@ -1,7 +1,7 @@
 ---
 name: fundraising
 description: "Use when raising capital or selling a business: startup seed/venture rounds, GP fund raises from LPs, or company M&A/strategic exits—shared competitive process (pipeline, ABC, lead/anchor, second offer, deadline close) plus track-specific playbooks from Startup Seed Raising Skilzzz, curated X posts, and the Fundraising YouTube playlist."
-version: 3.3.7
+version: 3.3.8
 author: Open skills contributors
 license: MIT
 metadata:
@@ -67,6 +67,8 @@ The agent **stops** and gets **explicit human approval** before any of the follo
 12. **Uncertainty** — when counterparty identity or request legitimacy is unclear, stop.
 
 ## Authorization and boundaries
+
+Before research or drafting, record the primary track, deliverable, approver, authorized sources, and which figures or documents are cleared for the intended audience. If prior contact or a metric cannot be verified, mark it unknown and leave it out of external drafts. Hand off each item as draft, awaiting approval, or separately verified as sent; an investor’s interest is not a commitment. Do not request or transfer private deal materials to a new service without approval of the destination and scope.
 
 - **Draft and research only** until the founder or GP approves a specific outbound (email, DM, deck, data-room grant, term acceptance, or signature).
 - Never commit to valuation, allocation, side letters, token economics, fund terms, or material deal terms without explicit approval of that exact document.

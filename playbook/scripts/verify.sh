@@ -66,20 +66,12 @@ for icon in $ICONS; do
   if [ -f "$PKG_DIR/$icon" ]; then pass "icon exists: $icon"; else fail "icon missing: $icon"; fi
 done
 
-# --- Roster skills exist on disk ------------------------------------------------
-ROSTER_SKILLS="check-your-premises first-principles-thinking the-80-20-principle fix-the-bottleneck psychological-profiling game-theory-for-decisions fundraising due-diligence critical-agents positioning zero-to-one business-model-canvas vision-and-manifesto mascot-system the-10x-rule one-page-marketing-plan cold-outreach funnel-operator say-it-yourself write-in-your-voice stop-the-scroll storytelling interview-yourself podcast-yourself playbook perception-is-reality"
-for skill in $ROSTER_SKILLS; do
-  if [ -f "$SKILLS_ROOT/$skill/SKILL.md" ]; then
-    pass "roster skill installed: $skill"
-  else
-    fail "roster skill NOT installed: $skill (expected $SKILLS_ROOT/$skill/SKILL.md)"
-  fi
-  if grep -q "$skill" "$PKG_DIR/references/roster.md"; then
-    pass "roster documents: $skill"
-  else
-    fail "roster does not document: $skill"
-  fi
-done
+# --- Verify roster against discovered skill folders ---------------------------
+if python3 "$SKILLS_ROOT/scripts/check-playbook.py"; then
+  pass "canonical roster and release metadata"
+else
+  fail "canonical roster or release metadata drift"
+fi
 
 # --- Result ---------------------------------------------------------------------
 echo ""

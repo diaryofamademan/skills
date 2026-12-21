@@ -72,4 +72,4 @@ MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.2.9 — twelfth build: procurement records counted as verified-revenue evidence, OFAC's own search named as a primary screening step, and a digital-estate timeline check added to the sweep. See `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).

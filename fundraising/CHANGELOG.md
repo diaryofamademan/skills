@@ -1,5 +1,9 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 3.3.8 — 2026-12-21
+
+- Preflight the deal track, approved evidence and data access; hand off drafts with explicit states.
+
 ## 3.3.7 — 2026-12-07
 
 Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. SKILL.md gains the process diagram the rule requires, near the top. The package also gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.

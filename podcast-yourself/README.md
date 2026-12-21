@@ -75,7 +75,7 @@ MIT. Use it, adapt it, ship your own version — keep the license notice with it
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.2.0 — renamed to Podcast Yourself (formerly Tee Up the Take); the method is unchanged. See `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).
 
 ## Get the skill
 

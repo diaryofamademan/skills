@@ -6,7 +6,7 @@
 
 An open skill that routes any substantive task through a collection of method skills — the Made Man Playbook — without the owner having to name the skills one by one.
 
-Without a router, a collection decays into favorites: the two skills everyone remembers get run on everything, the rest gather dust, and tasks that arrive without names get no method at all. This skill works the other way. It classifies the task against each skill's trigger conditions, selects the matches, and runs them in the order the collection is built to run in — understand, decide, position, plan, say — because the later skills consume the earlier skills' outputs. Then it merges everything into one deliverable and closes with the playbook line: which skills ran, and what each one changed.
+Without a router, a collection decays into favorites: the two skills everyone remembers get run on everything, the rest gather dust, and tasks that arrive without names get no method at all. This skill works the other way. It classifies the task against each skill's trigger conditions, selects the matches, and runs them in the order in the [canonical roster](references/roster.md) because the later skills consume the earlier skills' outputs. Then it merges everything into one deliverable and closes with the playbook line: which skills ran, and what each one changed.
 
 Three things make this version different from a prompt that says "use your judgment":
 
@@ -84,4 +84,4 @@ MIT — see [`SKILL.md`](./SKILL.md) front matter. Third-party sources remain un
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-Current skill version: **0.1.4** — see `version` in [`SKILL.md`](./SKILL.md) front matter. History: [`CHANGELOG.md`](./CHANGELOG.md).
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).

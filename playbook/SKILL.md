@@ -1,7 +1,7 @@
 ---
 name: playbook
-description: "Use when a substantive task should be worked through the whole Made Man Playbook collection without the owner naming skills one by one — on the trigger phrase 'run the playbook,' or on any task handed over with no skills named: classify the task, select the skills whose triggers it matches, run each selected skill's procedure for real and in order (understand, decide, position, plan, say), and merge the results into one deliverable that closes by naming which skills ran and what each one changed."
-version: 0.1.6
+description: "Use when a substantive task should be worked through the whole Made Man Playbook collection without the owner naming skills one by one — on the trigger phrase 'run the playbook,' or on any task handed over with no skills named: classify the task, select the skills whose triggers it matches, run each selected skill's procedure for real and in order (using the canonical roster), and merge the results into one deliverable that closes by naming which skills ran and what each one changed."
+version: 0.2.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -35,7 +35,7 @@ A playbook collection only pays when its skills get used. Left to memory, they d
 
 This skill is the router that removes the naming step. Given a task, it classifies what kind of task it is, selects the skills whose trigger conditions the task matches, runs those skills in the order the collection is built to run in, and merges their outputs into one deliverable. The owner stops being the index. The task itself pulls the skills it needs.
 
-Three habits do the work. Selection is written down — which skills matched, which were considered and skipped, and why — so a wrong selection can be argued with, not just felt. The order is fixed — understand before decide, decide before position, position before plan, plan before say — because later skills in this collection consume earlier skills' outputs, and running them out of order produces work that has to be redone. And every run closes with the playbook line: the skills that ran, in order, and what each one changed in the output. A run that cannot write that line did not run the playbook. It mentioned it.
+Three habits do the work. Selection is written down — which skills matched, which were considered and skipped, and why — so a wrong selection can be argued with, not just felt. The order is defined in the canonical roster — because later skills in this collection consume earlier skills' outputs, and running them out of order produces work that has to be redone. And every run closes with the playbook line: the skills that ran, in order, and what each one changed in the output. A run that cannot write that line did not run the playbook. It mentioned it.
 
 ## When to use
 
@@ -73,7 +73,7 @@ Use this skill when:
 
 6. **Never invent a skill.** The router selects only from the roster in `references/roster.md`. A task shape no roster skill covers is named as a gap in the closing notes — it is not filled by an improvised procedure wearing a skill's name.
 
-7. **Selection is auditable.** The working notes record every skill considered, the verdict (ran / skipped), and the reason in one line each. The notes are part of the run's record, available whenever the owner asks why the output looks the way it does.
+7. **Selection is auditable.** The working notes record every skill considered, the status (completed / skipped / blocked / pending), and the reason in one line each. The notes are part of the run's record, available whenever the owner asks why the output looks the way it does.
 
 8. **The writing pass is a step, not a style.** The merged deliverable goes through the writing pass the selected skills require — the work-humanizer skill in rewrite mode, then the writing-styles plain rules — on the exact text being delivered. Facts, figures, quotes, and verdicts never change in the pass. The register does.
 
@@ -85,38 +85,7 @@ Everything else in this file is that sentence made operational: the roster, the 
 
 ## The roster
 
-The router selects from the Made Man Playbook. The summary below is the selection surface; the full roster — what each skill owns, its trigger conditions, what it consumes, what it hands off — lives in [`references/roster.md`](references/roster.md). The roster is a living list: a newly published skill is added to it in the same pass that installs the skill.
-
-| # | Skill | Owns, in one line | Runs at |
-| --- | --- | --- | --- |
-| 0 | check-your-premises | The premises every claim in the run rests on — verified at their sources before anything is built on them | Gate (before Understand) |
-| 1 | first-principles-thinking | Stripping a decision, design, or cost to truths that carry evidence, and rebuilding from the floor | Understand |
-| 2 | the-80-20-principle | Where a result concentrates: the vital few drivers, recursed to the item actable this week, and the cut list that frees its resource | Understand |
-| 3 | fix-the-bottleneck | A running system's one constraint, and the order to relieve it in | Understand |
-| 4 | psychological-profiling | An evidence-graded profile of a person, from their own public words and record | Understand |
-| 5 | game-theory-for-decisions | Outcomes that depend on other actors' choices | Decide |
-| 6 | fundraising | Raising capital, or selling a business, as a competitive process | Decide |
-| 7 | due-diligence | What is verifiably true about a person or company, checked against the public record | Decide |
-| 8 | critical-agents | The few roles that carry an agent-run operation, what runs in them, and whether they are resourced at the level they multiply at | Decide |
-| 9 | positioning | What a company or product will be thought of as | Position |
-| 10 | zero-to-one | Whether a venture is a creation or a copy: its secret, its definite plan, and whether it ends in a monopoly | Position |
-| 11 | business-model-canvas | How a business makes money, stated and tested on one sheet | Position |
-| 12 | vision-and-manifesto | A vision, mission, or manifesto that changes real decisions | Position |
-| 13 | the-10x-rule | The growth target: set at the size the current model cannot reach, decomposed into drivers, with the action behind it audited | Plan |
-| 14 | one-page-marketing-plan | The whole marketing system on one page | Plan |
-| 15 | cold-outreach | First messages to people with no prior relationship | Plan |
-| 16 | funnel-operator | A video channel run as a system, episode after episode | Plan |
-| 17 | say-it-yourself | Public moments, and how a thing is said | Write |
-| 18 | write-in-your-voice | Drafting in a named person's real voice, built from their speech | Write |
-| 19 | stop-the-scroll | Whether content earns attention: the hook and the call to action | Write |
-| 20 | storytelling | Narrative structure, the hook, and what every scene is for | Write |
-| 21 | mascot-system | Recurring-character illustration: character bibles, panel grammar, drift checks | Position |
-| 22 | interview-yourself | Content drawn from a person's own lived experience, by interview | Write |
-| 23 | podcast-yourself | A talking-head video prepped from counted results and documented receipts: the riff sheet and the edit brief | Video |
-| 24 | playbook | This router: selection, order, merge, and the closing line | — |
-| 25 | perception-is-reality | How a person, company, or idea is perceived in the encounters that decide its outcomes: the record, the picture, the frame, and the signal stack | Position |
-
-Two standing support skills sit outside the routed roster and are called by the writing pass in step 7 of every run: **work-humanizer** (rewrite mode) and **writing-styles** (the plain rules). They are not selected per task. They are how every merged deliverable gets finished.
+Read the [canonical roster and execution order](references/roster.md). Use its trigger and handoff notes, not a second hard-coded list. Support entries are not selected as workload stages; Entry is never selected as a child.
 
 ## Core procedure
 
@@ -132,31 +101,15 @@ Read the task against the roster's trigger conditions in `references/roster.md`.
 
 ### 3 — Select, and write the selection down
 
-Select every skill whose triggers the task matches. Then record, in the working notes, the full consideration list: each roster skill, ran or skipped, with a one-line reason. Skips need reasons as much as runs do — "fundraising: skipped, no raise or sale in this task" is a selection doing its job. Two failure shapes live at this step: selecting a favorite that does not match (decoration, guardrail 3) and missing a match because the task's wording hid its shape (a "quick announcement" that is actually a repositioning — positioning was the match, and say-it-yourself alone would have written words for a position nobody had set).
+Select the skills whose outputs are needed for the requested deliverable; a keyword match alone is not enough. Record nonselected matches and why. Do not expand a draft into sending, a filming plan into editing before footage exists, or packaging into uploading. Then record, in the working notes, the full consideration list: each roster skill, ran or skipped, with a one-line reason. Skips need reasons as much as runs do — "fundraising: skipped, no raise or sale in this task" is a selection doing its job. Two failure shapes live at this step: selecting a favorite that does not match (decoration, guardrail 3) and missing a match because the task's wording hid its shape (a "quick announcement" that is actually a repositioning — positioning was the match, and say-it-yourself alone would have written words for a position nobody had set).
 
 ### 4 — Order the selected skills
 
-Run the selected skills in the collection's fixed order:
-
-0. **Gate** — check-your-premises. Before anything is understood, decided, or said: the premises the task's claims rest on — including the frame premises in its data, labels, and sources — are listed and the load-bearing ones verified at their sources. A run that will state a cause or call a fix done carries this gate inside the owning skill's own steps as well; the router runs it first so the frame is checked before the analysis builds on it.
-
-1. **Understand** — first-principles-thinking, the-80-20-principle, fix-the-bottleneck, psychological-profiling. What is true, what it costs at the floor, where the result concentrates and what stops feeding it, where the running system actually loses its output, and who the person across the table is, from their own record.
-
-2. **Decide** — game-theory-for-decisions, fundraising, due-diligence, critical-agents. What to do, given that other actors move too, given the money process where money is being raised or a business sold, given what the public record verifies about the parties, and given whether the few roles the operation's value rides on are run — and resourced — at the level they multiply at.
-
-3. **Position** — positioning, zero-to-one, business-model-canvas, vision-and-manifesto, mascot-system, perception-is-reality. What the thing will be thought of as, whether it is a creation worth a monopoly, how it makes money, what it stands for, and the recurring character it is recognised by — in that order inside the phase, because the creation verdict precedes the model record, and the canvas and the vision both lean on the position.
-
-4. **Plan** — the-10x-rule, one-page-marketing-plan, cold-outreach, funnel-operator. The target first — set at the size the current model cannot reach, with its driver math — then the system that carries the position to market: the plan, the first messages, the channel. The target runs first inside the phase because the plan is built to carry the target's numbers, not the other way round.
-
-5. **Write** — say-it-yourself, write-in-your-voice, stop-the-scroll, storytelling, interview-yourself. The words: the moment named and said plainly, in the owner’s voice where the voice is the owner’s, with a hook that earns the attention, a story shape that holds it, and — for launches — the owner’s own answers as the only source.
-
-6. **Video** — podcast-yourself. The talking-head video: its riff sheet is built here — the counted shapes and the sorted claims, built into beats the performer can riff from and the edit can weave.
-
-The order is load-bearing because the collection is built as a chain of consumption: the marketing plan consumes the positioning record, the channel config consumes the position, say-it-yourself says a position it does not set. A skill later in the order that finds its input missing does not improvise it — it sends the run back to the earlier skill that owns it.
+Use the roster's stage and row order for the selected skills. On a substantive routed run, verify load-bearing premises before relying on them. A direct, single-skill request uses that skill's own gates. A missing input is not permission to invent it: reuse a verified upstream output, run the required sibling if its inputs are ready, or mark the dependent step blocked.
 
 ### 5 — Run each selected skill for real
 
-Execute each selected skill's own core procedure, in order, on the task. Each run produces that skill's own output contract: the decomposition with its floor math, the constraint verdict, the game map, the positioning record, the nine squares, the episode package, the statement. The selected skill's guardrails and verification checklist apply inside its run. Where a skill's procedure calls a sibling — positioning calling say-it-yourself at the statement step, the plan calling business-model-canvas at its economics — the call is honored as part of that skill's run, and noted in the working notes.
+Execute each selected skill's own core procedure, in order, on the task. Each run produces that skill's own output contract: the decomposition with its floor math, the constraint verdict, the game map, the positioning record, the nine squares, the episode package, the statement. The selected skill's guardrails and verification checklist apply inside its run. Where a skill's procedure calls a sibling — positioning calling say-it-yourself at the statement step, the plan calling business-model-canvas at its economics — the call is honored as part of that skill's run, and noted in the working notes. Keep a call stack and a run ledger: when a sibling is already active, stop that call and record the dependency; when it already returned the same output for the same inputs, reuse it. Rerun only when an input or required output changed. Record completed, skipped, blocked, and pending separately; only completed steps qualify as executed.
 
 ### 6 — Merge into one deliverable
 
@@ -198,7 +151,7 @@ Every run returns:
 
 2. **The playbook line** — closing the deliverable, in the step 8 shape: skills that ran, in order, one clause each on what they changed, plus the skips that matter.
 
-3. **The working notes** — held with the run's record, produced on request: the task sentence, the full consideration list with ran/skipped verdicts and reasons, each selected skill's raw output before the merge, any conflicts and how they resolved, and any roster gaps the task exposed.
+3. **The working notes** — held with the run's record, produced on request: the task sentence, the full consideration list with completion, skip, blocker, or pending status and reasons, each selected skill's raw output before the merge, any conflicts and how they resolved, and any roster gaps the task exposed.
 
 A run that stands down under guardrail 1 returns the task's answer directly, with one line saying the router stood down and why. That line is not a playbook line and does not pretend to be one.
 

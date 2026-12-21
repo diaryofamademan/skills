@@ -6,7 +6,7 @@ Use these SVGs via relative `<img src="…" width="20" height="20" alt="">` in s
 
 | File | Use for |
 | --- | --- |
-| `book-open-01.svg` | | Any stage — what good looks like, end to end |  [`references/worked-example.md`](./references/worked-example.md) | |
+| `book-open-01.svg` | | Any stage — what good looks like, end to end |  [`references/worked-example.md`](../../references/worked-example.md) | |
 | `calendar-03.svg` | Version |
 | `check-list.svg` | How to use with an agent |
 | `legal-01.svg` | License |

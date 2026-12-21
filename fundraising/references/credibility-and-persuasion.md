@@ -52,4 +52,4 @@ When the **first** term sheet, LOI, or soft anchor arrives:
 
 > Hey \[Name\] — checking in on \[Entity\]. Things are heating up with a couple of other parties and we could move quickly from here. Wanted to see where your head is at. Call me back when you can.
 
-Negotiation notes — anchoring, precise figures, loss aversion; do not split the difference by default (Voss; Kalanick): [`references/credibility-and-persuasion.md`](references/credibility-and-persuasion.md).
+Negotiation notes — anchoring, precise figures, loss aversion; do not split the difference by default (Voss; Kalanick): [`references/credibility-and-persuasion.md`](credibility-and-persuasion.md).

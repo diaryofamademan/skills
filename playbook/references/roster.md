@@ -1,10 +1,53 @@
 # The roster
 
-Every Made Man Playbook skill the router can select, in the order the router runs them. For each skill: what it **owns**, its **triggers** (the task shapes that should select it), what it **consumes**, and what it **hands off**.
+The complete Made Man Playbook inventory, including writing support and the router itself. For each skill: what it **owns**, its **triggers** (the task shapes that should select it), what it **consumes**, and what it **hands off**.
 
 The roster is a living list. A newly published playbook skill is added to this roster in the same pass that installs it, and an entry is re-read against its skill's frontmatter whenever that skill's version changes. An entry that no longer matches the skill it describes is a defect, not a summary.
 
 Two standing support skills sit outside this roster and are never selected per task: **work-humanizer** and **writing-styles**. The writing pass in step 7 of the router's procedure calls them on every merged deliverable.
+
+## Execution order
+
+The table is the canonical routing inventory, in execution order. A direct request for one skill runs that skill, not the whole table. Support entries run only at the writing pass (or when directly named). Entry is the router itself and never selects itself. The phase order is a default; a caller may run a needed sibling first only when it has the required inputs, otherwise record the dependency as pending.
+
+| Stage | Skill |
+| --- | --- |
+| Gate | `check-your-premises` |
+| Understand | `first-principles-thinking` |
+| Understand | `the-80-20-principle` |
+| Understand | `fix-the-bottleneck` |
+| Understand | `psychological-profiling` |
+| Decide | `game-theory-for-decisions` |
+| Decide | `fundraising` |
+| Decide | `due-diligence` |
+| Decide | `critical-agents` |
+| Position | `positioning` |
+| Position | `zero-to-one` |
+| Position | `business-model-canvas` |
+| Position | `vision-and-manifesto` |
+| Position | `mascot-system` |
+| Position | `perception-is-reality` |
+| Plan | `the-10x-rule` |
+| Plan | `one-page-marketing-plan` |
+| Plan | `cold-outreach` |
+| Plan | `inbound-sponsorship` |
+| Plan | `funnel-operator` |
+| Write | `say-it-yourself` |
+| Write | `write-in-your-voice` |
+| Write | `stop-the-scroll` |
+| Write | `storytelling` |
+| Write | `interview-yourself` |
+| Video | `podcast-yourself` |
+| Video | `video-editing-system` |
+| Video | `youtube-thumbnail-system` |
+| Support | `work-humanizer` |
+| Support | `writing-styles` |
+| Entry | `playbook` |
+
+```mermaid
+flowchart LR
+  G[Gate] --> U[Understand] --> D[Decide] --> P[Position] --> L[Plan] --> W[Write] --> V[Video] --> S[Support]
+```
 
 ## Gate
 
@@ -196,6 +239,13 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Hands off:** the sequence, written to send, with every rule it followed labeled by the evidence behind it. What it hands off is a draft for approval — sending follows the owner's standing rules, never the router's momentum.
 
+### inbound-sponsorship
+
+- **Owns:** qualifying and pricing an inbound sponsorship inquiry, protecting the audience, and managing approved placements. Not fundraising or cold prospecting.
+- **Triggers:** an inbound sponsor requests inventory, rates, custom terms, or a renewal.
+- **Consumes:** inventory, current approved rates, brand rules, and named approval authority.
+- **Hands off:** lane, evidence, recommendation and draft response; no external commitment from routing alone.
+
 ### funnel-operator
 
 - **Owns:** a video channel run as a system rather than as one-off uploads: the channel set up once as a single config file, then every episode produced through the same nine stages — topic engine, script, storyboard, assets, voice and music, assembly, packaging, publish gate, numbers read — so a second channel costs a new config, not a new method.
@@ -204,7 +254,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Consumes:** a positioning record, consumed whole into the channel config; the marketing plan's media and capture squares, which the config's funnel endpoint must match; the channel folder's backlog, style bible, and ledgers.
 
-- **Hands off:** an episode package — script with sources, storyboard, final cut uploaded unlisted, three title options, thumbnail, description — plus the channel state updates. Its publish gate binds every run it joins: nothing publishes without the channel owner's approval of the exact final video, title, and thumbnail. Calls storytelling at the script and storyboard stages, say-it-yourself at script and packaging, first-principles-thinking and game-theory-for-decisions at setup.
+- **Hands off:** an episode package — script with sources, storyboard, final cut and authorized review link or local review file, three title options, thumbnail, description — plus the channel state updates. Its publish gate binds every run it joins: nothing publishes without the channel owner's approval of the exact final video, title, and thumbnail. Calls storytelling at the script and storyboard stages, say-it-yourself at script and packaging, first-principles-thinking and game-theory-for-decisions at setup.
 
 ## Write
 
@@ -289,6 +339,16 @@ Two standing support skills sit outside this roster and are never selected per t
 - **Consumes:** the video, or its title and topic; the stills or footage a face can be cut from; and the human's pick from the ranked set.
 
 - **Hands off:** the ranked set of finished designs with their scores, the feed-size proof of the winner, and the note of which face and object each variation used. Boundary: stop-the-scroll hardens a piece's hook and call to action in copy; this skill owns the thumbnail image itself, and takes the title as an input it must not repeat.
+
+## Writing support
+
+### work-humanizer
+
+Rewrite mode preserves facts, commitments, and evidence labels. Direct requests may use either mode; the router never starts the interview mode on its own.
+
+### writing-styles
+
+Applies the right register for the surface without changing meaning or overriding an approved voice.
 
 ## The router itself
 

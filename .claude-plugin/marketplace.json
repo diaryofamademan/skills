@@ -17,7 +17,7 @@
    "skills": [
     "./fundraising"
    ],
-   "version": "3.3.6",
+   "version": "3.3.8",
    "license": "MIT",
    "keywords": [
     "fundraising",
@@ -36,7 +36,7 @@
    "skills": [
     "./first-principles-thinking"
    ],
-   "version": "1.5.5",
+   "version": "1.5.6",
    "license": "MIT",
    "keywords": [
     "first-principles",
@@ -53,7 +53,7 @@
    "skills": [
     "./game-theory-for-decisions"
    ],
-   "version": "1.0.4",
+   "version": "1.0.5",
    "license": "MIT",
    "keywords": [
     "game-theory",
@@ -71,7 +71,7 @@
    "skills": [
     "./say-it-yourself"
    ],
-   "version": "1.1.5",
+   "version": "1.2.1",
    "license": "MIT",
    "keywords": [
     "communications",
@@ -83,9 +83,9 @@
   },
   {
    "name": "write-in-your-voice",
-   "source": "./write-in-your-voice",
+   "source": "./",
    "description": "Build a working voice for a person from how they actually speak, then draft in it. Build a bank of their own words from their speech, kept in a fixed order, most trusted first. Draft from their own sentences. Check the words, and check the shape of the draft too. And keep a record of which drafts the person kills.",
-   "version": "1.2.6",
+   "version": "1.2.7",
    "author": {
     "name": "Ian Balina"
    },
@@ -100,13 +100,17 @@
     "speech",
     "style",
     "drafting"
+   ],
+   "strict": false,
+   "skills": [
+    "./write-in-your-voice"
    ]
   },
   {
    "name": "fix-the-bottleneck",
-   "source": "./fix-the-bottleneck",
+   "source": "./",
    "description": "A Theory of Constraints procedure for running systems. State the goal as throughput. Measure every stage. Find the one constraint. Get more from it, and set everything else to its pace, before you spend to lift it. Then measure again, and keep going until the output moves.",
-   "version": "0.1.4",
+   "version": "0.1.5",
    "author": {
     "name": "Ian Balina"
    },
@@ -121,13 +125,17 @@
     "operations",
     "ci-cd",
     "goldratt"
+   ],
+   "strict": false,
+   "skills": [
+    "./fix-the-bottleneck"
    ]
   },
   {
    "name": "stop-the-scroll",
-   "source": "./stop-the-scroll",
+   "source": "./",
    "description": "A procedure for building content: AIDA, with the ends hardened. The hook and the call to action are each built to stand out among a hundred pieces, and to stand alone with nothing around them, over a middle anyone can follow, about impact.",
-   "version": "0.4.1",
+   "version": "0.4.2",
    "author": {
     "name": "Ian Balina"
    },
@@ -142,13 +150,17 @@
     "copywriting",
     "launches",
     "social-media"
+   ],
+   "strict": false,
+   "skills": [
+    "./stop-the-scroll"
    ]
   },
   {
    "name": "cold-outreach",
-   "source": "./cold-outreach",
+   "source": "./",
    "description": "How to write cold email and cold DMs that earn replies, built from evidence that was checked, not advice nobody ever tested. Test the offer. Build the batch from a trigger. Check the warm path and the history. Research one true observation. Ask one question about interest.",
-   "version": "0.1.5",
+   "version": "0.1.7",
    "author": {
     "name": "Ian Balina"
    },
@@ -162,13 +174,17 @@
     "sales",
     "copywriting",
     "evidence"
+   ],
+   "strict": false,
+   "skills": [
+    "./cold-outreach"
    ]
   },
   {
    "name": "positioning",
-   "source": "./positioning",
+   "source": "./",
    "description": "Decide what a product will be thought of as, on buyer evidence, in a fixed order: what buyers would do instead, what the product uniquely has, what that is worth with proof, who cares most, and the category last. No position ships without named trade-offs. Returns a positioning record a marketing plan can consume directly.",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "author": {
     "name": "Ian Balina"
    },
@@ -181,13 +197,17 @@
     "brand",
     "go-to-market",
     "category"
+   ],
+   "strict": false,
+   "skills": [
+    "./positioning"
    ]
   },
   {
    "name": "one-page-marketing-plan",
-   "source": "./one-page-marketing-plan",
+   "source": "./",
    "description": "Build the whole marketing system on one page: diagnosis first, then nine squares - target, message, media, capture, nurture, convert, experience, lifetime value, referrals - each standing on measured evidence about how buyers behave, with the brand-versus-activation split stated as a hypothesis with a review date.",
-   "version": "0.3.3",
+   "version": "0.3.4",
    "author": {
     "name": "Ian Balina"
    },
@@ -200,13 +220,17 @@
     "brand",
     "direct-response",
     "evidence-based-marketing"
+   ],
+   "strict": false,
+   "skills": [
+    "./one-page-marketing-plan"
    ]
   },
   {
    "name": "interview-yourself",
    "description": "An AI interviewer that asks questions a stranger already cares about, with the receipt from your own week and the numbers attached, so your answers out loud become posts.",
-   "source": "./interview-yourself",
-   "version": "0.1.4",
+   "source": "./",
+   "version": "0.1.5",
    "author": {
     "name": "Ian Balina"
    },
@@ -219,6 +243,10 @@
     "voice-notes",
     "questions",
     "personal-brand"
+   ],
+   "strict": false,
+   "skills": [
+    "./interview-yourself"
    ]
   },
   {
@@ -229,7 +257,7 @@
    "skills": [
     "./business-model-canvas"
    ],
-   "version": "0.1.3",
+   "version": "0.1.4",
    "license": "MIT",
    "keywords": [
     "business-model",
@@ -248,7 +276,7 @@
    "skills": [
     "./vision-and-manifesto"
    ],
-   "version": "0.1.3",
+   "version": "0.1.4",
    "license": "MIT",
    "keywords": [
     "vision",
@@ -267,7 +295,7 @@
    "skills": [
     "./inbound-sponsorship"
    ],
-   "version": "0.1.3",
+   "version": "0.1.4",
    "license": "MIT",
    "keywords": [
     "sponsorship",
@@ -280,13 +308,13 @@
   },
   {
    "name": "podcast-yourself",
-   "description": "Prep a talking-head video before the camera rolls. Mine the performer's own posts for the shapes that already worked, sort every claim by who can say it, and build a riff sheet \u2014 one question per beat, the receipt to hit, the line to land \u2014 plus the edit brief the footage is cut under.",
+   "description": "Prep a talking-head video before the camera rolls. Mine the performer's own posts for the shapes that already worked, sort every claim by who can say it, and build a riff sheet — one question per beat, the receipt to hit, the line to land — plus the edit brief the footage is cut under.",
    "source": "./",
    "strict": false,
    "skills": [
     "./podcast-yourself"
    ],
-   "version": "0.2.0",
+   "version": "0.2.1",
    "license": "MIT",
    "keywords": [
     "video",
@@ -299,7 +327,7 @@
   },
   {
    "name": "storytelling",
-   "description": "Design a story that holds to the end: the arc, the structure, the hook, the scenes, the ending. Every lesson carries its evidence label \u2014 measured, practitioner, framing, platform-declared, or observed \u2014 and the skill hands off scene cards a producer can build from.",
+   "description": "Design a story that holds to the end: the arc, the structure, the hook, the scenes, the ending. Every lesson carries its evidence label — measured, practitioner, framing, platform-declared, or observed — and the skill hands off scene cards a producer can build from.",
    "source": "./",
    "strict": false,
    "skills": [
@@ -319,12 +347,12 @@
   {
    "name": "mascot-system",
    "description": "Keep a recurring character recognisably the same across every image. A character bible holds the cast, each image is generated against the approved images before it, and a drift check fails anything that wanders before it ships. Images only; text layers are optional and off by default.",
-   "source": "./mascot-system",
+   "source": "./",
    "strict": false,
    "skills": [
-    "./cartoon-system"
+    "./mascot-system"
    ],
-   "version": "0.2.0",
+   "version": "0.3.2",
    "license": "MIT",
    "keywords": [
     "cartoons",
@@ -343,7 +371,7 @@
    "skills": [
     "./funnel-operator"
    ],
-   "version": "0.6.0",
+   "version": "0.8.0",
    "license": "MIT",
    "keywords": [
     "video",
@@ -355,13 +383,13 @@
   },
   {
    "name": "playbook",
-   "description": "The router for the Made Man Playbooks. Hand it a task with no skills named: it classifies the task, selects the skills whose triggers match, runs each for real and in order \u2014 understand, decide, position, plan, say \u2014 and merges the results into one deliverable.",
+   "description": "The router for the Made Man Playbooks. Hand it a task with no skills named: it classifies the task, selects the skills whose triggers match, runs each for real and in order — understand, decide, position, plan, say — and merges the results into one deliverable.",
    "source": "./",
    "strict": false,
    "skills": [
     "./playbook"
    ],
-   "version": "0.1.3",
+   "version": "0.2.0",
    "license": "MIT",
    "keywords": [
     "router",
@@ -374,12 +402,12 @@
   {
    "name": "psychological-profiling",
    "description": "Evidence-graded profiles of people from their own public words and record.",
-   "source": "./psychological-profiling",
+   "source": "./",
    "strict": false,
    "skills": [
-    "./fundraising"
+    "./psychological-profiling"
    ],
-   "version": "0.3.15",
+   "version": "0.6.4",
    "license": "MIT",
    "keywords": [
     "fundraising",
@@ -393,12 +421,12 @@
   {
    "name": "due-diligence",
    "description": "Verify what is true about a person or company from public records before committing.",
-   "source": "./due-diligence",
+   "source": "./",
    "strict": false,
    "skills": [
-    "./fundraising"
+    "./due-diligence"
    ],
-   "version": "0.2.10",
+   "version": "0.2.11",
    "license": "MIT",
    "keywords": [
     "fundraising",
@@ -417,7 +445,7 @@
    "skills": [
     "./check-your-premises"
    ],
-   "version": "0.2.0",
+   "version": "0.3.1",
    "license": "MIT",
    "keywords": [
     "verification",
@@ -431,12 +459,12 @@
   {
    "name": "the-80-20-principle",
    "description": "Find where a result actually comes from: rank its drivers from data, recurse into the top slice until the surviving item is specific enough to act on this week, then write the cut list and reallocate what it frees.",
-   "source": "./the-80-20-principle",
+   "source": "./",
    "strict": false,
    "skills": [
-    "./eighty-twenty"
+    "./the-80-20-principle"
    ],
-   "version": "0.1.0",
+   "version": "0.2.1",
    "license": "MIT",
    "keywords": [
     "the-80-20-principle",
@@ -455,7 +483,7 @@
    "skills": [
     "./the-10x-rule"
    ],
-   "version": "0.1.0",
+   "version": "0.1.1",
    "license": "MIT",
    "keywords": [
     "10x",
@@ -474,7 +502,7 @@
    "skills": [
     "./critical-agents"
    ],
-   "version": "0.1.0",
+   "version": "0.2.1",
    "license": "MIT",
    "keywords": [
     "critical-agents",

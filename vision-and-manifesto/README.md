@@ -75,4 +75,4 @@ MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.1.3 — sibling skills are now called by name at the steps that need them (see `CHANGELOG.md`). First build (0.1.0): one core at three lengths, the scene-first procedure, the decision gate, the gated manifesto module, and the vision record as the output contract. See `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).

@@ -1,7 +1,7 @@
 ---
 name: funnel-operator
 description: "Use when a content funnel needs to run as a system rather than as one-off posts: set the channel up once as a single config file, then run the whole funnel — research feeding the topic engine, every episode produced through the same nine stages (topic engine, script, storyboard, assets, voice and music, assembly, packaging, publish gate, numbers read), distribution carrying each episode to the channel's other platforms, and a scoreboard reading the funnel end to end — so a second channel costs a new config, not a new method. Returns an episode package ready for the channel owner's approval, plus the channel state updates that let any session run the funnel cold."
-version: 0.7.1
+version: 0.8.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -69,7 +69,7 @@ Use this skill when:
 
 ## Agent guardrails
 
-1. **The publish gate is hard.** Nothing publishes without the channel owner's approval of the exact final video, the exact title, and the exact thumbnail. Uploads go up unlisted first. Approval of a script, a storyboard, or an earlier cut is not approval of the final video. If the final cut changes after approval in any way, it goes back through the gate.
+1. **The publish gate is hard.** Nothing publishes without the channel owner's approval of the exact final video, the exact title, and the exact thumbnail. Use a local or already-authorized review surface first. An unlisted upload is an external transfer and needs explicit authorization for the exact file, account, and visibility; it is not public-release approval. Approval of a script, a storyboard, or an earlier cut is not approval of the final video. If the final cut changes after approval in any way, it goes back through the gate.
 
 2. **Every number traces, or it is cut.** Every figure in a script, a card, a title, or a description must trace to a source named in the channel folder — a source file, a published record, a measured log. No traced source, no number. Story-internal details that make no factual claim about the real world (a character's coffee, a character's rent) are colour, and the production notes mark them as colour so nobody later mistakes them for claims.
 
@@ -176,7 +176,7 @@ A channel starts with four pieces of work, in this order:
 
 Dressing is part of setup. It is done once, and it is revisited only when the config or the style bible changes. Every word on a public surface follows the plain-writing guardrail (guardrail 10) and the channel's own guardrails, the same as any script or description. Record the dressing in the config's channel dressing block.
 
-**Confirm the funnel endpoint is live before the pilot starts.** The pilot does not start until the channel's funnel endpoint is confirmed live on the channel's site: the screen itself, its lead capture, and the owner's notification, proven by a real test submission that arrived where leads go. The site is built by the channel-site-builder skill or by hand — the gate is the live endpoint, not the tool that built it. A channel whose config records it as audience-building only, with no endpoint and no conversion expected, is exempt, and the config says so in those words; every other channel carries the confirmation and its date in its Site block before episode one is produced.
+**Confirm the funnel endpoint is live before the pilot starts.** The pilot does not start until the channel's funnel endpoint is confirmed live on the channel's site: the screen itself, its lead capture, and the owner's notification, proven by a real test submission that arrived where leads go. The site is built with an available, authorized site-building tool or by hand — the gate is the live endpoint, not the tool that built it. A channel whose config records it as audience-building only, with no endpoint and no conversion expected, is exempt, and the config says so in those words; every other channel carries the confirmation and its date in its Site block before episode one is produced.
 
 Then run a three-episode pilot — one episode per lead format where the menu has more than one — measure the real cost and time per episode, and only then set the standing cadence the config promises.
 
@@ -230,6 +230,8 @@ Stitch scenes, voice, and music programmatically. **Captions are never burned in
 
 ### Stage 7 — Packaging
 
+Use this stage for the channel’s first pass. If the creator also requests the standalone YouTube Thumbnail System, pass the ranked words, finished-cut promise, and style constraints to it instead of generating the same round again. Agree on a cap for the deeper bake-off first. Carry one selected title and image forward, with the human’s exact approval still required.
+
 **Call stop-the-scroll at this stage, alongside say-it-yourself.** The title, the subtitle, and the thumbnail words are the episode's ends, and ends are built the way stop-the-scroll builds them: a variation round, judged by its two tests. Generate ten candidate titles from the format's title formulas. Score every candidate against the stop-the-scroll criteria — the sea-of-100 test (would this line stop a scroll among a hundred competing pieces?) and the stand-alone test (does the line, seen alone, carry the full context a stranger needs?). Pick the best. Guardrail 2 runs before scoring: a candidate whose number does not trace to a named source is cut before it is scored, however strong it tests. Run the same round for the subtitle — the description's opening hook line, the line that sits under the title in search and suggested surfaces — and again for the thumbnail words. Record one line on why each winner won; where counted results from earlier episodes exist, they outrank taste, and a winner picked against the counts carries its recorded reason (stop-the-scroll's testing backbone). Build the thumbnail candidates from the style bible, under the thumbnail standard below. Write the description: the winning subtitle as its opening line, then the summary in plain words, the chapter list with timestamps, the call to action with its link, and the sources the script used. Packaging is a public moment: the say-it-yourself rules apply, and the words are written the way the channel's audience talks.
 
 **The thumbnail is designed and judged at feed size, never at full size.** Build at least four candidates for the winning words: one built on a still from the episode itself, one on a single object at large scale, one words-only, and one contrast treatment — the brightest or darkest field the style bible allows. A still from the video is a legitimate candidate base, not a shortcut: in the field test that set this standard (changelog 0.4.3), the platform's auto-picked frame was a stronger starting point than the designed composition it replaced, so every round includes at least one still-based candidate. Render every candidate at feed size — about 360 pixels wide — on a feed-like background among other thumbnails, and judge them there. No candidate is approved from a full-size view alone: a composition that reads clearly on a monitor can collapse in the feed, and the gate package presents the candidates at feed size so the owner judges what a viewer actually sees.
@@ -242,7 +244,7 @@ Stitch scenes, voice, and music programmatically. **Captions are never burned in
 
 ### Stage 8 — The publish gate
 
-Upload the final cut unlisted, with the AI-content disclosure set. Send the channel owner one package: the unlisted link, the winning title with its top runners-up and one line on why the winner won, the thumbnail candidates shown at feed size with the stage's named pick, its reason, and its winning wording, the description text, and — when the channel runs the Shorts stage — the episode's named Shorts cuts, built in the same production pass and held with the package. The owner approves the exact video, the title, and the thumbnail — or sends it back with notes. Only then does the episode go public, on the channel's schedule. An approval is never carried over to a re-cut, a retitled version, or the next episode.
+Prepare the exact final cut and disclosure for review. Only if the owner authorizes upload of that file to the named channel as unlisted, upload it and verify visibility. Otherwise keep it local or use an already-authorized review surface. Give the channel owner one package: the review file or verified unlisted link, the winning title with its top runners-up and one line on why the winner won, the thumbnail candidates shown at feed size with the stage's named pick, its reason, and its winning wording, the description text, and — when the channel runs the Shorts stage — the episode's named Shorts cuts, built in the same production pass and held with the package. The owner approves the exact video, the title, and the thumbnail — or sends it back with notes. Only then does the episode go public, on the channel's schedule. An approval is never carried over to a re-cut, a retitled version, or the next episode.
 
 Going public is not the end of the stage. Once the episode is public:
 
@@ -332,7 +334,7 @@ A production run returns an **episode package**:
 
 - The storyboard, with every scene's prompt and card text.
 
-- The assembled final cut, uploaded unlisted, with the AI-content disclosure set.
+- The assembled final cut, its disclosure, and the review file or authorized unlisted link. Mark upload pending when it has not been approved.
 
 - The winning title, its top runners-up, and one line on why the winner won; the thumbnail with its winning wording; and the description text, opened by the winning subtitle.
 

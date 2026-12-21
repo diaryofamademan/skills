@@ -51,12 +51,12 @@ Skills should read as **general playbooks** anyone can run with their own data.
 
 ### Diagrams and icons required
 
-Every skill, sub-skill, and reference doc must include:
+A skill's main entry point should explain its workflow visually. Reference docs need a diagram only where it clarifies a process. For diagrams and icons that you add or change:
 
 - At least one **GitHub-renderable `mermaid` diagram** near the top that explains that file’s content.
 - **Icons** only from the **Hugeicons FREE** set (MIT, Stroke Rounded — never Pro), committed as SVGs under the skill’s `assets/icons/`, with the Hugeicons license (`assets/icons/LICENSE.md`) and the skill’s icon mapping table (`assets/icons/README.md`).
 
-Add or update diagrams and icons in the **same PR** as any doc change. Before opening the PR, run the skill’s `scripts/verify-assets.sh` (or validate mermaid with `@mermaid-js/mermaid-cli`) so image paths resolve, icons match upstream Hugeicons, and mermaid blocks render. This rule applies to every contributor, human or agent.
+Keep diagrams and icons in sync in the same PR when the workflow they describe changes. Before opening the PR, run the skill’s `scripts/verify-assets.sh` (or validate mermaid with `@mermaid-js/mermaid-cli`) so image paths resolve, icons match upstream Hugeicons, and mermaid blocks render. This rule applies to every contributor, human or agent.
 
 ### Grep-clean hygiene
 
@@ -80,7 +80,7 @@ Skills that touch fundraising, contracts, or external communication must keep **
 
 When a change is published to this repo — a new skill, a version bump, or a rename — two follow-ups ride in the same pass, so the repo does not drift against itself:
 
-1. **Update the root README skills table.** Every row's version matches the `version` in that skill's `SKILL.md`, and a new or renamed skill gets its row under its current name.
+1. **Synchronize the roster and release metadata.** Give each skill a role and stage in `playbook/references/roster.md`. Match the root README and any existing marketplace entry to the skill frontmatter; adding a marketplace listing is a separate release decision. Run `python3 scripts/check-playbook.py` and `python3 -m unittest discover -s tests`. **Update the root README skills table.** Every row's version matches the `version` in that skill's `SKILL.md`, and a new or renamed skill gets its row under its current name.
 2. **Sweep for stale skill names.** Search the whole repo for the old names of renamed skills (for example `comms`, `80-20`, `10x-agents`) and for any skill name that does not exist in this repo. A skill's own history keeps the name it carried at the time — CHANGELOG entries are not rewritten. Live text uses current names only: procedures, rosters, references, and scripts.
 
 ## Questions

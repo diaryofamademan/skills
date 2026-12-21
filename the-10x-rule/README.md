@@ -76,4 +76,4 @@ MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.1.0 — first build: the concentration-first chain-in, the target set at the multiple the current model cannot reach, the four-part anatomy, the how-question, the model test with its handoffs, the driver decomposition with best-practice judgments, the four-degrees action audit, and the never-shrink close. See `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).

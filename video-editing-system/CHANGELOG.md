@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 — 2026-12-21
+
+- Preflight inputs, permitted review tools, and spend; preserve the blocked-listen hard stop.
+
 ## 0.5.2 — 2026-12-20
 
 A blocked listen is a hard stop, in the gate's verdict and not only in prose. The battery shipped with a contradiction: the new rule said no green light and no delivery while a listen was unrun, while the older scoring text still let a blocked file fall back to deterministic measurements and ship with a note — and the gate script itself printed ALL PASS and exited clean with the panel UNSUPPORTED. That fallback is the exact decision that cost a filmed hour: a test take whose listen was content-filter blocked was reported unverified and green-lit anyway, and the take was doubled. Now any FAIL or UNSUPPORTED check blocks the gate, a flag holds the file for a human listen, and only a clean run passes. Measurements never substitute for listening.

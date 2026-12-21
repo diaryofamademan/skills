@@ -1,7 +1,7 @@
 ---
 name: youtube-thumbnail-system
 description: "Design, build, and score YouTube thumbnails that earn the click: the one-person-one-object-one-text formula, cutout production, overlap and feed-size checks, and honest model scoring."
-version: 0.3.0
+version: 0.4.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -65,6 +65,10 @@ When the video discusses a recognizable person, this layout is the house style. 
 ## Verify at feed size
 
 A thumbnail is seen at roughly 200 to 320 px wide, next to a title, in a feed of competitors. Before presenting any design, shrink it to 320 px and confirm the words are legible and the three elements still read. A design that only works full-size does not work.
+
+## Pick the pass before generating
+
+Use **triage** to judge existing titles and images, or produce a small shortlist. Keep the relevance, legibility, and no-overlap checks; label missing visual evidence and do not claim a wall-test result. Use **full bake-off** when the creator asks for full packaging research and approves the expected effort, review tools, and paid-call cap. The numbers below apply to full mode. At the cap, stop and report what was tested; never downgrade a required full pass to a claimed success. Give the funnel operator the ranked options, source promise, and chosen package for review, not an upload instruction.
 
 ## Score, rank, then pick
 

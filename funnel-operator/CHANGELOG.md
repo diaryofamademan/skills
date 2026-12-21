@@ -1,5 +1,9 @@
 # <img src="assets/icons/link-01.svg" width="20" height="20" alt="" /> Changelog
 
+## 0.8.0 — 2026-12-21
+
+- Separate local review, authorized unlisted upload, and exact public release approval.
+
 ## 0.7.1 — 2026-12-07
 
 Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The icon set gains the Hugeicons license file and the icon mapping table the rule requires (assets/icons/LICENSE.md, assets/icons/README.md). No procedure content changed.

@@ -1,7 +1,7 @@
 ---
 name: cold-outreach
 description: "Use when writing a first message to someone with no prior relationship — a cold email or cold DM — or judging one: test the offer, build the batch from a trigger, check the warm path and the history first, research one true observation, and write a short sequence whose first ask is a question about interest, with every rule labeled by the evidence behind it."
-version: 0.1.6
+version: 0.1.7
 author: Open skills contributors
 license: MIT
 metadata:
@@ -53,6 +53,8 @@ Use this skill when a **founder**, **operator**, or delegated agent is:
 - **Volume plays.** This skill is built for small, high-value batches where each prospect is worth real research. A thousand-send spray is a different game with different math, and it spends the sender's name — see the limits section.
 
 ## Agent guardrails
+
+Preflight the offer, approved research sources, and sender history. If the history is inaccessible, don't label the person cold or build a send-ready sequence; return a provisional draft or ask for the missing record. Hand off the draft with its source, history check, and approval status. Do not add a paid enrichment service or share the prospect list without separate approval.
 
 1. **Drafts only.** Nothing sends from inside this skill. Every run returns copy for the operator's approval, batched so the approval stays cheap.
 2. **No pricing in a first touch.** No prices, ranges, package menus, rate cards, decks, or payment terms. The first touch earns a reply; terms come after interest exists and the buyer asks, or the lane's process sends them.

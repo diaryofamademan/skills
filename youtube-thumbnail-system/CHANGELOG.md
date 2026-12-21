@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2026-12-21
+
+- Separate packaging triage from the full bake-off and preserve the existing quality gates.
+
 ## 0.3.0 — 2026-12-16
 
 Adds the title and thumbnail-text bake-off as a named packaging step, run before the image is finalized: 100 candidates for each (the incumbent as control, verbatim transcript quotes included), a relevance screen as a pre-judging gate — a candidate must name the episode's promise in words a stranger understands, and riddle or licence constructions are cut even if they would score — then solo scoring with both decision models on click, curiosity, and clarity (clarity tests that the click feels informed, not tricked), composite the mean of the three, ranked by the two-model average, reported by model as percentages with the top 10 and top 3 presented. Titles and thumbnail texts are never wall-tested; the wall is for images only, and the two test types are reported separately, always. An optional de-personed rescore pass covers the case where the creator's role framing is in question. The section records why text scoring uses both models while image scoring stays led by one: for text the split is the signal (one shipped control scored 76% with one model, 24% with the other), and the process this replaces had locked a title that ranked #44 of 100 at 50% and thumbnail text at #61 at 58%. Also adds the stack top offset to the locked two-person template's parameters — a tuned value, currently 40 px, set when a revision reduced all word widths to 0.9× and moved the stack down from 12 px to buy the top word breathing room.

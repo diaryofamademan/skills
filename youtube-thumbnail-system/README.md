@@ -60,4 +60,4 @@ MIT. Part of the Made Man Playbook.
 
 ## Version
 
-0.3.0 — see `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).
