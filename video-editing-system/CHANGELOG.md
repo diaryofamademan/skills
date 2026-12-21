@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 — 2026-12-20
+
+A blocked listen is a hard stop, in the gate's verdict and not only in prose. The battery shipped with a contradiction: the new rule said no green light and no delivery while a listen was unrun, while the older scoring text still let a blocked file fall back to deterministic measurements and ship with a note — and the gate script itself printed ALL PASS and exited clean with the panel UNSUPPORTED. That fallback is the exact decision that cost a filmed hour: a test take whose listen was content-filter blocked was reported unverified and green-lit anyway, and the take was doubled. Now any FAIL or UNSUPPORTED check blocks the gate, a flag holds the file for a human listen, and only a clean run passes. Measurements never substitute for listening.
+
 ## 0.5.1 — 2026-12-20
 
 A same-day correction to the listening panel, earned by its own calibration runs. The decision model is non-deterministic near a decision boundary: the clean reference final's first window read dropouts at 50% in one run and 59% in the next — a pass and a fail on identical bytes — while the deterministic dropout measurement on the same file is exactly zero. A gate that flips on a coin toss is not a gate. A borderline first read (any defect between 35% and 70%) is now confirmed by two more listens on different encodes, and the median of the reads decides; a defect that is really there reads high on every listen, so the confirmation costs nothing on real findings. The same calibration pass hardened two deterministic sub-checks: the bandwidth probe takes the maximum over several spread segments and over 7–9 kHz (a single-frequency probe in a single window false-failed two clean shorts by about 1.6 dB, landing in spectral notches), and the hum check prints its quiet window's measured loudness beside the verdict, so the number that decides whether the window was truly quiet is on the record.
