@@ -1,7 +1,7 @@
 ---
 name: video-editing-system
 description: "Edit talking-head video in three stages and gate every draft with deterministic checks plus layered model review, so no draft ships with a defect the creator has to find."
-version: 0.5.2
+version: 0.6.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -46,7 +46,23 @@ Cut on the speaker's eye-line: the on-screen angle is the camera the speaker is 
 
 ## Measure sync per take, never assume it
 
-Multi-camera recordings start their clocks slightly apart, so each camera file runs ahead of the program audio by a fixed offset that differs per camera and per take. Measure the offsets for each take (frame matching for the program angle, motion cross-correlation for the others) and apply them to the video seeks. Never reuse a previous take's numbers.
+Multi-camera recordings start their clocks slightly apart, so each camera file runs ahead of the program audio by a fixed offset that differs per camera and per take. Measure the offsets for each take and apply them to the video seeks. Never reuse a previous take's numbers.
+
+**Sync by waveform, not by motion.** Give every camera a reference audio track: the camera's own microphone, recorded on its own track, never summed into the program mix. Then each camera's offset is a waveform cross-correlation against the master track — sample-accurate, and drift is measurable by correlating in windows across the take. Motion-energy matching is the fallback when no reference track exists, and it is an estimate: its correlation peak is broad, and on a wide angle it missed by frames while reporting a clean-looking number. Where the recording software's video sources carry no device audio (true of OBS on macOS), add each camera microphone as its own audio source on its own track inside the program file. Identify identical-named devices from system records (serial number joined to USB port location), not by asking the creator to tap camera bodies they cannot reach.
+
+**Check the master file against itself.** The program file's own sound can lead its own picture by several frames — the audio path is simply faster than the capture-card video path, and the recorder writes both as they arrive. Aligning every camera to the program picture and then laying the program sound under them bakes that error into every cut, no matter how exact the camera alignment is. Measure it on a clap slate (three sharp claps after rolling, before speech, every take): the clap's audio onset against the frame the hands meet. Fix it at the rig with a sync offset on the audio source so recordings are born aligned, guard-pin the value, and re-prove it on every test take. For a take recorded before the fix, delay the audio by the measured offset as literal samples (extract to WAV, prepend exact silent samples, trim exact) — a standard delay filter chain has been measured delivering the wrong shift — and verify the delivered file by correlating its audio against the source.
+
+## Pre-flight: prove the rig on a test take before filming
+
+No filming session starts on trust. The order is fixed:
+
+1. A configuration guard reads the recording setup back from disk and prints GO or NO-GO: one intended microphone in the mix, reference tracks on their proven devices, the sync offset at its pinned value, recorder paths set, no two angles bound to one device.
+2. The creator records one short test: claps, then a tour naming each camera while looking into it. Nothing else is asked of them.
+3. One pre-flight command returns one verdict over that test: freeze check, audio battery, and the A/V check read from the claps.
+4. The test cut — a real eye-line edit, not a mechanical sampler — goes to the creator to hear and see with their own ears and eyes before the real take. Their verdict is a deciding record.
+5. GO plus the creator's okay, then film. Any NO-GO stops the line.
+
+**The freeze gate.** Run freeze detection (ffmpeg `freezedetect`) over the program file and every camera file, on the test take before filming and again on the real take at intake. Any frozen stretch of two seconds or more is a NO-GO. A capture session that dies when a device drops off USB delivers one frame and then nothing, while the preview and the other angles look fine — and frame hashes do not prove motion, because a repeated frame's hash still varies with encode noise. The check must also fail on a missing, empty, or undecodable file: a wrong path produces no freeze lines, and reading that as clean is a false pass. After any cable or device is touched, restart the recording software fresh and re-run the whole pre-flight; a stale session looks correct in settings and only shows up in the recording.
 
 ## The deterministic gate
 
@@ -57,7 +73,7 @@ No draft is delivered until a scripted check suite passes on the finished file. 
 - Angle dwell at most twelve seconds.
 - Duration within about a second of the plan.
 - Audio levels in range after a single loudness normalization pass (do not stack effects under the normalization).
-- Clean full decode, real motion on every camera angle used.
+- Clean full decode, and the freeze gate on every camera angle used: `freezedetect` over each file, any frozen stretch of two seconds or more fails, and a missing or undecodable file fails rather than passing on silence. Frame hashes never count as motion proof.
 - Pause flow: sentence joins keep a natural median gap and few joins are very tight.
 - No embedded subtitle stream on long-form (captions travel as a sidecar file; burned-in captions are for short-form only, bigger and bolder).
 - Transcript containment: the draft's transcript is contained in the planned transcript above a threshold, which catches splices that drop or invent words.
@@ -102,7 +118,7 @@ Shorts cut from a finished long-form live or die on density. The talking head al
 
 ## Audio lessons
 
-- **One microphone live, proven before the take.** A recording can sum a second microphone the editor never sees: a global auxiliary channel in the recording software, set to the operating system's default input, fed a capture card carrying a camera's built-in room mic at full volume alongside the real microphone, and every level, sync and pause check passed the result — twice, in two drafts — because none of them listens. The creator heard the doubling both times. The defences are mechanical: in the recording software, disable every global audio channel and mute every capture source's audio so only the intended microphone's channel is live; set the OS default input to that microphone, so "default" can never mean a capture card; and before filming, record twenty seconds at take levels and run the listening panel on it. A summed second microphone cannot be unmixed from a finished recording; the same defect is a twenty-second catch before the take.
+- **One microphone live, proven before the take.** A recording can sum a second microphone the editor never sees: a global auxiliary channel in the recording software, set to the operating system's default input, fed a capture card carrying a camera's built-in room mic at full volume alongside the real microphone, and every level, sync and pause check passed the result — twice, in two drafts — because none of them listens. The creator heard the doubling both times. The defences are mechanical: in the recording software, disable every global audio channel and keep every capture source's audio out of the mix so only the intended microphone's channel is live in it — camera microphones may still record on their own separate reference tracks for waveform sync, feeding nothing else; set the OS default input to that microphone, so "default" can never mean a capture card; and before filming, record twenty seconds at take levels and run the listening panel on it. A summed second microphone cannot be unmixed from a finished recording; the same defect is a twenty-second catch before the take.
 - If the edit concatenates many small audio segments, stream-copying them accumulates encoder priming drift (measured: ~28 ms per segment, ~10 s over a long video). Resample with an async compensator in the mix step.
 - The program file's audio track is the master when per-camera files carry no usable audio. Check its peaks before the next take; a hot recording (peaks near 0 dB) should be turned down at the source.
 - **Mastering is a separate, approved step with a fixed chain** (two earlier iterations were rejected before this one was approved from an A/B):
