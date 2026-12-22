@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — 2026-12-21
+
+The hook rule gains its one exception: a page the reader chose to open. The skill lists website copy among its uses, and its first requirement still demanded a question about the reader's problem, which is a rule for a feed. Step 1 now says what changes on a home page, a profile, or a newsletter page: the first line may be a statement about the author when it gives the reader a reason to stay, the two tests run against other pages on the subject, and the button stays plain while the line above it carries the point of view. Guardrail 3, the checklist, and principle 1 point to it. The exception is labeled as judgment from one website run, not a counted result.
+
+Two guardrails were both numbered 12. The formula rule is now 13 and the keying rule is now 14; their text is unchanged. The README's version line points at `SKILL.md`, so it cannot go stale again.
+
 ## 0.4.2 — 2026-12-07
 
 Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.

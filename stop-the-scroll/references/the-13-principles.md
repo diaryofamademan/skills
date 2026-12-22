@@ -4,7 +4,7 @@ Each principle states the rule, why it exists, the failure it prevents, and the 
 
 ## The hook
 
-**1. The hook is a direct, personal question about the reader's own problem.** Talk to the reader, not at them. Why: a question about the reader's own situation is answered involuntarily; the reader is inside the piece before deciding anything. Failure prevented: the announcement opening ("I built a thing"), which asks the reader to care about the author first. Test: is the reader the subject of the first line?
+**1. The hook is a direct, personal question about the reader's own problem.** Talk to the reader, not at them. Why: a question about the reader's own situation is answered involuntarily; the reader is inside the piece before deciding anything. Failure prevented: the announcement opening ("I built a thing"), which asks the reader to care about the author first. Test: is the reader the subject of the first line? A page the reader chose to open is the one exception; step 1 of `../SKILL.md` states it.
 
 **2. The problem is framed as a universal problem.** Even when the topic is engineering, the framing is the wait, the waste, the dependency — things every reader has lived. Why: the feed is mostly non-specialists, and a problem only specialists can feel caps the piece at the specialty's size. Failure prevented: the insider hook that preaches to the already-converted. Test: could a smart reader from a different field feel this problem in their own work?
 

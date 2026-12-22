@@ -1,7 +1,7 @@
 ---
 name: stop-the-scroll
 description: "Use when building or reviewing a piece of content that must earn attention (a post, a thread, a launch, a script, an outline): AIDA with the ends hardened, the hook and the call to action each built to stand out in a sea of 100 and to stand alone with full context, over a universal, impact-led middle."
-version: 0.4.2
+version: 0.5.0
 author: Open skills contributors
 license: MIT
 metadata:
@@ -52,7 +52,7 @@ Use this skill when a **founder**, **marketer**, **creator**, or delegated agent
 
 1. **Build the ends first.** Draft the hook and the call to action before the body. The body is written to connect two ends that already work, never the other way round.
 2. **Every end must pass two tests before the piece ships.** The sea-of-100 test: would this line stop a scroll among a hundred competing pieces? The stand-alone test: does this line, screenshotted alone, carry the full context a stranger needs? A line that fails either test is rebuilt, not defended. The stand-alone test also applies to every load-bearing post between the ends, the story above all: each carries its own setup, and transitions between posts are bridge lines written inside the posts, never context the reader is asked to remember.
-3. **Talk to the reader, not at them.** The hook addresses the reader's own problem directly, as a question where the material allows. Announcements about the author are not hooks.
+3. **Talk to the reader, not at them.** The hook addresses the reader's own problem directly, as a question where the material allows. Announcements about the author are not hooks. The one exception is a page the reader chose to open; step 1 states it.
 4. **Universal before technical.** Frame the problem so a reader outside the field feels it. If only practitioners can feel the problem, the framing is wrong, not the audience.
 5. **No bare numbers, and statistics pass the stats rule.** Every metric in the piece carries its why: the impact, the second-order effect, who waits and what it costs. A number without its consequence is decoration for insiders. A statistic picked to land a point must multiply or reduce (more money, more efficiency, less waste, more speed), carry one visible number, demand no math from the reader, and show a change rather than a state.
 6. **Name things as what they are.** Use the name a stranger understands on first reading. Internal labels, pet names for systems, and jargon are translated or cut.
@@ -62,8 +62,8 @@ Use this skill when a **founder**, **marketer**, **creator**, or delegated agent
 10. **Formatting is part of the build, not a cleanup pass.** Paragraphs of one to two sentences; sentences inside a paragraph flow together; one blank line between paragraphs. One sentence per line is a draft artifact, not a style.
 11. **Write the piece plain.** Short words where they carry the meaning, no hype adjectives doing the work the hook should do, and no claim the author cannot stand behind if the piece is quoted back at them.
 12. **Correctness is a gate the principles do not cover.** No piece ships without a grammar pass on the exact final text: subject-verb agreement, articles, punctuation, hyphenation, parallelism. The principles judge whether a piece earns attention; none of them judges whether it is right, and a piece can pass every principle while carrying a plain agreement error.
-12. **Never spell a formula out as a sentence.** Show it as math (three numbers, named rates, round percentages, readable in one glance) or walk it as plain words. The in-between form, a formula wearing a sentence's clothes, is the one form that is banned.
-13. **Key the ends, and let counts outrank taste.** Every hook and call to action that ships carries an identifier its result can be counted under (see **The testing backbone**). Where counted results exist for earlier pieces, they are evidence in the variation round, not trivia after it: a winner picked against the counts needs a recorded reason, and a winner picked by taste alone, when counts existed, is not finished.
+13. **Never spell a formula out as a sentence.** Show it as math (three numbers, named rates, round percentages, readable in one glance) or walk it as plain words. The in-between form, a formula wearing a sentence's clothes, is the one form that is banned.
+14. **Key the ends, and let counts outrank taste.** Every hook and call to action that ships carries an identifier its result can be counted under (see **The testing backbone**). Where counted results exist for earlier pieces, they are evidence in the variation round, not trivia after it: a winner picked against the counts needs a recorded reason, and a winner picked by taste alone, when counts existed, is not finished.
 
 ## The one idea
 
@@ -116,6 +116,14 @@ Three requirements, all from the reader's side of the screen:
 - **A direct, personal question about the reader's own problem** (principle 1). Talk to them, not at them. The reader should be answering the question in their head before they decide to keep reading.
 - **The problem framed as a universal problem** (principle 2). Even when the topic is engineering, or finance, or any specialty: the wait, the waste, the thing everything depends on. Non-specialists must be able to feel it.
 - **Built to stand out and stand alone** (principle 3). Sea-of-100: the line competes against the whole feed, not against the author's other drafts. Stand-alone: the line carries its full context; a reader who never sees the rest still gets a complete thought worth having read. The stand-alone rule is not only the hook's: it covers every load-bearing post in the piece, the story explicitly — a story post that leans on the thread around it for its setup fails the test and is rewritten with the setup inside the post.
+
+**When the piece is a page the reader chose to open.** The first requirement is written for a feed, where the reader has not chosen anything yet. Someone who opens a home page, a profile, or a newsletter page has already stopped. Their question is different: who is this, and why should I stay? So on that kind of page:
+
+- **The first line may be a statement, and it may be about the author.** It has to give the reader a reason to stay: a fact that is strange and true, or a promise few others on the subject would make. "I help people grow" is still an announcement, and it still fails.
+- **The two tests still run, against a different crowd.** Sea-of-100 compares the line with the first lines of other pages on the same subject, not with a feed. Stand-alone may count what always sits on the same screen, such as the name printed above the line, and nothing else.
+- **The button stays plain, and the line above it carries the point of view.** The button says what happens when it is pressed, in the same words every time it appears on the page.
+
+This exception comes from one website run, where the question drafts lost to plain statements. That was judgment, not a count. Key the first line like any other end, and let the counts decide.
 
 ### 2 — Build the body
 
@@ -196,7 +204,7 @@ This skill does not run alone; the playbook is one playbook, and a skill calls t
 
 Before calling a piece done, confirm:
 
-- [ ] The hook is a direct question (or direct address) about the reader's own problem.
+- [ ] The hook is a direct question (or direct address) about the reader's own problem. On a page the reader chose to open, it may instead be a statement that gives them a reason to stay.
 - [ ] The problem is framed universally; a non-specialist can feel it.
 - [ ] The hook passes the sea-of-100 test and the stand-alone test.
 - [ ] Every number in the body carries its why: impact, second-order effect, who waits, what it costs.
