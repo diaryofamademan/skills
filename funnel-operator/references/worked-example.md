@@ -1,6 +1,6 @@
 # Worked example — one episode through all nine stages
 
-A public worked example of the funnel-operator pipeline, at summary depth. The channel is Hidden Worth, a firm that gets software companies paid for the data they already produce. The episode is its pilot's first: a Story A, "Your life as a founder sitting on a goldmine." The channel's owned concept is that the data you already have is income, and every episode drives to one action: a five-question pre-screen that returns a Data Income Report — a defensible price range for a company's records, labelled a screening estimate.
+A public worked example of the funnel-operator pipeline, at summary depth. The channel belongs to a firm that gets software companies paid for the data they already produce. The episode is its pilot's first: a Story A, "Your life as a founder sitting on a goldmine." The channel's owned concept is that the data you already have is income, and every episode drives to one action: a five-question pre-screen that returns a short report — a defensible price range for a company's records, labelled a screening estimate.
 
 Nothing below is a script. It is the shape of the work, stage by stage, so a new channel can see what each stage takes and what it hands on.
 
@@ -46,7 +46,7 @@ About thirty-five scenes at ten to twenty seconds each, every prompt built as th
 
 - **Scene 14 (about 3:30).** The records pile, visualised: a wall of conversation threads, call recordings, and decision notes stacked like archive boxes in a dark room, one gold thread running through the stack. One idea: volume, unnoticed.
 
-- **Scene 22 (about 6:20).** A fact card, built from the style bible's card template — gold type on deep slate, the channel's diamond mark at the top: the line the mechanism chapter hangs on, set as type so the viewer can read it twice. One idea: the definition, held still.
+- **Scene 22 (about 6:20).** A fact card, built from the style bible's card template — gold type on deep slate, the channel's mark at the top: the line the mechanism chapter hangs on, set as type so the viewer can read it twice. One idea: the definition, held still.
 
 ## Stage 4 — Assets
 
@@ -72,9 +72,9 @@ Packaging ran the stop-the-scroll round: ten candidate titles from the format's 
 
 The subtitle round picked the description's opening line the same way, from ten candidates: "You already produce the records. Here is what they are worth — and how a founder finds out."
 
-The thumbnail-words round picked from ten candidates too. The thumbnail, from the style bible: one image — the archive-room scene, the gold thread bright — the winning words, "SITTING ON A GOLDMINE", the Double Diamond in the corner, readable at phone size.
+The thumbnail-words round picked from ten candidates too. The thumbnail, from the style bible: one image — the archive-room scene, the gold thread bright — the winning words, "SITTING ON A GOLDMINE", the channel's mark in the corner, readable at phone size.
 
-The description: two plain lines on what the video is; the chapter list with timestamps; the call to action with the pre-screen link; the sources the script used; and the firm's proof line in spoken form — built by the founder of Token Metrics, a data business with more than eighteen million dollars of lifetime revenue, now licensing its own company's dataset the same way.
+The description: two plain lines on what the video is; the chapter list with timestamps; the call to action with the pre-screen link; the sources the script used; and the firm's proof line in spoken form — one sentence on who built the firm and what they had built before it.
 
 ## Stage 8 — The publish gate
 
