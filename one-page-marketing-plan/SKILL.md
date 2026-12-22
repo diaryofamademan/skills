@@ -178,7 +178,7 @@ Numbers, ratios, and source findings stay exact — evidence never gets paraphra
 
 - **Boundary with the positioning skill.** Positioning owns the concept and the frame: its record's five fields — Owned concept, Market category, Competitive frame, Best-fit customers, Trade-offs. This skill owns the plan that carries them to market. Square 2 is the seam: it consumes the record, and where the record is thin, the plan says so and points back — it does not fill the gap itself.
 
-- **Boundary with the say-it-yourself skill.** Comms owns public moments and how a thing is said. This skill plans the system the moments live in — which moments exist, in what order, aimed at whom, carrying which assets, measured how. A plan produced here will name moments; the words of the moments are say-it-yourself's work, and the plan's message square constrains them without writing them.
+- **Boundary with the say-it-yourself skill.** It owns public moments and how a thing is said. This skill plans the system the moments live in — which moments exist, in what order, aimed at whom, carrying which assets, measured how. A plan produced here will name moments; the words of the moments are say-it-yourself's work, and the plan's message square constrains them without writing them.
 
 - **Boundary with the fundraising skill.** Where a plan serves a raise, the fundraising skill owns the raise — the ask, the terms, the investor conversation. This skill's plan is evidence of how money becomes customers, and it may be cited in that conversation; its hypotheses stay labeled as hypotheses (see the output contract), and no figure in the plan becomes a projection by being quoted.
 

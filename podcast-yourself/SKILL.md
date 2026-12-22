@@ -180,7 +180,7 @@ Every run returns three things:
 
 - **Boundary — funnel-operator.** That skill runs a channel as a system: cadence, packaging, series. This skill preps a single video, wherever it will live.
 
-- **Boundary — say-it-yourself.** Comms decides whether and how a founder speaks at a moment. This skill assumes the moment is decided and builds the performer's sheet for it. A claim the sort cannot carry goes back to say-it-yourself, not onto the sheet.
+- **Boundary — say-it-yourself.** It decides whether and how a founder speaks at a moment. This skill assumes the moment is decided and builds the performer's sheet for it. A claim the sort cannot carry goes back to say-it-yourself, not onto the sheet.
 
 - **Boundary — the edit.** This skill's brief directs the edit's order and standards. The edit's craft — transcription engines, cut points, sound, motion — belongs to the production skills, and their own rules govern inside the edit.
 

@@ -39,4 +39,4 @@ The grammar travels. In a video, the panel becomes the scene frame:
 - The same bible governs — same characters, same anchors, same palette, same line.
 - The frame spec becomes the scene's aspect and safe margins; characters hold their scale against the frame the same way.
 - A scene is a panel that holds or moves. The chaining rule matters more, not less: each scene is generated against the approved scenes before it, so a set built across a video stays one set.
-- Text layers are set by the caller's flags for the job. In channel work, captions are normally laid in at assembly by the channel operator, and this skill delivers clean scenes with the caption flag off.
+- Text layers are set by the caller's flags for the job. In channel work, captions are normally laid in at assembly by the funnel-operator skill, and this skill delivers clean scenes with the caption flag off.

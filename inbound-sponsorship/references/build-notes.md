@@ -46,11 +46,11 @@ The fundraising skill's shared core was applied to the desk steps, in its own te
 
 **What the pass changed:** the closing set was added to step 3; the output contract gained its dated-next-step item in its current strict form; guardrail 1 was worded to name numbers and terms explicitly as approver-gated.
 
-## 4. Comms — the output contract and the draft shapes
+## 4. Say-it-yourself — the output contract and the draft shapes
 
 The say-it-yourself skill's plain-writing gate and output discipline were applied to everything a buyer or an approver reads:
 
-- **The output is a fixed return set, in a fixed order.** Comms returns the same four parts on every run; this skill returns five (verdict, what they said, the money, the draft reply, the next step), verdict first, so the approver reads the decision before the evidence.
+- **The output is a fixed return set, in a fixed order.** Say-it-yourself returns the same four parts on every run; this skill returns five (verdict, what they said, the money, the draft reply, the next step), verdict first, so the approver reads the decision before the evidence.
 
 - **Say it plainly.** Short sentences, one idea each, figures spoken the way a person says them. Applied to the draft templates: the worked-example reply and the clause templates were rewritten until each sentence survives being read aloud. The pure-CPA counter in the clause file is four sentences.
 

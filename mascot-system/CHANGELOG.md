@@ -1,3 +1,7 @@
+## 0.3.3 — 2026-12-21
+
+Sibling names brought current, and the guardrails put back in number order. The calls named "Channel-operator" and "Comms"; no skill in this repo carries either name, so they now say funnel-operator and say-it-yourself. Guardrail 9 was printed above guardrail 8. No rule changed.
+
 ## 0.3.2 — 2026-12-07
 
 Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The icon set gains the Hugeicons license file and the icon mapping table the rule requires (assets/icons/LICENSE.md, assets/icons/README.md). No procedure content changed.

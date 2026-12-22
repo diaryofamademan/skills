@@ -18,7 +18,7 @@ Before drafting, the record answers three questions:
 
 1. **Who is this for, by name of role?** Not "the public": the applicant deciding whether to apply, the practitioner deciding whether to join, the customer deciding whether the belief is worth paying for.
 
-2. **What should the reader do differently after reading?** Apply, not apply, join, repeat the argument to someone else. A manifesto with no intended act is an essay; essays are comms' work, at comms' standards.
+2. **What should the reader do differently after reading?** Apply, not apply, join, repeat the argument to someone else. A manifesto with no intended act is an essay; essays are say-it-yourself's work, at say-it-yourself's standards.
 
 3. **What will it cost us if it works?** A manifesto that filters will shrink an applicant pool; one that declares beliefs will be quoted back at the company on its worst day. The record states the accepted cost before the text exists, so the cost cannot be renegotiated at the first discomfort.
 

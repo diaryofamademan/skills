@@ -4,7 +4,7 @@ A scene card is the smallest unit a story can be handed off in.
 
 The storytelling skill designs the story.
 
-The cards carry the design to whoever produces it — an editor, a designer, a voice artist, or a channel operator skill — without the story being re-decided on the way.
+The cards carry the design to whoever produces it — an editor, a designer, a voice artist, or the funnel-operator skill — without the story being re-decided on the way.
 
 ## What a scene card holds
 
@@ -68,7 +68,7 @@ The visual column is the production list: every frame, graphic, and document the
 
 The line column is the script's skeleton: narration written against the cards inherits their order and their turns, so the script cannot drift into scenes the design never approved.
 
-In a channel workflow, the channel operator skill takes the card set as the input to its storyboard and asset stages, and production questions go back against the cards — never against memory of a conversation.
+In a channel workflow, the funnel-operator skill takes the card set as the input to its storyboard and asset stages, and production questions go back against the cards — never against memory of a conversation.
 
 ## Example card set
 

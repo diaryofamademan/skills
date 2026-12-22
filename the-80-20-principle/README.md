@@ -76,6 +76,6 @@ MIT. See the repository LICENSE file.
 
 ## <img src="assets/icons/calendar-03.svg" width="20" height="20" alt="" /> Version
 
-0.2.0 — renamed to The 80/20 Principle, with Richard Koch folded in as a source. See `CHANGELOG.md`.
+Current skill version: see `version` in [`SKILL.md`](./SKILL.md). History: [`CHANGELOG.md`](./CHANGELOG.md).
 
 0.1.0 — first build: the measured ranking with the guess label, the recursion to under 1%, the chilies test, the cut list with its five dispositions, and the zero-based reallocation close as the output contract's center of weight. See `CHANGELOG.md`.

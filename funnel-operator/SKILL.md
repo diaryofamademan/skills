@@ -314,7 +314,7 @@ This skill does not run alone. The calls are steps, not suggestions:
 
 - **At the script and packaging stages, call say-it-yourself** — a title, a description, and an opening line are public moments. They are written to be retold by the audience in one breath, in the audience's own words.
 
-- **At the packaging stage, call stop-the-scroll** — the title, the subtitle, and the thumbnail words are ends, and ends are built by variation round: ten complete candidates each, judged against the sea-of-100 and stand-alone tests, with untraceable numbers cut before scoring and counted results from earlier episodes outranking taste where counts exist. Comms settles what the packaging must say; stop-the-scroll decides which wording earns the click.
+- **At the packaging stage, call stop-the-scroll** — the title, the subtitle, and the thumbnail words are ends, and ends are built by variation round: ten complete candidates each, judged against the sea-of-100 and stand-alone tests, with untraceable numbers cut before scoring and counted results from earlier episodes outranking taste where counts exist. Say-it-yourself settles what the packaging must say; stop-the-scroll decides which wording earns the click.
 
 - **At the script and storyboard stages, call storytelling** — it owns narrative structure, the hook, and scene function: every scene must advance, reveal, or reverse. Funnel Operator owns the production mechanics around the story — the budgets, the prompts, the assembly, the gate. A script that is mechanically sound and narratively flat goes back to storytelling, not to the storyboard.
 

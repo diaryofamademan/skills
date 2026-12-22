@@ -1,7 +1,7 @@
 ---
 name: the-80-20-principle
 description: "Use when a result matters and too many things claim to drive it: the run names one result and its measure, ranks its drivers from data — a ranking without measurement is labeled a guess — takes the top slice, and recurses into it two to three levels, from the 20% to the 4% to under 1%, until the surviving item is specific enough to act on this week. It then writes the other half of the deliverable: the cut list, with a disposition for everything outside the slice and the resource each cut frees, and closes by reallocating that resource onto the surviving item, zero-based, amounts named."
-version: 0.2.1
+version: 0.2.2
 author: Open skills contributors
 license: MIT
 metadata:
@@ -53,7 +53,7 @@ Full credit table: [`references/the-evidence.md`](references/the-evidence.md). T
 
 - **As a cutting license.** The cut list is bounded by guardrails named up front — legal duties, safety, commitments already made, the load-bearing unglamorous work. A run commissioned to justify cuts already decided will produce a record that says so, in the guardrails line, where the disagreement belongs.
 
-- **On a person.** Ranking what a person spends effort on is this skill's ground; ranking people is not. Which seats carry a company's value is the 10x-seats skill's question, under its own rules.
+- **On a person.** Ranking what a person spends effort on is this skill's ground; ranking people is not. Which roles carry a company's value is the critical-agents skill's question, under its own rules.
 
 ## Agent guardrails
 

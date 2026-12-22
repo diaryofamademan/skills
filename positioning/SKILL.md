@@ -12,7 +12,7 @@ metadata:
 
 > **How to read this**
 >
-> Positioning decides what position is owned. Its sibling skills work downstream of that decision. Comms owns public moments and how a thing is said — it says the position, it does not set it. Fundraising owns one concept inside a raise — it borrows a finished position, it does not set one. The one-page-marketing-plan skill plans around the position: its message square consumes this skill's output record directly. This skill's whole job is the decision those skills depend on, made once, on evidence, and written down in a form that holds.
+> Positioning decides what position is owned. Its sibling skills work downstream of that decision. Say-it-yourself owns public moments and how a thing is said — it says the position, it does not set it. Fundraising owns one concept inside a raise — it borrows a finished position, it does not set one. The one-page-marketing-plan skill plans around the position: its message square consumes this skill's output record directly. This skill's whole job is the decision those skills depend on, made once, on evidence, and written down in a form that holds.
 
 
 ```mermaid
@@ -273,7 +273,7 @@ Buyer quotes, proof figures, and the statement stay exact — they are evidence.
 
 ## Limits and boundaries
 
-- **Boundary — say-it-yourself.** Comms owns public moments and how a thing is said: the launch post, the campaign, the words at the moment of contact. Positioning decides what position is owned, upstream of all of that. If a piece of copy needs a different position to work, the finding goes back to a positioning run; copy does not quietly reposition the company.
+- **Boundary — say-it-yourself.** It owns public moments and how a thing is said: the launch post, the campaign, the words at the moment of contact. Positioning decides what position is owned, upstream of all of that. If a piece of copy needs a different position to work, the finding goes back to a positioning run; copy does not quietly reposition the company.
 
 - **Boundary — fundraising.** Fundraising owns one concept inside a raise. It borrows the finished position from the record and adapts emphasis for the room; it does not set, widen, or soften the position. Investor pressure for a bigger category or a different concept is market evidence to be tested by a new run of this skill — never a deck edit that becomes the position by repetition.
 

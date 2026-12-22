@@ -197,7 +197,7 @@ Review date:          <when the image test, mapping test, and decision log are n
 
 - **Not positioning.** Positioning decides what a product will be thought of as, against named alternatives, for best-fit customers. This skill decides what the company believes and where it is going. The two chain in one direction: a finished vision can inform a positioning run's excavation, and a positioning record never substitutes for a vision — a company can be perfectly positioned and pointed nowhere.
 
-- **Not say-it-yourself.** Comms governs whether and how the company speaks in a moment. This skill produces the core those moments borrow. The manifesto is the one public artifact the skill itself writes, and only under its gate; every other public surface borrows the core through say-it-yourself, at say-it-yourself's standards.
+- **Not say-it-yourself.** It governs whether and how the company speaks in a moment. This skill produces the core those moments borrow. The manifesto is the one public artifact the skill itself writes, and only under its gate; every other public surface borrows the core through say-it-yourself, at say-it-yourself's standards.
 
 - **Not a fundraising variant.** The vision in a pitch deck is this record's vision, at the same specificity. A grander version written for a raise is a claims violation under Guardrail 4. Fundraising borrows the finished core the way it borrows a finished position: whole, or not at all.
 

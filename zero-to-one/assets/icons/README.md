@@ -11,7 +11,7 @@ Use these SVGs via relative `<img src="…" width="20" height="20" alt="">` in s
 | search-01.svg | The environment sweep; the evidence behind a block |
 | check-list.svg | The fit test; checklists and completeness checks |
 | alert-01.svg | Riskiest assumptions; warnings; guardrails |
-| mail-01.svg | Channels and customer relationships — comms' territory, named at the boundary |
+| mail-01.svg | Channels and customer relationships — say-it-yourself's territory, named at the boundary |
 | share-01.svg | Key partners; the chain-out: the canvas record handed to the skills that borrow it |
 | presentation-01.svg | Overviews and the filled sheet |
 | book-open-01.svg | Sources and credits |

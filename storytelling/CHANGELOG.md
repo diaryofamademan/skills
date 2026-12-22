@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-21
+
+Sibling names brought current. The skill told an agent to call "Comms" at steps 4 and 6, and named "Channel operator" as its caller. No skill in this repo carries either name. They are say-it-yourself and funnel-operator, and the procedure, the README, and the storyboard method now say so. The package check had the version number typed into it, so it would have failed on any release after the first; it now compares the version with the newest changelog entry. No procedure content changed.
+
 ## 0.1.0 — 2026-11-23
 
 First release.

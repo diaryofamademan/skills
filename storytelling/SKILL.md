@@ -1,7 +1,7 @@
 ---
 name: storytelling
 description: "Use when a piece of content needs a story that holds: a video script, a storyboard, a talk, a post, or any narrative whose job is to keep an audience to the end and move them to act. The skill designs the story — the arc, the structure, the hook, the scenes, the ending — from an evidence base where every lesson carries its label: measured, practitioner, framing, platform-declared, or observed. It hands off scene cards a producer can build from, and it closes the loop by reading the published piece's retention data against the lessons it used."
-version: 0.1.0
+version: 0.1.1
 author: "Open skills contributors"
 license: MIT
 metadata:
@@ -37,7 +37,7 @@ Use it when a piece of content lives or dies on whether the audience stays:
 ## <img src="assets/icons/security-check.svg" width="20" height="20" alt="" /> When NOT to use this skill
 
 - Pure information delivery with no narrative job: a reference page, a spec, a status update.
-- Production mechanics — asset generation, editing, upload, scheduling. That is the producer's job; this skill hands them the design. In a channel workflow, the channel operator skill owns production and calls this skill at its script and storyboard stages.
+- Production mechanics — asset generation, editing, upload, scheduling. That is the producer's job; this skill hands them the design. In a channel workflow, the funnel-operator skill owns production and calls this skill at its script and storyboard stages.
 - Copy that must not persuade: compliance text, contracts, factual corrections.
 - Inventing a story the facts do not support. The skill shapes true material; it never manufactures events, quotes, or results.
 
@@ -162,7 +162,7 @@ Convert the approved story into scene cards, one card per scene, using the metho
 
 Each card holds: the scene, its function, its turn, its visual, and its line or beat.
 
-The cards are the handoff: a producer, an editor, or a channel operator builds from the cards without re-deciding the story.
+The cards are the handoff: a producer, an editor, or the funnel-operator skill builds from the cards without re-deciding the story.
 
 Run the function test once more across the full card set before the handoff, because a cut at card stage is cheap and a cut after production is not.
 
@@ -186,8 +186,8 @@ This skill names its siblings and calls them at set points. It never absorbs the
 
 - **First principles** — at step 1, when the story's job is unclear: decompose what the piece must actually do before any craft is applied.
 - **Positioning** — before step 2, when the story carries a brand or an offer: the story's promise must sit inside the position, and the position's trade-offs decide which stories are never told.
-- **Comms** — at steps 4 and 6, on the hook's wording and the closing line: the message discipline that keeps a promise plain and a payoff quotable.
-- **Channel operator** — the reverse call: a channel's operator skill calls this skill at its script and storyboard stages, and receives the scene cards at step 7 as its production input.
+- **Say it yourself** — at steps 4 and 6, on the hook's wording and the closing line: the message discipline that keeps a promise plain and a payoff quotable.
+- **Funnel operator** — the reverse call: it calls this skill at its script and storyboard stages, and receives the scene cards at step 7 as its production input.
 - **Write in your voice** — wherever the user's own voice carries the piece: the structure comes from this skill, the sentences stay in the user's voice.
 
 ## <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> Output contract

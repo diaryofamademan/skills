@@ -36,7 +36,7 @@ Numbers alone are a report. The scoreboard's job is judgment, so every run — t
 
 - **Positioning when the message is the constraint.** If viewers arrive and do not act, the offer's framing is a candidate cause, tested against the same evidence standard as a mechanical cause — never reached for first because it is the most interesting explanation.
 
-- **Comms on anything public an optimization would ship.** Proposed copy is drafted in the channel's voice and passes the plain-writing gate before it reaches the owner.
+- **Say-it-yourself on anything public an optimization would ship.** Proposed copy is drafted in the channel's voice and passes the plain-writing gate before it reaches the owner.
 
 The daily carries the pass in two lines: the bottleneck, named from the numbers, and the single highest-leverage recommendation they support ("hold — nothing to change" is a legitimate recommendation when the numbers support nothing). The weekly carries it in full. **A briefing with numbers and no playbook pass is a failed run** — the same failure as a briefing with invented numbers, and for the same reason: it looks like the work and is not.
 

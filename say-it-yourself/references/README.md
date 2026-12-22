@@ -1,6 +1,6 @@
-# References index — Comms
+# References index — Say It Yourself
 
-These references support **Comms**, version **1.0.1**. The main `../SKILL.md` holds the eight-step procedure, the guardrails, and the output contract. These files carry the depth: the doctrine, the message-building tools, the distribution and response rules, and one fully graded public case.
+These references support **say-it-yourself**. The main `../SKILL.md` holds the eight-step procedure, the guardrails, and the output contract. These files carry the depth: the doctrine, the message-building tools, the distribution and response rules, and one fully graded public case.
 
 ```mermaid
 flowchart TB

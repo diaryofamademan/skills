@@ -34,7 +34,7 @@ The consideration list, as recorded in the run's working notes:
 
 - **funnel-operator — not yet.** It did not exist when the run started. The run's second half designed it. This is the router working as intended: a gap in the roster was named, not papered over, and the missing skill was built as a separate job.
 
-- **comms — ran.** The verdict had to be stated the way the owner would repeat it: plainly, in one breath, with the numbers spoken.
+- **say-it-yourself — ran.** The verdict had to be stated the way the owner would repeat it: plainly, in one breath, with the numbers spoken.
 
 - **write-in-your-voice, stop-the-scroll, storytelling, interview-yourself — skipped.** No public post, launch, or script was being produced in this run. They run later, when the channel's first episodes are made.
 
@@ -52,7 +52,7 @@ Six skills ran. Nine were considered and skipped, each with a reason. The skips 
 
 **Plan — one-page-marketing-plan.** The winning channel's system was stated on one page. Diagnosis: a proved offer, documented terms, and named buyers, with no owned reach — no founder has ever seen the firm think in public. Guiding policy: build the library that makes the firm the obvious answer at the moment a founder first wonders what their asset is worth, at the price of publishing nothing off-topic, ever. The message square consumed the positioning record whole. The split was stated at the business-to-business starting hypothesis, held as a hypothesis, with its review trigger set at the fiftieth video.
 
-**Say — comms.** The merged output was written the way the owner would say it: the verdict first, the math in spoken numbers, one idea per line. Comms contributed no new analysis — that is correct behavior for the last skill in the order. Its job was that the decision could be repeated by the owner in one breath without losing its spine.
+**Say — say-it-yourself.** The merged output was written the way the owner would say it: the verdict first, the math in spoken numbers, one idea per line. Say-it-yourself contributed no new analysis — that is correct behavior for the last skill in the order. Its job was that the decision could be repeated by the owner in one breath without losing its spine.
 
 ## The merged output
 
@@ -60,7 +60,7 @@ One document. The verdict at the top, in two sentences. Then the decomposition, 
 
 The closing line of that document, in the router's shape:
 
-> **Playbook:** first-principles-thinking (the floor math that set the verdict, roughly a hundred to one) → fix-the-bottleneck (a narrow stage versus a missing one; the library builds while the funnel is built) → game-theory-for-decisions (the platform had already sanctioned the sensitive-topic shape; the other category was unclaimed) → positioning (the services record passed the gate; the health record parked for want of an offer) → one-page-marketing-plan (the winner's system on one page, split held as a hypothesis) → comms (the verdict in the owner's own spoken form). Skipped, with reasons in the working notes: fundraising, business-model-canvas, vision-and-manifesto, cold-outreach, write-in-your-voice, stop-the-scroll, storytelling, interview-yourself. Roster gap named: funnel-operator, built afterward as its own job.
+> **Playbook:** first-principles-thinking (the floor math that set the verdict, roughly a hundred to one) → fix-the-bottleneck (a narrow stage versus a missing one; the library builds while the funnel is built) → game-theory-for-decisions (the platform had already sanctioned the sensitive-topic shape; the other category was unclaimed) → positioning (the services record passed the gate; the health record parked for want of an offer) → one-page-marketing-plan (the winner's system on one page, split held as a hypothesis) → say-it-yourself (the verdict in the owner's own spoken form). Skipped, with reasons in the working notes: fundraising, business-model-canvas, vision-and-manifesto, cold-outreach, write-in-your-voice, stop-the-scroll, storytelling, interview-yourself. Roster gap named: funnel-operator, built afterward as its own job.
 
 ## What the run shows
 

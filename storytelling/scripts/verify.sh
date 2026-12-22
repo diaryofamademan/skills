@@ -19,7 +19,8 @@ done
 
 # 2. Frontmatter in SKILL.md
 if grep -q '^name: storytelling$' SKILL.md; then pass "frontmatter name"; else fail "frontmatter name"; fi
-if grep -q '^version: 0.1.0$' SKILL.md; then pass "frontmatter version"; else fail "frontmatter version"; fi
+VERSION="$(sed -n 's/^version: //p' SKILL.md | head -1)"
+if [ -n "$VERSION" ] && grep -m1 '^## ' CHANGELOG.md | grep -qF "## $VERSION "; then pass "frontmatter version matches the newest changelog entry"; else fail "frontmatter version does not match the newest changelog entry"; fi
 if grep -q '^author: "Open skills contributors"$' SKILL.md; then pass "frontmatter author"; else fail "frontmatter author"; fi
 if grep -q '^license: MIT$' SKILL.md; then pass "frontmatter license"; else fail "frontmatter license"; fi
 

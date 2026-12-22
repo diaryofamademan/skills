@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 — 2026-12-21
+
+The boundary on ranking people pointed at "10x-seats", a name no skill in this repo carries. It now points at critical-agents, which owns that question. No procedure content changed.
+
 ## 0.2.1 — 2026-12-07
 
 Package conformance pass, under the repo's CONTRIBUTING rule on diagrams and icons. The package gains its verify script (scripts/verify.sh): required files, frontmatter, sections, banned terms, README layout, changelog currency, and the diagram and icon checks. No procedure content changed.

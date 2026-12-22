@@ -1,7 +1,7 @@
 ---
 name: mascot-system
 description: "Use when a piece must show a recurring character and the character has to stay the same across every image: a cartoon strip, a carousel, a deck, a character-led video. The skill produces images only — clean panels generated from a character bible, chained so each approved image anchors the next, and passed through a drift check before anything ships. Headlines, captions, and a signature block are optional text layers, each behind its own flag, all off by default. Returns the finished images, a drift-check result per image, and any updates to the character bible."
-version: 0.3.2
+version: 0.3.3
 author: "Open skills contributors"
 license: MIT
 metadata:
@@ -61,9 +61,9 @@ Use it when a character has to survive more than one image:
 
 7. **Positions never move.** The panel box, the padding, and — when their flags are on — the headline, caption, and signature positions are series constants recorded in the bible. A piece that moves them has broken the series, even if every character is perfect.
 
-9. **The check binds every image of the character, wherever it ships.** There is no quick-image exception. A single scene made for another deliverable — one slide in someone else’s deck, one page, one post — goes through the same chained generation and the same drift check as a full piece. An image of a bible character made outside the chain is unapproved by definition, and it ships nowhere. Most drift enters through exactly this door: a one-off image made fast, by hand, outside the skill, because it was “only one picture.”
-
 8. **Write the output plain.** Every human-facing note this skill returns — drift results, bible updates, delivery notes — is written the way a person says it out loud: short sentences, one idea each, plain words, numbers spoken the way people say them. Exact figures live in specs and tables.
+
+9. **The check binds every image of the character, wherever it ships.** There is no quick-image exception. A single scene made for another deliverable — one slide in someone else’s deck, one page, one post — goes through the same chained generation and the same drift check as a full piece. An image of a bible character made outside the chain is unapproved by definition, and it ships nowhere. Most drift enters through exactly this door: a one-off image made fast, by hand, outside the skill, because it was “only one picture.”
 
 ## <img src="assets/icons/presentation-01.svg" width="20" height="20" alt="" /> The one idea
 
@@ -175,8 +175,8 @@ Record any bible changes with the delivery: new characters, new anchors, a style
 This skill names its siblings and calls them at set points. It never absorbs their jobs.
 
 - **Storytelling** — before step 3, when the piece carries a story: storytelling owns the narrative — arc, hook, scene function — and hands this skill scene cards. This skill turns cards into panels. A panel that makes no point is a storytelling problem sent back upstream, not a drawing problem.
-- **Channel-operator** — the reverse call: a channel's operator skill calls this skill at its assets stage whenever the channel's style bible names a character system. The channel's style bible declares which text layers, if any, this skill applies, by setting the flags. Captions for video are normally the operator's assembly job, not this skill's — the flag stays off unless the style bible says otherwise.
-- **Comms** — when a flagged text layer carries public copy: say-it-yourself owns how a public moment is said. This skill sets the type; it does not choose the words.
+- **Funnel-operator** — the reverse call: it calls this skill at its assets stage whenever the channel's style bible names a character system. The channel's style bible declares which text layers, if any, this skill applies, by setting the flags. Captions for video are normally the operator's assembly job, not this skill's — the flag stays off unless the style bible says otherwise.
+- **Say-it-yourself** — when a flagged text layer carries public copy: it owns how a public moment is said. This skill sets the type; it does not choose the words.
 - **Stop-the-scroll** — when a headline layer is on and the piece must earn attention in a feed: the hook discipline is stop-the-scroll's. This skill keeps the headline to one line in its fixed place; whether the line earns the stop is the sibling's call.
 
 ## <img src="assets/icons/check-list.svg" width="20" height="20" alt="" /> Output contract

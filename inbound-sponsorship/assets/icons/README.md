@@ -1,6 +1,6 @@
 # Icon mapping (Hugeicons free, MIT)
 
-> **Status: copied from sibling skills in this repo.** Every SVG below comes from the Hugeicons free set ([hugeicons/hugeicons](https://github.com/hugeicons/hugeicons/tree/main/icons), Stroke Rounded — never Pro), recolored to stroke **`#6E7FD6`** (the house style used across this repo's skills), with no other change from upstream. The files were copied from the `fundraising` and `comms` skills in this repo, which hold the same set. The Hugeicons license is in [`LICENSE.md`](./LICENSE.md) in this folder.
+> **Status: copied from sibling skills in this repo.** Every SVG below comes from the Hugeicons free set ([hugeicons/hugeicons](https://github.com/hugeicons/hugeicons/tree/main/icons), Stroke Rounded — never Pro), recolored to stroke **`#6E7FD6`** (the house style used across this repo's skills), with no other change from upstream. The files were copied from the `fundraising` and `say-it-yourself` skills in this repo, which hold the same set. The Hugeicons license is in [`LICENSE.md`](./LICENSE.md) in this folder.
 
 Use these SVGs via relative `<img src="…" width="20" height="20" alt="">` in skill markdown. **Reuse the same file for the same concept** everywhere.
 

@@ -214,7 +214,7 @@ Two standing support skills sit outside this roster and are never selected per t
 
 - **Triggers:** anything the public will hear — a launch, a raise announcement, a result, an attack or failure that needs an answer, a post or video that carries the position.
 
-- **Consumes:** a finished position. Comms says the position; it does not set it. A moment that needs a different position to work sends the run back to positioning.
+- **Consumes:** a finished position. This skill says the position; it does not set it. A moment that needs a different position to work sends the run back to positioning.
 
 - **Hands off:** the moment named in one sentence, the claim sort, the statement written to ship, and the response plan. Calls stop-the-scroll when the message must stop a feed, and write-in-your-voice when the message must sound like a named person.
 

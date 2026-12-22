@@ -28,7 +28,7 @@ The user's own retention data is the court of appeal, and a lesson it contradict
 |---|---|
 | A creator or channel team | Scripts and storyboards designed against retention evidence instead of folklore, with scene cards a producer can build from directly |
 | A founder or marketer | Launch stories, talks, and posts whose promises the piece can actually pay, structured to hold to the end |
-| An agent operator | A craft layer other skills can call at named steps — a channel operator calls it for scripts and storyboards — with an output contract and a feedback loop |
+| An agent operator | A craft layer other skills can call at named steps — the funnel-operator skill calls it for scripts and storyboards — with an output contract and a feedback loop |
 | A sceptic | Every claim labeled: measured where data exists, practitioner where a master's sample stands behind it, framing where the shape is useful and the data is not there |
 
 ## Process at a glance
@@ -102,4 +102,4 @@ MIT. See the frontmatter in `SKILL.md`.
 
 ## Version
 
-0.1.0 — 2026-11-23. See `CHANGELOG.md`.
+0.1.1 — 2026-12-21. See `CHANGELOG.md`.

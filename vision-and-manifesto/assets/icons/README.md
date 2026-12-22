@@ -11,7 +11,7 @@ Use these SVGs via relative `<img src="…" width="20" height="20" alt="">` in s
 | search-01.svg | The belief excavation; the evidence sweep |
 | check-list.svg | The decision gate; checklists and completeness checks |
 | alert-01.svg | Gate failures; warnings; guardrails |
-| mail-01.svg | The manifesto in public — comms' territory, named at the boundary |
+| mail-01.svg | The manifesto in public — say-it-yourself's territory, named at the boundary |
 | share-01.svg | The chain-out: the vision record handed to the skills that borrow it |
 | workflow.svg | The sequence; process views |
 | book-open-01.svg | Sources and credits |

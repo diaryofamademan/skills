@@ -6,7 +6,7 @@ Use these SVGs via relative `<img src="…" width="20" height="20" alt="">` in s
 
 | File | Use for |
 | --- | --- |
-| `megaphone-01.svg` | The comms skill title; announcements |
+| `megaphone-01.svg` | The say-it-yourself skill title; announcements |
 | `check-list.svg` | What a run returns; checklists |
 | `workflow.svg` | The procedure |
 | `target-01.svg` | Step 1 — name the moment |
